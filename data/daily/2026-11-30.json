@@ -12,15 +12,15 @@
     },
     "focus": [
       {
-        "title": "Van Gogh painting sells for record $190m at Sotheby’s following Nazi …",
+        "title": "반 고흐 그림, 나치 전리품 주장 이후 소더비에서 1억 9천만 달러에 기록적인 가격으로 판매",
         "why": "시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
       },
       {
-        "title": "Keira Knightley’s Emerald-Green ‘Atonement’ Gown Heads to Christie’s",
+        "title": "키이라 나이틀리의 에메랄드 그린 '속죄' 가운이 크리스티로 향합니다",
         "why": "시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
       },
       {
-        "title": "Fake Wade Guyton Work Pulled from Sotheby’s Sale",
+        "title": "소더비 경매에서 나온 가짜 웨이드 가이튼 작품",
         "why": "시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
       }
     ]
@@ -120,8 +120,8 @@
       "category": "market",
       "articleType": "news",
       "titleOriginal": "Van Gogh painting sells for record $190m at Sotheby’s following Nazi loot claims",
-      "titleKo": "Van Gogh painting sells for record $190m at Sotheby’s following Nazi loot claims",
-      "summaryKo": "Back-to-back New York auctions made a combined $777.8m, with additional auction records for Mary Cassatt and Aaron Douglas proving bright spots in an evening marked by uneven bidding",
+      "titleKo": "반 고흐 그림, 나치 전리품 주장 이후 소더비에서 1억 9천만 달러에 기록적인 가격으로 판매",
+      "summaryKo": "연속 뉴욕 경매는 총 7억 7,780만 달러를 기록했으며, Mary Cassatt와 Aaron Douglas의 추가 경매 기록은 고르지 못한 입찰로 표시된 저녁에 좋은 점을 입증했습니다.",
       "url": "https://www.theartnewspaper.com/2026/11/19/van-gogh-painting-sells-for-record-7778m-after-nazi-loot-claims",
       "source": "The Art Newspaper",
       "sourceDomain": "theartnewspaper.com",
@@ -140,8 +140,8 @@
       "category": "market",
       "articleType": "news",
       "titleOriginal": "Keira Knightley’s Emerald-Green ‘Atonement’ Gown Heads to Christie’s",
-      "titleKo": "Keira Knightley’s Emerald-Green ‘Atonement’ Gown Heads to Christie’s",
-      "summaryKo": "The \"Atonement\" gown will be auctioned live at Christie's in London on December 9, where it is estimated to fetch between $130,940 an $157,125.",
+      "titleKo": "키이라 나이틀리의 에메랄드 그린 '속죄' 가운이 크리스티로 향합니다",
+      "summaryKo": "'속죄' 가운은 12월 9일 런던 크리스티 경매에서 130,940~157,125달러 사이에서 경매될 예정이다.",
       "url": "https://www.artnews.com/art-news/market/keira-knightley-green-atonement-gown-christies-1234808139",
       "source": "ARTnews",
       "sourceDomain": "artnews.com",
@@ -160,8 +160,8 @@
       "category": "market",
       "articleType": "news",
       "titleOriginal": "Fake Wade Guyton Work Pulled from Sotheby’s Sale",
-      "titleKo": "Fake Wade Guyton Work Pulled from Sotheby’s Sale",
-      "summaryKo": "Sotheby’s withdrew a painting by Wade Guyton valued at $1 million from its Contemporary Day Auction in New York on November 17 after a collector notified the auction house that it might be a fake. Guyton confirmed that the work was not his, according to Artnet. The untitled painting, dated 2006, was",
+      "titleKo": "소더비 경매에서 나온 가짜 웨이드 가이튼 작품",
+      "summaryKo": "소더비는 지난 11월 17일 뉴욕 컨템퍼러리 데이 경매에서 웨이드 가이튼(Wade Guyton)의 100만 달러 상당의 그림을 한 수집가가 경매소에 가짜일 수도 있다는 통보를 한 후 철회했습니다. Artnet에 따르면 Guyton은 그 작품이 그의 작품이 아니라고 확인했습니다. 2006년에 제작된 제목 없는 그림은 다음과 같습니다.",
       "url": "https://www.artforum.com/news/fake-wade-guyton-painting-pulled-from-sothebys-sale-1234764401",
       "source": "Artforum",
       "sourceDomain": "artforum.com",
@@ -180,8 +180,8 @@
       "category": "museum",
       "articleType": "news",
       "titleOriginal": "Thelma Golden will step down as leader of the Studio Museum in Harlem after 21 years",
-      "titleKo": "Thelma Golden will step down as leader of the Studio Museum in Harlem after 21 years",
-      "summaryKo": "The director and chief curator, who first worked at the institution as an undergrad intern, has raised its profile internationally, and oversaw a $322m campaign and major expansion",
+      "titleKo": "델마 골든(Thelma Golden)은 21년 만에 할렘 스튜디오 박물관의 리더직에서 물러난다.",
+      "summaryKo": "처음 학부 인턴으로 이 기관에서 일했던 이사 겸 수석 큐레이터는 국제적으로 인지도를 높이고 3억 2,200만 달러 규모의 캠페인과 대규모 확장을 감독했습니다.",
       "url": "https://www.theartnewspaper.com/2026/11/25/studio-museum-harlem-director-thelma-golden-to-step-down",
       "source": "The Art Newspaper",
       "sourceDomain": "theartnewspaper.com",
@@ -200,7 +200,7 @@
       "category": "fair",
       "articleType": "news",
       "titleOriginal": "Adani Group brings young artistic talent to the forefront at Banaras Biennale",
-      "titleKo": "Adani Group brings young artistic talent to the forefront at Banaras Biennale",
+      "titleKo": "Adani Group은 Banaras Biennale에서 젊은 예술적 재능을 최전선으로 데려옵니다.",
       "summaryKo": "",
       "url": "https://www.thestatesman.com/cities/lucknow/adani-group-brings-young-artistic-talent-to-the-forefront-at-banaras-biennale-1503668572.html",
       "source": "The Statesman",
