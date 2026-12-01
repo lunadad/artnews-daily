@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01T09:00:39+09:00",
+  "items": [
+    {
+      "rank": 1,
+      "titleKo": "데릭 아담스(Derrick Adams)가 아트 바젤 마이애미 비치에서 레고 유니콘 풀 플로트를 만들 예정입니다.",
+      "titleOriginal": "Derrick Adams Will Build a LEGO Unicorn Pool Float During Art Basel Miami Beach",
+      "summaryKo": "작가는 9피트 크기의 조각품을 실현할 수 있도록 대중을 초대할 예정입니다. 데릭 아담스(Derrick Adams)는 아트 바젤 마이애미 해변에서 9피트 조각상을 실현할 수 있도록 대중을 초대할 예정입니다. 아티스트 Derrick Adams는 이번 주 아트 바젤 마이애미 비치에서 LEGO 벽돌로 만든 9피트 길이의 유니콘 풀 플로트를 만들 예정입니다.",
+      "url": "https://www.artnews.com/art-news/news/derrick-adams-lego-unicorn-pool-float-art-basel-miami-beach-1234808340/",
+      "source": "ARTnews",
+      "category": "fair",
+      "image": "https://www.artnews.com/wp-content/uploads/2026/11/Still-2026-11-18-121040_1.50.jpg?w=1024"
+    },
+    {
+      "rank": 2,
+      "titleKo": "아트 바젤 마이애미 비치의 2026년 에디션 내부 점검",
+      "titleOriginal": "Inside Art Basel Miami Beach's overhauled offering for 2026 edition",
+      "summaryKo": "이번 주 아트 바젤 마이애미 비치 박람회(12월 2~6일) 방문객들은 전시업체 수가 줄고 설치 공간이 줄어들며 개편된 평면도를 통해 실질적으로 재설계된 경험을 접하게 될 것입니다. 미술품 시장은 팬데믹 이후 판매 감소로부터 계속해서 \"K자형\" 회복세를 보이고 있습니다. 이번 박람회의 주요 갤러리 섹션에는 올해 204개의 갤러리가 있는데, 이는 작년의 226개에서 감소한 수치이며, 넓게 펼쳐진 마이애미 비치 컨벤션 센터 내 전체 물리적 공간은 약 12% 감소했습니다.",
+      "url": "https://www.theartnewspaper.com/2026/11/30/inside-art-basel-miami-beach-overhaul-2026-edition",
+      "source": "The Art Newspaper",
+      "category": "fair",
+      "image": "https://cdn.sanity.io/images/cxgd3urn/production/dcfc3e8db2e68ac9e65a3450e646d50aa0242b4a-1800x1200.jpg?rect=0,60,1800,1080&w=1200&h=720&q=85&fit=crop&auto=format"
+    },
+    {
+      "rank": 3,
+      "titleKo": "노조의 촉구에 따라 빅토리아 앤 앨버트 박물관은 2027년에 런던 생활 임금 인증을 추구하기로 약속",
+      "titleOriginal": "At Union’s Urging, Victoria and Albert Museum Commits to Pursue London Living Wage Accreditation in 2027",
+      "summaryKo": "노조는 임금인상과 근로조건 개선을 위한 교섭에 성공했다. 런던의 빅토리아 앤 앨버트 박물관은 2027년에 런던 생활 임금 인증을 추구할 것을 약속합니다. 런던의 빅토리아 앤 앨버트 박물관의 근로자를 대표하는 노동조합은 여름부터 박물관과 계속 교류해 왔습니다.",
+      "url": "https://www.artnews.com/art-news/news/victoria-and-albert-museum-union-london-living-wage-accreditation-1234808334/",
+      "source": "ARTnews",
+      "category": "museum",
+      "image": "https://www.artnews.com/wp-content/uploads/2026/11/Victoria-and-Albert.jpg?w=1024"
+    },
+    {
+      "rank": 4,
+      "titleKo": "폭풍에 휩쓸린 케네디 센터 방수포, 트럼프 이름 삭제 밝혀",
+      "titleOriginal": "Storm-Blown Kennedy Center Tarp Reveals Trump’s Name Was Removed",
+      "summaryKo": "추수감사절 깜짝 행사를 통해 판사의 명령이 준수되었음을 확인했습니다. 바람이 불자 케네디 센터의 정면을 덮고 있던 방수포가 열리면서 판사의 명령에 따라 도널드 트럼프의 이름이 지워졌다는 사실이 드러났습니다. ARTnews & Art in America 편집장 변화의 바람은 도널드 트럼프의 이름이 케네디 공연 예술 센터에서 삭제되어 그가 필사적으로 자신의 이름을 만들고 싶어했다는 증거를 제공했습니다.",
+      "url": "https://www.artnews.com/art-news/news/kennedy-center-tarp-reveals-trump-name-removed-1234808330/",
+      "source": "ARTnews",
+      "category": "general",
+      "image": "https://www.artnews.com/wp-content/uploads/2026/11/GettyImages-2280623155.jpg?w=1024"
+    }
+  ]
+}
