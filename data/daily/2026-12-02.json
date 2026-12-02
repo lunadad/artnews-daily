@@ -1,0 +1,218 @@
+{
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-02T19:23:52.735+09:00",
+  "briefing": {
+    "headline": "오늘은 시장 신호가 가장 두드러집니다.",
+    "distribution": {
+      "market": 3,
+      "museum": 0,
+      "fair": 2,
+      "artist": 0,
+      "general": 0
+    },
+    "focus": [
+      {
+        "title": "8 Shows to See in Miami During Art Basel",
+        "why": "6개 매체가 함께 보도했습니다. 국제 미술계의 의제와 교류 흐름을 보여주는 소식입니다."
+      },
+      {
+        "title": "Hoor Al Qasimi Appointed Curator of 2028 Venice Biennale",
+        "why": "3개 매체가 함께 보도했습니다. 국제 미술계의 의제와 교류 흐름을 보여주는 소식입니다."
+      },
+      {
+        "title": "Negrense National Artist Alvarado’s painting fetches record P3.12M at…",
+        "why": "2개 매체가 함께 보도했습니다. 시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
+      }
+    ]
+  },
+  "domestic": {
+    "headline": "오늘 국내 미술계는 시장·경매 신호가 두드러집니다.",
+    "distribution": {
+      "market": 3,
+      "museum": 2,
+      "fair": 0,
+      "artist": 0,
+      "general": 0
+    },
+    "items": [
+      {
+        "rank": 1,
+        "score": 135,
+        "category": "market",
+        "articleType": "news",
+        "title": "서울옥션, 12월 2일 화성시 작가 10명 ‘작품 60점’ 경매",
+        "summary": "서울옥션이 화성시문화관광재단과 함께 12월 2일 화성 지역 작가 10명의 작품 60점을 출품하는 ‘ZERO BASE × 화성’ 온라인 경매를 진행한다. 모든 출품작의 경매 시작가는 0원이다. 이번 경매는 지역 시각예술인의 작품 유통과 판매를 지원하기 위해 마련됐다. 공모를 통해 선정된 화성 지역 작가들이 참여하며, 작가별로 6점씩 출품한다. 참여 작가는 기존 제로베이스 경매에 출품한 나정인·유병록·현수영과 이번에 처음 참여하는 강산·시이로·안인경·최범용·최예니·최유희·최준명 등 총 10명이다.",
+        "url": "https://www.joongang.co.kr/article/25483208",
+        "source": "중앙일보",
+        "publishedAt": "2026-11-30T06:35:00.000Z",
+        "coverage": 10,
+        "qualityCoverage": 4,
+        "resolved": true,
+        "image": "https://assets.joongang.co.kr/images/share/ja-opengraph-img.png"
+      },
+      {
+        "rank": 2,
+        "score": 102,
+        "category": "market",
+        "articleType": "news",
+        "title": "서울옥션, 11월 누적 낙찰총액 960억원…전년比 51%↑",
+        "summary": "서울옥션(063170)은 올해 11월까지 온·오프라인 경매 누적 낙찰총액이 960억원으로 집계됐다고 2일 밝혔다. 전년 동기 대비 약 51% 증가한 수치다. 주요 오프라인 경매별로는 지난 3월 컨템포러리 아트 세일 낙찰총액이 368억원, 11월 이브닝 세일이 109억원",
+        "url": "https://www.sedaily.com/article/20121807",
+        "source": "서울경제",
+        "publishedAt": "2026-12-02T05:36:35.000Z",
+        "coverage": 11,
+        "qualityCoverage": 2,
+        "resolved": true,
+        "image": "https://wimg.sedaily.com/news/cms/2026/12/02/news-p.v1.20261202.47cb775fbc334b339b82a657ed3ed3e4_Z1.jpg"
+      },
+      {
+        "rank": 3,
+        "score": 98,
+        "category": "museum",
+        "articleType": "news",
+        "title": "도끼, 망치들고 한남동 리움미술관 부순 30대 남성, 현행범 체포",
+        "summary": "한밤중 서울 한남동 리움미술관 앞에서 자신의 차량에 불을 지르고 미술관 유리창을 망치로 부순 30대 남성이 경찰에 붙잡혔다. 용산경찰서는 전날 방화와 재물손괴 혐의로 30대 남성 A 씨를 현행범 체포했다고 1일 밝혔다. A 씨는 지난달 30일 오후 10시 40분쯤 서울",
+        "url": "https://www.munhwa.com/article/11635512",
+        "source": "문화일보",
+        "publishedAt": "2026-12-01T13:04:19.000Z",
+        "coverage": 18,
+        "qualityCoverage": 10,
+        "resolved": true,
+        "image": "https://wimg.munhwa.com/news/cms/2026/12/01/news-p.v1.20261201.f9bf0a8ae79943c3b2c16e4a43506f60_R.jpg"
+      },
+      {
+        "rank": 4,
+        "score": 82,
+        "category": "museum",
+        "articleType": "news",
+        "title": "국립현대미술관 오픈런 부른 서도호 전시",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB2V3VxREIzb0RqSXdINU9hNE5iVnpWTGw0S3FqVnNrbUdiXy1PNEdjZHpiQk9yUENhdUhtU2F6VzRmNm5ETXJfdXQxTEJwNEJBZ0xOYjdRZTJqN09zRmJQV0ZMa0Z5dEVmUzVEY0Z5dVnSAXBBVV95cUxQdld1cURCM29Eakl3SDVPYTROYlZ6VkxsNEtxalZza21HYl8tTzRHY2R6YkJPclBDYXVIbVNhelc0ZjZuRE1yX3V0MUxCcDRCQWdMTmI3UWUyajdPc0ZiUFdGTGtGeXRFZlM1RGNGeXVZ?oc=5",
+        "source": "톱클래스",
+        "publishedAt": "2026-12-02T02:24:27.000Z",
+        "coverage": 26,
+        "qualityCoverage": 3,
+        "resolved": false,
+        "image": null
+      },
+      {
+        "rank": 5,
+        "score": 70,
+        "category": "market",
+        "articleType": "news",
+        "title": "서울옥션, 경매시장 회복 속 흑자전환 기대…2040 고객 유입 효과",
+        "summary": "국내 미술품 경매시장 침체가 마무리되고 올해 영업이익 흑자전환이 유력하다는 분석이다. 김도윤 리서치알음 연구원은 30일 발간한 보고서에서 국내 미술품 경매시장이 2023~2025년 부진을 지나 회복 국면에 접어들었으며 서울옥션이 시장 회복세를 이끌고 있다고 평가했다.",
+        "url": "https://www.mt.co.kr/index.php/stock/2026/11/30/2026113013405644882",
+        "source": "머니투데이",
+        "publishedAt": "2026-11-30T04:46:44.000Z",
+        "coverage": 5,
+        "qualityCoverage": 1,
+        "resolved": true,
+        "image": "https://thumb.mt.co.kr/cdn-cgi/image/w=1200,h=223,fit=cover,bg=white,f=auto,quality=high,sharpen=2,g=face/21/2026/11/2026113013405644882_1.jpg"
+      }
+    ]
+  },
+  "top5": [
+    {
+      "id": "5666feb5dd6f",
+      "rank": 1,
+      "score": 90,
+      "category": "fair",
+      "articleType": "news",
+      "titleOriginal": "8 Shows to See in Miami During Art Basel",
+      "titleKo": "8 Shows to See in Miami During Art Basel",
+      "summaryKo": "A guide to the must-see art exhibitions in Miami and Miami Beach during the 2026 edition of Art Basel Miami Beach.",
+      "url": "https://www.artnews.com/list/art-news/news/shows-to-see-2026-art-basel-miami-beach-1234808159",
+      "source": "ARTnews.com",
+      "sourceDomain": "artnews.com",
+      "discoveredVia": "google",
+      "resolved": true,
+      "publishedAt": "2026-12-01T15:31:00.000Z",
+      "coverage": 6,
+      "image": "https://www.artnews.com/wp-content/uploads/2026/12/2026-09-17-The-Bass-Museum-Yuko-Mohri-Photo-by-Zaire-Aranguren-018.jpg?w=1024",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "041a0ef6c064",
+      "rank": 2,
+      "score": 84,
+      "category": "fair",
+      "articleType": "news",
+      "titleOriginal": "Hoor Al Qasimi Appointed Curator of 2028 Venice Biennale",
+      "titleKo": "Hoor Al Qasimi Appointed Curator of 2028 Venice Biennale",
+      "summaryKo": "Emirati curator and Sharjah royal family member Hoor Al Qasimi has been named curator of the Sixty-Second Venice Biennale, to take place in 2028.",
+      "url": "https://www.artforum.com/news/hoor-al-qasimi-named-curator-of-2028-venice-biennale-1234764745",
+      "source": "Artforum",
+      "sourceDomain": "artforum.com",
+      "discoveredVia": "google",
+      "resolved": true,
+      "publishedAt": "2026-11-30T15:41:31.000Z",
+      "coverage": 3,
+      "image": "https://www.artforum.com/wp-content/uploads/2026/11/hoor-al-qasimi.jpeg?w=650",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "00c8a4c7139e",
+      "rank": 3,
+      "score": 77,
+      "category": "market",
+      "articleType": "news",
+      "titleOriginal": "Negrense National Artist Alvarado’s painting fetches record P3.12M at auction",
+      "titleKo": "Negrense National Artist Alvarado’s painting fetches record P3.12M at auction",
+      "summaryKo": "Brown Envelope (2000), a painting by newly conferred National Artist Nunelucio “Nune” Alvarado of Sagay City, Negros Occidental, has sold for a record P3.124 million at auction. The artwork describ…",
+      "url": "https://digicastnegros.com/negrense-national-artist-alvarados-painting-fetches-record-p3-12m-at-auction",
+      "source": "Digicast Negros",
+      "sourceDomain": "digicastnegros.com",
+      "discoveredVia": "google",
+      "resolved": true,
+      "publishedAt": "2026-12-01T07:30:00.000Z",
+      "coverage": 2,
+      "image": "https://i0.wp.com/digicastnegros.com/wp-content/uploads/2026/12/image-6.png?fit=712%2C423&ssl=1",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "3661a34f1a09",
+      "rank": 4,
+      "score": 76,
+      "category": "market",
+      "articleType": "news",
+      "titleOriginal": "Collectors Dorothee and Kurt von Storch Plan $108.5 M. Private Museum in Cologne",
+      "titleKo": "Collectors Dorothee and Kurt von Storch Plan $108.5 M. Private Museum in Cologne",
+      "summaryKo": "Little was known about the 2,500-work Storch Collection until now.",
+      "url": "https://www.artnews.com/art-news/news/dorothee-kurt-von-storch-private-museum-cologne-1234808525",
+      "source": "ARTnews",
+      "sourceDomain": "artnews.com",
+      "discoveredVia": "direct",
+      "resolved": true,
+      "publishedAt": "2026-12-01T21:52:35.000Z",
+      "coverage": 1,
+      "image": "https://www.artnews.com/wp-content/uploads/2026/12/92d225ab-b5e8-4d96-b775-f8068bf1e7d0.jpeg?w=1024",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "3c75d14091f1",
+      "rank": 5,
+      "score": 76,
+      "category": "market",
+      "articleType": "news",
+      "titleOriginal": "Miami collector Jorge M. Pérez on what's next at El Espacio 23",
+      "titleKo": "Miami collector Jorge M. Pérez on what's next at El Espacio 23",
+      "summaryKo": "The real-estate mogul and longtime supporter of the Pérez Art Museum Miami highlights Latin American artists at his private art space in Allapattah",
+      "url": "https://www.theartnewspaper.com/2026/12/01/jorge-perez-interview-el-espacio-23-exhibitions",
+      "source": "The Art Newspaper",
+      "sourceDomain": "theartnewspaper.com",
+      "discoveredVia": "direct",
+      "resolved": true,
+      "publishedAt": "2026-12-01T19:53:12.000Z",
+      "coverage": 1,
+      "image": "https://cdn.sanity.io/images/cxgd3urn/production/1d47223caf8273f9637097ade05c0a8acde89890-600x900.jpg?w=460",
+      "imageWidth": null,
+      "imageHeight": null
+    }
+  ],
+  "karina": null
+}
