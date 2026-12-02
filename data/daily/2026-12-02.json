@@ -12,15 +12,15 @@
     },
     "focus": [
       {
-        "title": "8 Shows to See in Miami During Art Basel",
+        "title": "아트 바젤 기간 동안 마이애미에서 볼 수 있는 8가지 쇼",
         "why": "6개 매체가 함께 보도했습니다. 국제 미술계의 의제와 교류 흐름을 보여주는 소식입니다."
       },
       {
-        "title": "Hoor Al Qasimi Appointed Curator of 2028 Venice Biennale",
+        "title": "후르 알 카시미(Hoor Al Qasimi)가 2028 베니스 비엔날레 큐레이터로 임명되었습니다.",
         "why": "3개 매체가 함께 보도했습니다. 국제 미술계의 의제와 교류 흐름을 보여주는 소식입니다."
       },
       {
-        "title": "Negrense National Artist Alvarado’s painting fetches record P3.12M at…",
+        "title": "Negrense National Artist Alvarado의 그림이 경매에서 기록적인 312만 페소를 기록했습니다",
         "why": "2개 매체가 함께 보도했습니다. 시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
       }
     ]
@@ -120,8 +120,8 @@
       "category": "fair",
       "articleType": "news",
       "titleOriginal": "8 Shows to See in Miami During Art Basel",
-      "titleKo": "8 Shows to See in Miami During Art Basel",
-      "summaryKo": "A guide to the must-see art exhibitions in Miami and Miami Beach during the 2026 edition of Art Basel Miami Beach.",
+      "titleKo": "아트 바젤 기간 동안 마이애미에서 볼 수 있는 8가지 쇼",
+      "summaryKo": "2026년 아트 바젤 마이애미 비치 기간 동안 마이애미와 마이애미 비치에서 꼭 봐야 할 미술 전시회를 안내합니다.",
       "url": "https://www.artnews.com/list/art-news/news/shows-to-see-2026-art-basel-miami-beach-1234808159",
       "source": "ARTnews.com",
       "sourceDomain": "artnews.com",
@@ -140,8 +140,8 @@
       "category": "fair",
       "articleType": "news",
       "titleOriginal": "Hoor Al Qasimi Appointed Curator of 2028 Venice Biennale",
-      "titleKo": "Hoor Al Qasimi Appointed Curator of 2028 Venice Biennale",
-      "summaryKo": "Emirati curator and Sharjah royal family member Hoor Al Qasimi has been named curator of the Sixty-Second Venice Biennale, to take place in 2028.",
+      "titleKo": "후르 알 카시미(Hoor Al Qasimi)가 2028 베니스 비엔날레 큐레이터로 임명되었습니다.",
+      "summaryKo": "아랍에미리트(Emirati) 큐레이터이자 샤르자 왕실 가족인 후르 알 카시미(Hoor Al Qasimi)가 2028년 열리는 제62회 베니스 비엔날레의 큐레이터로 임명되었습니다.",
       "url": "https://www.artforum.com/news/hoor-al-qasimi-named-curator-of-2028-venice-biennale-1234764745",
       "source": "Artforum",
       "sourceDomain": "artforum.com",
@@ -160,8 +160,8 @@
       "category": "market",
       "articleType": "news",
       "titleOriginal": "Negrense National Artist Alvarado’s painting fetches record P3.12M at auction",
-      "titleKo": "Negrense National Artist Alvarado’s painting fetches record P3.12M at auction",
-      "summaryKo": "Brown Envelope (2000), a painting by newly conferred National Artist Nunelucio “Nune” Alvarado of Sagay City, Negros Occidental, has sold for a record P3.124 million at auction. The artwork describ…",
+      "titleKo": "Negrense National Artist Alvarado의 그림이 경매에서 기록적인 312만 페소를 기록했습니다",
+      "summaryKo": "Negros Occidental 사가이 시 출신의 새로 선정된 국립 예술가 Nunelucio “Nune” Alvarado의 그림인 Brown Envelope(2000)가 경매에서 기록적인 312만 4천 페소에 판매되었습니다. 작품 설명…",
       "url": "https://digicastnegros.com/negrense-national-artist-alvarados-painting-fetches-record-p3-12m-at-auction",
       "source": "Digicast Negros",
       "sourceDomain": "digicastnegros.com",
@@ -180,8 +180,8 @@
       "category": "market",
       "articleType": "news",
       "titleOriginal": "Collectors Dorothee and Kurt von Storch Plan $108.5 M. Private Museum in Cologne",
-      "titleKo": "Collectors Dorothee and Kurt von Storch Plan $108.5 M. Private Museum in Cologne",
-      "summaryKo": "Little was known about the 2,500-work Storch Collection until now.",
+      "titleKo": "수집가 Dorothee와 Kurt von Storch는 1억 850만 달러를 계획합니다. 쾰른의 개인 박물관",
+      "summaryKo": "지금까지 2,500개의 작품으로 구성된 Storch 컬렉션에 대해서는 알려진 바가 거의 없습니다.",
       "url": "https://www.artnews.com/art-news/news/dorothee-kurt-von-storch-private-museum-cologne-1234808525",
       "source": "ARTnews",
       "sourceDomain": "artnews.com",
@@ -200,8 +200,8 @@
       "category": "market",
       "articleType": "news",
       "titleOriginal": "Miami collector Jorge M. Pérez on what's next at El Espacio 23",
-      "titleKo": "Miami collector Jorge M. Pérez on what's next at El Espacio 23",
-      "summaryKo": "The real-estate mogul and longtime supporter of the Pérez Art Museum Miami highlights Latin American artists at his private art space in Allapattah",
+      "titleKo": "마이애미 수집가 Jorge M. Pérez가 El Espacio 23에서 다음 단계에 대해 설명합니다.",
+      "summaryKo": "부동산 재벌이자 마이애미 페레즈 미술관(Pérez Art Museum Miami)의 오랜 후원자인 그는 알라파타(Allapattah)에 있는 자신의 개인 예술 공간에서 라틴 아메리카 예술가들을 조명합니다.",
       "url": "https://www.theartnewspaper.com/2026/12/01/jorge-perez-interview-el-espacio-23-exhibitions",
       "source": "The Art Newspaper",
       "sourceDomain": "theartnewspaper.com",
