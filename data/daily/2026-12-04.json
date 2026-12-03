@@ -1,0 +1,218 @@
+{
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T06:46:08.550+09:00",
+  "briefing": {
+    "headline": "오늘은 시장 신호가 가장 두드러집니다.",
+    "distribution": {
+      "market": 3,
+      "museum": 0,
+      "fair": 1,
+      "artist": 1,
+      "general": 0
+    },
+    "focus": [
+      {
+        "title": "Brian Jungen to Represent Canada at 2028 Venice Biennale",
+        "why": "5개 매체가 함께 보도했습니다. 국제 미술계의 의제와 교류 흐름을 보여주는 소식입니다."
+      },
+      {
+        "title": "Record-Setting Fra Bartolommeo Painting Could Net $7M at Auction",
+        "why": "시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
+      },
+      {
+        "title": "Rodin ‘Thinker’ Discovered in Swiss Apartment Heads to Auction with $…",
+        "why": "시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
+      }
+    ]
+  },
+  "domestic": {
+    "headline": "오늘 국내 미술계는 미술관·기관 신호가 두드러집니다.",
+    "distribution": {
+      "market": 1,
+      "museum": 2,
+      "fair": 0,
+      "artist": 0,
+      "general": 2
+    },
+    "items": [
+      {
+        "rank": 1,
+        "score": 98,
+        "category": "museum",
+        "articleType": "news",
+        "title": "도끼, 망치들고 한남동 리움미술관 부순 30대 남성, 현행범 체포",
+        "summary": "한밤중 서울 한남동 리움미술관 앞에서 자신의 차량에 불을 지르고 미술관 유리창을 망치로 부순 30대 남성이 경찰에 붙잡혔다. 용산경찰서는 전날 방화와 재물손괴 혐의로 30대 남성 A 씨를 현행범 체포했다고 1일 밝혔다. A 씨는 지난달 30일 오후 10시 40분쯤 서울",
+        "url": "https://www.munhwa.com/article/11635512",
+        "source": "문화일보",
+        "publishedAt": "2026-12-01T13:04:19.000Z",
+        "coverage": 17,
+        "qualityCoverage": 10,
+        "resolved": true,
+        "image": "https://wimg.munhwa.com/news/cms/2026/12/01/news-p.v1.20261201.f9bf0a8ae79943c3b2c16e4a43506f60_R.jpg"
+      },
+      {
+        "rank": 2,
+        "score": 88,
+        "category": "market",
+        "articleType": "news",
+        "title": "서울옥션, 11월 누적 낙찰총액 960억원…전년比 51%↑",
+        "summary": "서울옥션(063170)은 올해 11월까지 온·오프라인 경매 누적 낙찰총액이 960억원으로 집계됐다고 2일 밝혔다. 전년 동기 대비 약 51% 증가한 수치다. 주요 오프라인 경매별로는 지난 3월 컨템포러리 아트 세일 낙찰총액이 368억원, 11월 이브닝 세일이 109억원",
+        "url": "https://www.sedaily.com/article/20121807",
+        "source": "서울경제",
+        "publishedAt": "2026-12-02T05:36:35.000Z",
+        "coverage": 5,
+        "qualityCoverage": 2,
+        "resolved": true,
+        "image": "https://wimg.sedaily.com/news/cms/2026/12/02/news-p.v1.20261202.47cb775fbc334b339b82a657ed3ed3e4_Z1.jpg"
+      },
+      {
+        "rank": 3,
+        "score": 68,
+        "category": "museum",
+        "articleType": "news",
+        "title": "서서울미술관 첫 뉴미디어 국제전…셰자드 다우드 '미래의 기억'",
+        "summary": "[서울=뉴시스] 박현주 미술전문 기자 = 서울시 최초의 공공 뉴미디어 특화 미술관인 서서울미술관이 개관 이후 첫 국제전을 선보인다.서울시립미술관은 오는 3일부터 내년 2월28일까지 서울시립 서서울미술관에서 영국 작가 셰자드 다우드(52)의 개인전 '미래의 기억'을 개최한다.다우드의 국내 첫 미술관 개인전이다. 초기 작업부터 신작까지 회화, 직물, 조각, 영..",
+        "url": "https://www.newsis.com/view/NISX20261202_0003892209",
+        "source": "뉴시스",
+        "publishedAt": "2026-12-02T01:55:35.000Z",
+        "coverage": 20,
+        "qualityCoverage": 2,
+        "resolved": true,
+        "image": "https://img1.newsis.com/2026/12/02/NISI20261202_0002308244_web.jpg"
+      },
+      {
+        "rank": 4,
+        "score": 48,
+        "category": "general",
+        "articleType": "news",
+        "title": "문체부·예경, '아트바젤 마이애미비치'서 韓 현대미술 알린다",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBCNWdGdDRFc1hiZkdRa1JjREJ5dDdGSmZBNlM0NFlUX3k2ODJMNXdvNWFhYkV6b0hrODN3VnJNZHo1d0RiRVcxNUFORU5VejFIX1V3bko2aFgxdzQ0d2xKREdKZ3hHeS15QU5WaHRUdGI4QQ?oc=5",
+        "source": "뉴스1",
+        "publishedAt": "2026-11-30T22:26:58.000Z",
+        "coverage": 2,
+        "qualityCoverage": 1,
+        "resolved": false,
+        "image": null
+      },
+      {
+        "rank": 5,
+        "score": 36,
+        "category": "general",
+        "articleType": "news",
+        "title": "12·3 비상계엄 2주년 '가장 밝은 빛' 사진전",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1qbUM5SndVMzZTZ2hGczJOcGw2YnVsUzZpdk9UektVM05OajQwbVNlYUdka1ZOU0hFYUVmdTVtTlA3ajlyWWlOdnRFTzhtNnpKVjZIbmhyQVJab2lxdVNHTdIBYEFVX3lxTE1qbUM5SndVMzZTZ2hGczJOcGw2YnVsUzZpdk9UektVM05OajQwbVNlYUdka1ZOU0hFYUVmdTVtTlA3ajlyWWlOdnRFTzhtNnpKVjZIbmhyQVJab2lxdVNHTQ?oc=5",
+        "source": "연합뉴스",
+        "publishedAt": "2026-12-01T05:44:10.000Z",
+        "coverage": 1,
+        "qualityCoverage": 1,
+        "resolved": false,
+        "image": null
+      }
+    ]
+  },
+  "top5": [
+    {
+      "id": "42f1b265a59e",
+      "rank": 1,
+      "score": 97,
+      "category": "fair",
+      "articleType": "news",
+      "titleOriginal": "Brian Jungen to Represent Canada at 2028 Venice Biennale",
+      "titleKo": "Brian Jungen to Represent Canada at 2028 Venice Biennale",
+      "summaryKo": "",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdmZjSG13VHpOTXV2ekNQcXNIdmFlSGczNUZ3WGVBVTVWTFBwMURMbEF4c2NoSExfZUtTUTJmSkkzTElLTzdYd0RZbE1YNDByRUIxQm1faW01SWpUcDVIclJHX1AxeXRKZUlvczFDaGxuelBIcWNSVTd4aFNKdmpGR3dlUUMxMU5pMkYwc2pDUUtvc3BuZ2R2b3FuWUlSOVNQd3c?oc=5",
+      "source": "Artforum",
+      "sourceDomain": "artforum.com",
+      "discoveredVia": "google",
+      "resolved": false,
+      "publishedAt": "2026-12-02T19:19:56.000Z",
+      "coverage": 5,
+      "image": null,
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "f8b60212f02a",
+      "rank": 2,
+      "score": 91,
+      "category": "market",
+      "articleType": "news",
+      "titleOriginal": "Record-Setting Fra Bartolommeo Painting Could Net $7M at Auction",
+      "titleKo": "Record-Setting Fra Bartolommeo Painting Could Net $7M at Auction",
+      "summaryKo": "",
+      "url": "https://news.artnet.com/market/fra-bartolommeo-christies-auction-2844760",
+      "source": "Artnet News",
+      "sourceDomain": "artnet.com",
+      "discoveredVia": "google",
+      "resolved": true,
+      "publishedAt": "2026-12-03T17:20:20.000Z",
+      "coverage": 1,
+      "image": null,
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "38f59e9637b1",
+      "rank": 3,
+      "score": 86,
+      "category": "market",
+      "articleType": "news",
+      "titleOriginal": "Rodin ‘Thinker’ Discovered in Swiss Apartment Heads to Auction with $8 M. Estimate",
+      "titleKo": "Rodin ‘Thinker’ Discovered in Swiss Apartment Heads to Auction with $8 M. Estimate",
+      "summaryKo": "The Piguet cast was made in 1919, two years after Rodin's death.",
+      "url": "https://www.artnews.com/art-news/news/rodins-the-thinker-hits-auction-for-8-million-1234808983",
+      "source": "ARTnews",
+      "sourceDomain": "artnews.com",
+      "discoveredVia": "direct",
+      "resolved": true,
+      "publishedAt": "2026-12-03T17:51:27.000Z",
+      "coverage": 1,
+      "image": "https://www.artnews.com/wp-content/uploads/2026/12/GettyImages-632083184.jpg?w=1024",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "83cc1aa55a23",
+      "rank": 4,
+      "score": 83,
+      "category": "market",
+      "articleType": "news",
+      "titleOriginal": "Filling a market gap, African auction house Strauss & Co to launch London sales",
+      "titleKo": "Filling a market gap, African auction house Strauss & Co to launch London sales",
+      "summaryKo": "The development reflects continued global interest in Modern and contemporary African art, and means works can stay in London rather than being shipped to South Africa for sale",
+      "url": "https://www.theartnewspaper.com/2026/12/02/filling-a-market-gap-african-auction-house-strauss-co-to-launch-london-sales",
+      "source": "The Art Newspaper",
+      "sourceDomain": "theartnewspaper.com",
+      "discoveredVia": "google",
+      "resolved": true,
+      "publishedAt": "2026-12-03T10:47:57.000Z",
+      "coverage": 1,
+      "image": "https://cdn.sanity.io/images/cxgd3urn/production/215f031ac0550b4f1d0cb126ee4d424c502928cb-5731x4236.jpg?rect=0,399,5731,3439&w=1200&h=720&q=85&fit=crop&auto=format",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "c177c746855f",
+      "rank": 5,
+      "score": 74,
+      "category": "artist",
+      "articleType": "news",
+      "titleOriginal": "Ming Wong Receives Singapore’s Prestigious 2026 Cultural Medallion",
+      "titleKo": "Ming Wong Receives Singapore’s Prestigious 2026 Cultural Medallion",
+      "summaryKo": "The National Arts Council of Singapore has named multimedia artist Ming Wong a recipient of the Cultural Medallion, the country’s highest arts award. Wong will receive up to SGD 80,000 (USD 61,900) in support of his work. According to ArtAsiaPacific, Wong, who was born in Singapore in 1971, is both",
+      "url": "https://www.artforum.com/news/ming-wong-receives-singapores-2026-cultural-medallion-1234765101",
+      "source": "Artforum",
+      "sourceDomain": "artforum.com",
+      "discoveredVia": "direct",
+      "resolved": true,
+      "publishedAt": "2026-12-03T20:36:57.000Z",
+      "coverage": 2,
+      "image": "https://www.artforum.com/wp-content/uploads/2026/12/mingwong.jpg?w=650",
+      "imageWidth": null,
+      "imageHeight": null
+    }
+  ],
+  "karina": null
+}
