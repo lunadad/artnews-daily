@@ -1,0 +1,218 @@
+{
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05T07:42:08.291+09:00",
+  "briefing": {
+    "headline": "오늘은 시장 신호가 가장 두드러집니다.",
+    "distribution": {
+      "market": 3,
+      "museum": 1,
+      "fair": 1,
+      "artist": 0,
+      "general": 0
+    },
+    "focus": [
+      {
+        "title": "Brian Jungen to Represent Canada at 2028 Venice Biennale",
+        "why": "5개 매체가 함께 보도했습니다. 국제 미술계의 의제와 교류 흐름을 보여주는 소식입니다."
+      },
+      {
+        "title": "Smithsonian Appoints Shanita Brackett Director of Its African America…",
+        "why": "3개 매체가 함께 보도했습니다. 주요 기관의 운영과 전시 지형에 영향을 줄 소식입니다."
+      },
+      {
+        "title": "Record-Setting Fra Bartolommeo Painting Could Net $7M at Auction",
+        "why": "시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
+      }
+    ]
+  },
+  "domestic": {
+    "headline": "오늘 국내 미술계는 미술관·기관 신호가 두드러집니다.",
+    "distribution": {
+      "market": 1,
+      "museum": 2,
+      "fair": 0,
+      "artist": 1,
+      "general": 1
+    },
+    "items": [
+      {
+        "rank": 1,
+        "score": 82,
+        "category": "market",
+        "articleType": "news",
+        "title": "서울옥션, 11월 누적 낙찰총액 960억원…전년比 51%↑",
+        "summary": "서울옥션(063170)은 올해 11월까지 온·오프라인 경매 누적 낙찰총액이 960억원으로 집계됐다고 2일 밝혔다. 전년 동기 대비 약 51% 증가한 수치다. 주요 오프라인 경매별로는 지난 3월 컨템포러리 아트 세일 낙찰총액이 368억원, 11월 이브닝 세일이 109억원",
+        "url": "https://www.sedaily.com/article/20121807",
+        "source": "서울경제",
+        "publishedAt": "2026-12-02T05:36:35.000Z",
+        "coverage": 5,
+        "qualityCoverage": 2,
+        "resolved": true,
+        "image": "https://wimg.sedaily.com/news/cms/2026/12/02/news-p.v1.20261202.47cb775fbc334b339b82a657ed3ed3e4_Z1.jpg"
+      },
+      {
+        "rank": 2,
+        "score": 69,
+        "category": "general",
+        "articleType": "news",
+        "title": "윤형근부터 샘바이펜까지…PKM갤러리, 아트바젤 마이애미 참가",
+        "summary": "[서울=뉴시스] 박현주 미술전문 기자 = 단색화의 거장 윤형근부터 대중문화의 이미지를 회화로 재해석하는 샘바이펜까지 한국 미술의 다양한 세대를 아우르는 작품들이 미국 마이애미에 나왔다.PKM갤러리는 오는 6일(현지시간)까지 미국 마이애미 비치 컨벤션센터에서 열리는 '아트바젤 마이애미 비치 2026'에 윤형근, 정현, 코디 최, 이원우, 이근민, 샘바이펜 등..",
+        "url": "https://www.newsis.com/view/NISX20261204_0003896701",
+        "source": "뉴시스",
+        "publishedAt": "2026-12-04T09:05:12.000Z",
+        "coverage": 4,
+        "qualityCoverage": 2,
+        "resolved": true,
+        "image": "https://img1.newsis.com/2026/12/04/NISI20261204_0002311304_web.jpg"
+      },
+      {
+        "rank": 3,
+        "score": 62,
+        "category": "museum",
+        "articleType": "news",
+        "title": "국립현대미술관 오픈런 부른 서도호 전시",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB2V3VxREIzb0RqSXdINU9hNE5iVnpWTGw0S3FqVnNrbUdiXy1PNEdjZHpiQk9yUENhdUhtU2F6VzRmNm5ETXJfdXQxTEJwNEJBZ0xOYjdRZTJqN09zRmJQV0ZMa0Z5dEVmUzVEY0Z5dVnSAXBBVV95cUxQdld1cURCM29Eakl3SDVPYTROYlZ6VkxsNEtxalZza21HYl8tTzRHY2R6YkJPclBDYXVIbVNhelc0ZjZuRE1yX3V0MUxCcDRCQWdMTmI3UWUyajdPc0ZiUFdGTGtGeXRFZlM1RGNGeXVZ?oc=5",
+        "source": "톱클래스",
+        "publishedAt": "2026-12-02T02:24:27.000Z",
+        "coverage": 14,
+        "qualityCoverage": 2,
+        "resolved": false,
+        "image": null
+      },
+      {
+        "rank": 4,
+        "score": 55,
+        "category": "museum",
+        "articleType": "news",
+        "title": "[대구소식]고원석 한예종교수 대구미술관장 내정 등",
+        "summary": "[대구=뉴시스] 정창오 기자 = 대구시는 신임 대구미술관장으로 전시기획 경험과 전문성을 갖춘 고원석 한국예술종합학교 겸임교수를 내정했다고 3일 밝혔다",
+        "url": "https://mobile.newsis.com/view_amp.html?ar_id=NISX20261203_0003894574",
+        "source": "뉴시스",
+        "publishedAt": "2026-12-03T06:05:07.000Z",
+        "coverage": 10,
+        "qualityCoverage": 1,
+        "resolved": true,
+        "image": "https://img1.newsis.com/2026/12/03/NISI20261203_0002309860_web.jpg"
+      },
+      {
+        "rank": 5,
+        "score": 50,
+        "category": "artist",
+        "articleType": "news",
+        "title": "한국화가 황예은 10번째 개인전 ‘너의 탄생’…12월2일 분당 갤러리 AN에서 개막",
+        "summary": "현대적 색채의 한옥에 담은 삶과 존재에 대한 따뜻한 축복 담겨한국화가이자 문인화가로 활동 중인 황예은 작가가 오는 2일부터 8일까지 일주일간 경기 성남시 분당구 서현로429번길 32에 위치한 갤러리AN에서 열 번째 개인전 ‘너의 탄생’을 전시한다. 이번 전시는 치열한…",
+        "url": "https://sports.donga.com/region/article/all/20261204/135143351/1",
+        "source": "스포츠동아",
+        "publishedAt": "2026-12-04T04:45:21.000Z",
+        "coverage": 1,
+        "qualityCoverage": 1,
+        "resolved": true,
+        "image": "https://dimg.donga.com/wps/SPORTS/IMAGE/2026/12/04/135143357.1.jpeg"
+      }
+    ]
+  },
+  "top5": [
+    {
+      "id": "6499973cc48a",
+      "rank": 1,
+      "score": 102,
+      "category": "fair",
+      "articleType": "news",
+      "titleOriginal": "Brian Jungen to Represent Canada at 2028 Venice Biennale",
+      "titleKo": "Brian Jungen to Represent Canada at 2028 Venice Biennale",
+      "summaryKo": "Dane-zaa artist Brian Jungen, known for transforming contemporary mass-produced goods into sculptures and installations resembling traditional artifacts, has been chosen to represent Canada at the Sixty-Second Venice Biennale, to take place April 8 through November 26, 2028. His participation was an",
+      "url": "https://www.artforum.com/news/brian-jungen-will-represent-canada-at-2028-venice-biennale-1234764978",
+      "source": "Artforum",
+      "sourceDomain": "artforum.com",
+      "discoveredVia": "direct",
+      "resolved": true,
+      "publishedAt": "2026-12-02T19:19:56.000Z",
+      "coverage": 5,
+      "image": "https://www.artforum.com/wp-content/uploads/2026/12/Brian-Jungen_Photo-by-Lucy-Raven.jpg?w=650",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "d6c972c4cf9e",
+      "rank": 2,
+      "score": 88,
+      "category": "museum",
+      "articleType": "news",
+      "titleOriginal": "Smithsonian Appoints Shanita Brackett Director of Its African American Museum",
+      "titleKo": "Smithsonian Appoints Shanita Brackett Director of Its African American Museum",
+      "summaryKo": "The Smithsonian today announced Shanita Brackett as the new permanent director of its National Museum of African American History and Culture.",
+      "url": "https://www.artforum.com/news/shanita-brackett-leads-smithsonian-african-american-museum-1234765082",
+      "source": "Artforum",
+      "sourceDomain": "artforum.com",
+      "discoveredVia": "google",
+      "resolved": true,
+      "publishedAt": "2026-12-03T20:21:38.000Z",
+      "coverage": 3,
+      "image": "https://www.artforum.com/wp-content/uploads/2026/12/Shanita-Brackett-Official-Headshot-.jpeg?w=650",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "f8b60212f02a",
+      "rank": 3,
+      "score": 77,
+      "category": "market",
+      "articleType": "news",
+      "titleOriginal": "Record-Setting Fra Bartolommeo Painting Could Net $7M at Auction",
+      "titleKo": "Record-Setting Fra Bartolommeo Painting Could Net $7M at Auction",
+      "summaryKo": "",
+      "url": "https://news.artnet.com/market/fra-bartolommeo-christies-auction-2844760",
+      "source": "Artnet News",
+      "sourceDomain": "artnet.com",
+      "discoveredVia": "google",
+      "resolved": true,
+      "publishedAt": "2026-12-03T17:20:20.000Z",
+      "coverage": 1,
+      "image": null,
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "3fc1fae72afe",
+      "rank": 4,
+      "score": 74,
+      "category": "market",
+      "articleType": "news",
+      "titleOriginal": "Ancient Chinese bronzes from dealer’s collection pulled from auction over looting concerns",
+      "titleKo": "Ancient Chinese bronzes from dealer’s collection pulled from auction over looting concerns",
+      "summaryKo": "The three seventh-century objects were consigned to Bonhams Paris by the Belgian gallerist Gisèle Croës",
+      "url": "https://www.theartnewspaper.com/2026/12/02/ancient-chinese-bronzes-pulled-from-paris-sale-over-looting-allegations",
+      "source": "The Art Newspaper",
+      "sourceDomain": "theartnewspaper.com",
+      "discoveredVia": "direct",
+      "resolved": true,
+      "publishedAt": "2026-12-02T16:57:13.000Z",
+      "coverage": 1,
+      "image": "https://cdn.sanity.io/images/cxgd3urn/production/a86782b206a558cfb3d355918518e1282f60911f-960x480.jpg?w=460",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "e8979ae49075",
+      "rank": 5,
+      "score": 74,
+      "category": "market",
+      "articleType": "news",
+      "titleOriginal": "Souper result: Meissonnier silver tureen sells for record £12.1m",
+      "titleKo": "Souper result: Meissonnier silver tureen sells for record £12.1m",
+      "summaryKo": "The 18th century French Rococo masterpiece sold at Christie's yesterday from the Blaquier-Arrieta collection, becoming the most expensive piece of silver ever sold at auction",
+      "url": "https://www.theartnewspaper.com/2026/12/02/souper-result-meissonnier-silver-tureen-sells-for-record-%C2%A3121m",
+      "source": "The Art Newspaper",
+      "sourceDomain": "theartnewspaper.com",
+      "discoveredVia": "direct",
+      "resolved": true,
+      "publishedAt": "2026-12-02T12:28:00.000Z",
+      "coverage": 1,
+      "image": "https://cdn.sanity.io/images/cxgd3urn/production/258c18f84aac3bdffe4dc4bb8c2a224c988a449e-4000x3081.jpg?w=460",
+      "imageWidth": null,
+      "imageHeight": null
+    }
+  ],
+  "karina": null
+}
