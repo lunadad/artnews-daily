@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T09:00:55+09:00",
+  "items": [
+    {
+      "rank": 1,
+      "titleKo": "아트 바젤 마이애미 비치 일기: 달이 별을 만나고, 비플이 긴 게임을 하며 읽을 수 없는 도서관을 펼칩니다.",
+      "titleOriginal": "Art Basel Miami Beach Diary: the moon meets the stars, Beeple plays the long game and an unreadable library",
+      "summaryKo": "추가: 로스앤젤레스의 교통 정체는 사우스 비치와 좋은 차 한잔의 예술입니다. 달과 두 개의 별: Marcel Dzama의 프로젝트 Who Loves the Moon? BFA 예술계의 최고봉 예술가 Marcel Dzama의 입이 떡 벌어지는 예술 프로젝트 Who Loves the Moon?",
+      "url": "https://www.theartnewspaper.com/2026/12/03/art-basel-miami-beach-diary-the-moon-meets-the-stars-2026",
+      "source": "The Art Newspaper",
+      "category": "fair",
+      "image": "https://cdn.sanity.io/images/cxgd3urn/production/331a60a73303dab9a3923a2b7581943a7340dc7a-3600x2400.jpg?rect=0,120,3600,2160&w=1200&h=720&q=85&fit=crop&auto=format"
+    },
+    {
+      "rank": 2,
+      "titleKo": "작은 조각품이 크게 보이는 론 네이글(Ron Nagle)이 87세의 나이로 사망",
+      "titleOriginal": "Ron Nagle, Whose Small Sculptures Loomed Large, Dies at 87",
+      "summaryKo": "군침이 도는 마감 처리로 녹아내린 우아함을 선사하는 작고 밝은 색조의 도자기 작품을 만든 조각가 Ron Nagle이 12월 2일에 사망했습니다. 그는 87세의 나이였습니다. 그의 죽음은 그를 대표하는 Matthew Marks Gallery에서 발표되었습니다.",
+      "url": "https://www.artforum.com/news/ron-nagle-sculptor-of-tiny-tantalizing-ceramics-dies-at-87-1234765098/",
+      "source": "Artforum",
+      "category": "artist",
+      "image": "https://www.artforum.com/wp-content/uploads/2026/12/ron-nagle-m-marks.jpg?w=650"
+    },
+    {
+      "rank": 3,
+      "titleKo": "하나의 공석을 해결하기 위해 스미소니언, 내부인을 활용해 아프리카계 미국인 역사 박물관 운영",
+      "titleOriginal": "Settling One Vacancy, Smithsonian Taps Insider to Lead African American History Museum",
+      "summaryKo": "샤니타 브라켓(Shanita Brackett)이 지휘를 맡아 박물관 창립 이사인 비서 로니 번치가 스미소니언 박물관을 떠날 준비를 하고 있습니다. 2025년부터 임시로 스미소니언 국립 아프리카계 미국인 역사 문화 박물관을 이끌어온 샤니타 브라켓(Shanita Brackett)이 상임관으로 임명되었습니다. 창립 이사인 로니 번치(Lonnie Bunch) 장관이 연말에 박물관을 떠날 준비를 하면서 임명으로 박물관의 리더십이 확정되었습니다.",
+      "url": "https://www.artnews.com/art-news/news/smithsonian-african-american-history-museum-director-shanita-brackett-1234809003/",
+      "source": "ARTnews",
+      "category": "museum",
+      "image": "https://www.artnews.com/wp-content/uploads/2026/12/GettyImages-2297337225.jpg?w=1024"
+    },
+    {
+      "rank": 4,
+      "titleKo": "Zero 10: 아트 바젤 마이애미 비치의 매트릭스와 디즈니랜드 사이 어딘가",
+      "titleOriginal": "Zero 10: Somewhere Between the Matrix and Disneyland at Art Basel Miami Beach",
+      "summaryKo": "기술 쇼케이스와 놀이 공원 사이 어딘가에서 Zero 10은 많은 참신함, 몇 가지 의심스러운 화면 보호기 및 진정으로 매력적인 예술을 제공합니다. 아트 바젤 마이애미 비치(Art Basel Miami Beach)의 제로 10(Zero 10) 섹션은 AI 예술, 로봇, 인터랙티브 설치물, 놀랍도록 창의적인 조각 작품을 한데 모았습니다. The Matrix와 Disneyland 사이 어딘가에 Art Basel Miami Beach의 디지털 시대 예술 전용 섹션인 Zero 10이 있습니다.",
+      "url": "https://www.artnews.com/art-news/news/art-basel-miami-beach-2026-zero-10-digital-ai-art-1234809019/",
+      "source": "ARTnews",
+      "category": "fair",
+      "image": "https://www.artnews.com/wp-content/uploads/2026/12/Print_approx_21_x_14_cm_ABMB26__Zero_10__Public_Interactions__Loa_HiRes.jpg?w=1024"
+    }
+  ]
+}
