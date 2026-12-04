@@ -12,15 +12,15 @@
     },
     "focus": [
       {
-        "title": "Brian Jungen to Represent Canada at 2028 Venice Biennale",
+        "title": "브라이언 융엔(Brian Jungen), 2028년 베니스 비엔날레 캐나다 대표로 참가",
         "why": "5개 매체가 함께 보도했습니다. 국제 미술계의 의제와 교류 흐름을 보여주는 소식입니다."
       },
       {
-        "title": "Smithsonian Appoints Shanita Brackett Director of Its African America…",
+        "title": "스미소니언, 샤니타 브라켓(Shanita Brackett) 아프리카계 미국인 박물관 관장 임명",
         "why": "3개 매체가 함께 보도했습니다. 주요 기관의 운영과 전시 지형에 영향을 줄 소식입니다."
       },
       {
-        "title": "Record-Setting Fra Bartolommeo Painting Could Net $7M at Auction",
+        "title": "기록적인 Fra Bartolommeo 그림, 경매에서 700만 달러에 팔릴 수도",
         "why": "시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
       }
     ]
@@ -120,8 +120,8 @@
       "category": "fair",
       "articleType": "news",
       "titleOriginal": "Brian Jungen to Represent Canada at 2028 Venice Biennale",
-      "titleKo": "Brian Jungen to Represent Canada at 2028 Venice Biennale",
-      "summaryKo": "Dane-zaa artist Brian Jungen, known for transforming contemporary mass-produced goods into sculptures and installations resembling traditional artifacts, has been chosen to represent Canada at the Sixty-Second Venice Biennale, to take place April 8 through November 26, 2028. His participation was an",
+      "titleKo": "브라이언 융엔(Brian Jungen), 2028년 베니스 비엔날레 캐나다 대표로 참가",
+      "summaryKo": "현대 대량 생산품을 전통 공예품과 유사한 조각 및 설치물로 변형시키는 것으로 유명한 Dane-zaa 예술가 Brian Jungen이 2028년 4월 8일부터 11월 26일까지 열리는 제62회 베니스 비엔날레에서 캐나다를 대표하도록 선정되었습니다.",
       "url": "https://www.artforum.com/news/brian-jungen-will-represent-canada-at-2028-venice-biennale-1234764978",
       "source": "Artforum",
       "sourceDomain": "artforum.com",
@@ -140,8 +140,8 @@
       "category": "museum",
       "articleType": "news",
       "titleOriginal": "Smithsonian Appoints Shanita Brackett Director of Its African American Museum",
-      "titleKo": "Smithsonian Appoints Shanita Brackett Director of Its African American Museum",
-      "summaryKo": "The Smithsonian today announced Shanita Brackett as the new permanent director of its National Museum of African American History and Culture.",
+      "titleKo": "스미소니언, 샤니타 브라켓(Shanita Brackett) 아프리카계 미국인 박물관 관장 임명",
+      "summaryKo": "스미소니언(Smithsonian)은 오늘 샤니타 브라켓(Shanita Brackett)을 국립 아프리카계 미국인 역사 문화 박물관(National Museum of African American History and Culture)의 새 상임관으로 임명했다고 발표했습니다.",
       "url": "https://www.artforum.com/news/shanita-brackett-leads-smithsonian-african-american-museum-1234765082",
       "source": "Artforum",
       "sourceDomain": "artforum.com",
@@ -160,7 +160,7 @@
       "category": "market",
       "articleType": "news",
       "titleOriginal": "Record-Setting Fra Bartolommeo Painting Could Net $7M at Auction",
-      "titleKo": "Record-Setting Fra Bartolommeo Painting Could Net $7M at Auction",
+      "titleKo": "기록적인 Fra Bartolommeo 그림, 경매에서 700만 달러에 팔릴 수도",
       "summaryKo": "",
       "url": "https://news.artnet.com/market/fra-bartolommeo-christies-auction-2844760",
       "source": "Artnet News",
@@ -180,8 +180,8 @@
       "category": "market",
       "articleType": "news",
       "titleOriginal": "Ancient Chinese bronzes from dealer’s collection pulled from auction over looting concerns",
-      "titleKo": "Ancient Chinese bronzes from dealer’s collection pulled from auction over looting concerns",
-      "summaryKo": "The three seventh-century objects were consigned to Bonhams Paris by the Belgian gallerist Gisèle Croës",
+      "titleKo": "약탈 우려로 인해 딜러가 수집한 고대 중국 청동이 경매에서 제외되었습니다",
+      "summaryKo": "7세기 작품 3점은 벨기에 갤러리스트 지젤 크로에스(Gisèle Croës)에 의해 파리 본햄스(Bonhams Paris)에 위탁되었습니다.",
       "url": "https://www.theartnewspaper.com/2026/12/02/ancient-chinese-bronzes-pulled-from-paris-sale-over-looting-allegations",
       "source": "The Art Newspaper",
       "sourceDomain": "theartnewspaper.com",
@@ -200,8 +200,8 @@
       "category": "market",
       "articleType": "news",
       "titleOriginal": "Souper result: Meissonnier silver tureen sells for record £12.1m",
-      "titleKo": "Souper result: Meissonnier silver tureen sells for record £12.1m",
-      "summaryKo": "The 18th century French Rococo masterpiece sold at Christie's yesterday from the Blaquier-Arrieta collection, becoming the most expensive piece of silver ever sold at auction",
+      "titleKo": "Souper 결과: Meissonnier 은 그릇이 기록적인 £12.1m에 판매되었습니다.",
+      "summaryKo": "Blaquier-Arrieta 컬렉션 중 어제 Christie's에서 판매된 18세기 프랑스 로코코 걸작으로, 경매에서 판매된 은품 중 가장 비싼 작품이 되었습니다.",
       "url": "https://www.theartnewspaper.com/2026/12/02/souper-result-meissonnier-silver-tureen-sells-for-record-%C2%A3121m",
       "source": "The Art Newspaper",
       "sourceDomain": "theartnewspaper.com",
