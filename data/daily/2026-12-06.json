@@ -12,15 +12,15 @@
     },
     "focus": [
       {
-        "title": "Smithsonian Appoints Shanita Brackett Director of Its African America…",
+        "title": "스미소니언, 샤니타 브라켓(Shanita Brackett) 아프리카계 미국인 박물관 관장 임명",
         "why": "7개 매체가 함께 보도했습니다. 주요 기관의 운영과 전시 지형에 영향을 줄 소식입니다."
       },
       {
-        "title": "Art Basel Miami Beach caps a year of recovery for the art market",
+        "title": "아트 바젤 마이애미 비치, 미술 시장 회복의 한 해를 마감하다",
         "why": "시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
       },
       {
-        "title": "Paris museums celebrate French Impressionist Monet 100 years after hi…",
+        "title": "파리 박물관, 프랑스 인상파 모네 사망 100주년 기념",
         "why": "9개 매체가 함께 보도했습니다. 주요 기관의 운영과 전시 지형에 영향을 줄 소식입니다."
       }
     ]
@@ -120,8 +120,8 @@
       "category": "museum",
       "articleType": "news",
       "titleOriginal": "Smithsonian Appoints Shanita Brackett Director of Its African American Museum",
-      "titleKo": "Smithsonian Appoints Shanita Brackett Director of Its African American Museum",
-      "summaryKo": "The Smithsonian today announced Shanita Brackett as the new permanent director of its National Museum of African American History and Culture, effective December 14. Brackett joined the Washington, DC, institution in 2016, the year it opened, and has held several positions there, most recently servi",
+      "titleKo": "스미소니언, 샤니타 브라켓(Shanita Brackett) 아프리카계 미국인 박물관 관장 임명",
+      "summaryKo": "스미소니언은 오늘 12월 14일부터 샤니타 브라켓(Shanita Brackett)을 국립 아프리카계 미국인 역사 문화 박물관의 새 상임관으로 임명했다고 발표했습니다. 브라켓은 개관한 해인 2016년에 워싱턴 DC에 합류했으며 그곳에서 여러 직책을 맡았으며 가장 최근에는 박물관에서 근무했습니다.",
       "url": "https://www.artforum.com/news/shanita-brackett-leads-smithsonian-african-american-museum-1234765082",
       "source": "Artforum",
       "sourceDomain": "artforum.com",
@@ -140,8 +140,8 @@
       "category": "market",
       "articleType": "news",
       "titleOriginal": "Art Basel Miami Beach caps a year of recovery for the art market",
-      "titleKo": "Art Basel Miami Beach caps a year of recovery for the art market",
-      "summaryKo": "Dealers report renewed enthusiasm among collectors following the US midterm elections, even as rising costs and more considered buying habits continue to shape business",
+      "titleKo": "아트 바젤 마이애미 비치, 미술 시장 회복의 한 해를 마감하다",
+      "summaryKo": "딜러들은 미국 중간 선거 이후 수집가들 사이에서 새로운 열의가 생겼다고 보고합니다. 비용 상승과 구매 습관에 대한 고려가 계속해서 비즈니스를 형성하고 있음에도 불구하고 말입니다.",
       "url": "https://www.theartnewspaper.com/2026/12/04/art-basel-miami-beach-caps-year-recovery-art-market",
       "source": "The Art Newspaper",
       "sourceDomain": "theartnewspaper.com",
@@ -160,8 +160,8 @@
       "category": "museum",
       "articleType": "news",
       "titleOriginal": "Paris museums celebrate French Impressionist Monet 100 years after his death",
-      "titleKo": "Paris museums celebrate French Impressionist Monet 100 years after his death",
-      "summaryKo": "Saturday marks a century since the death of renowned French Impressionist Claude Monet. Museums across the French capital are marking the centenary with exhibitions celebrating the painter. At the Musée…",
+      "titleKo": "파리 박물관, 프랑스 인상파 모네 사망 100주년 기념",
+      "summaryKo": "토요일은 프랑스의 유명한 인상파 화가 클로드 모네가 세상을 떠난 지 100주년이 되는 날입니다. 프랑스 수도 전역의 박물관에서는 화가를 기념하는 전시회로 100주년을 기념하고 있습니다. 미술관에서…",
       "url": "https://www.france24.com/en/france/20261205-paris-museums-celebrate-french-impressionist-monet-100-years-after-his-death",
       "source": "France 24",
       "sourceDomain": "france24.com",
@@ -180,8 +180,8 @@
       "category": "fair",
       "articleType": "news",
       "titleOriginal": "The Highlights From Art Basel Miami Beach 2026",
-      "titleKo": "The Highlights From Art Basel Miami Beach 2026",
-      "summaryKo": "From Abstract Expressionism dominance to a very, very tired Spider-man, the best from Art Basel Miami Beach 2026.",
+      "titleKo": "아트 바젤 마이애미 비치 2026의 하이라이트",
+      "summaryKo": "추상 표현주의의 지배력부터 매우 피곤한 스파이더맨까지, Art Basel Miami Beach 2026의 최고 작품입니다.",
       "url": "https://www.wmagazine.com/culture/art-basel-miami-beach-highlights-2026",
       "source": "W Magazine",
       "sourceDomain": "wmagazine.com",
@@ -200,8 +200,8 @@
       "category": "fair",
       "articleType": "news",
       "titleOriginal": "A Living Canvas: India Biennale at Delhi",
-      "titleKo": "A Living Canvas: India Biennale at Delhi",
-      "summaryKo": "AT Cell 11 of Purana Qila, a Partition story returns to the walls that once sheltered its refugees. One of the women whose testimony appears in filmmaker Gurinder Chadha’s video installation ‘When These Walls Talk’ — part of Sarah H Singh’s site-specific work ‘The Palace of Neon Light’ — had taken r",
+      "titleKo": "살아있는 캔버스: 델리 인도 비엔날레",
+      "summaryKo": "푸라나 킬라(Purana Qila)의 11번 셀에서 분할 이야기는 한때 난민들을 보호했던 벽으로 돌아갑니다. Sarah H Singh의 사이트 특정 작품 'The Palace of Neon Light'의 일부인 영화제작자 Gurinder Chadha의 비디오 설치 'When This Walls Talk'에 등장하는 여성 증언 중 한 명이",
       "url": "https://www.tribuneindia.com/news/spectrum/a-living-canvas-india-biennale-at-delhi",
       "source": "The Tribune",
       "sourceDomain": "tribuneindia.com",
