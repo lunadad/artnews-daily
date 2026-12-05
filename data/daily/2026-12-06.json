@@ -1,0 +1,218 @@
+{
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T07:41:52.000+09:00",
+  "briefing": {
+    "headline": "오늘은 기관 신호가 가장 두드러집니다.",
+    "distribution": {
+      "market": 1,
+      "museum": 2,
+      "fair": 2,
+      "artist": 0,
+      "general": 0
+    },
+    "focus": [
+      {
+        "title": "Smithsonian Appoints Shanita Brackett Director of Its African America…",
+        "why": "7개 매체가 함께 보도했습니다. 주요 기관의 운영과 전시 지형에 영향을 줄 소식입니다."
+      },
+      {
+        "title": "Art Basel Miami Beach caps a year of recovery for the art market",
+        "why": "시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
+      },
+      {
+        "title": "Paris museums celebrate French Impressionist Monet 100 years after hi…",
+        "why": "9개 매체가 함께 보도했습니다. 주요 기관의 운영과 전시 지형에 영향을 줄 소식입니다."
+      }
+    ]
+  },
+  "domestic": {
+    "headline": "오늘 국내 미술계는 미술관·기관 신호가 두드러집니다.",
+    "distribution": {
+      "market": 1,
+      "museum": 2,
+      "fair": 0,
+      "artist": 0,
+      "general": 2
+    },
+    "items": [
+      {
+        "rank": 1,
+        "score": 68,
+        "category": "market",
+        "articleType": "news",
+        "title": "케이옥션, 최대주주 자사주 50만주 무상수증…소각 예정",
+        "summary": "[서울=뉴시스] 김경택 기자 = 미술품 경매회사 케이옥션은 최대주주인 티에이어드바이저 유한회사로부터 자사주 50만주를 무상 취득한다고 3일 밝혔다.취득 예상 기간은 내년 1월 4~8일이며 수증일로부터 1개월 이내에 전량 소각할 예정이다.회사 측에 따르면 티에이어드바이저는 지난 2023년 10월부터 올해까지 케이옥션 주식 94만1109주를 장내에서 매수했다...",
+        "url": "https://www.newsis.com/view/NISX20261203_0003893792",
+        "source": "뉴시스",
+        "publishedAt": "2026-12-03T01:00:59.000Z",
+        "coverage": 2,
+        "qualityCoverage": 1,
+        "resolved": true,
+        "image": "https://img1.newsis.com/2026/12/03/NISI20261203_0002309342_web.jpg"
+      },
+      {
+        "rank": 2,
+        "score": 63,
+        "category": "museum",
+        "articleType": "news",
+        "title": "대구미술관 신임 관장에 고원석 한국예술종합학교 교수 내정",
+        "summary": "대구시는 신임 대구미술관장으로 고원석 한국예술종합학교 겸임교수(사진)를 내정했다고 3일 밝혔다. 고 내정자는 경희대에서 예술경영을 전공하고 아르코미술관, 국립아시아문화전당, 부산시립미술관, 서울시립미술관 등 주요 공공기관과 베이징 아트미아재단, 라인문화재단 등 국내외…",
+        "url": "https://www.donga.com/news/Culture/article/all/20261203/135139727/1",
+        "source": "동아일보",
+        "publishedAt": "2026-12-03T09:24:30.000Z",
+        "coverage": 13,
+        "qualityCoverage": 2,
+        "resolved": true,
+        "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/03/135139745.1.jpg"
+      },
+      {
+        "rank": 3,
+        "score": 63,
+        "category": "general",
+        "articleType": "news",
+        "title": "윤형근부터 샘바이펜까지…PKM갤러리, 아트바젤 마이애미 참가",
+        "summary": "[서울=뉴시스] 박현주 미술전문 기자 = 단색화의 거장 윤형근부터 대중문화의 이미지를 회화로 재해석하는 샘바이펜까지 한국 미술의 다양한 세대를 아우르는 작품들이 미국 마이애미에 나왔다.PKM갤러리는 오는 6일(현지시간)까지 미국 마이애미 비치 컨벤션센터에서 열리는 '아트바젤 마이애미 비치 2026'에 윤형근, 정현, 코디 최, 이원우, 이근민, 샘바이펜 등..",
+        "url": "https://www.newsis.com/view/NISX20261204_0003896701",
+        "source": "뉴시스",
+        "publishedAt": "2026-12-04T09:05:12.000Z",
+        "coverage": 3,
+        "qualityCoverage": 2,
+        "resolved": true,
+        "image": "https://img1.newsis.com/2026/12/04/NISI20261204_0002311304_web.jpg"
+      },
+      {
+        "rank": 4,
+        "score": 58,
+        "category": "general",
+        "articleType": "event",
+        "title": "K미술도 '여의도 시대' 열린다…\"종로·강남만으로 부족\"",
+        "summary": "신영증권 본사에는 '아트살롱 드 아씨'가 자리잡았으며 서여의도 시그니처 건물에는 '오케이 아트갤러리'가 무료 관람객들을 맞는다. 종로구에는 갤러리현대나 학고재, 국제갤러리 등 국내 대표 갤러리가 모여 있으며 한남동에는 삼성이 이끄는 리움미술관을 중심으로 권역이 형성됐다.",
+        "url": "https://www.mt.co.kr/culture/2026/12/05/2026120309333154823",
+        "source": "머니투데이",
+        "publishedAt": "2026-12-05T20:18:29.000Z",
+        "coverage": 1,
+        "qualityCoverage": 1,
+        "resolved": true,
+        "image": "https://thumb.mt.co.kr/cdn-cgi/image/f=avif/21/2026/12/2026120309333154823_1.jpg"
+      },
+      {
+        "rank": 5,
+        "score": 48,
+        "category": "museum",
+        "articleType": "news",
+        "title": "'800년, 국보 하회탈의 비밀'…송강미술관서 내년 3월까지 전시",
+        "summary": "경북 안동 송강미술관은 12일부터 내년 3월 28일까지 특별기획전 '800년, 국보 하회탈의 비밀'을 연다고 밝혔다.올해 안동문화예술의전당에서 시작해 충북 증평민 …",
+        "url": "https://www.news1.kr/local/daegu-gyeongbuk/6373555",
+        "source": "뉴스1",
+        "publishedAt": "2026-12-04T23:00:00.000Z",
+        "coverage": 1,
+        "qualityCoverage": 1,
+        "resolved": true,
+        "image": "https://i3n.news1.kr/system/photos/2026/12/2/8244082/high.jpg"
+      }
+    ]
+  },
+  "top5": [
+    {
+      "id": "d6c972c4cf9e",
+      "rank": 1,
+      "score": 102,
+      "category": "museum",
+      "articleType": "news",
+      "titleOriginal": "Smithsonian Appoints Shanita Brackett Director of Its African American Museum",
+      "titleKo": "Smithsonian Appoints Shanita Brackett Director of Its African American Museum",
+      "summaryKo": "The Smithsonian today announced Shanita Brackett as the new permanent director of its National Museum of African American History and Culture, effective December 14. Brackett joined the Washington, DC, institution in 2016, the year it opened, and has held several positions there, most recently servi",
+      "url": "https://www.artforum.com/news/shanita-brackett-leads-smithsonian-african-american-museum-1234765082",
+      "source": "Artforum",
+      "sourceDomain": "artforum.com",
+      "discoveredVia": "direct",
+      "resolved": true,
+      "publishedAt": "2026-12-03T20:21:38.000Z",
+      "coverage": 7,
+      "image": "https://www.artforum.com/wp-content/uploads/2026/12/Shanita-Brackett-Official-Headshot-.jpeg?w=650",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "2127d5d51a2f",
+      "rank": 2,
+      "score": 85,
+      "category": "market",
+      "articleType": "news",
+      "titleOriginal": "Art Basel Miami Beach caps a year of recovery for the art market",
+      "titleKo": "Art Basel Miami Beach caps a year of recovery for the art market",
+      "summaryKo": "Dealers report renewed enthusiasm among collectors following the US midterm elections, even as rising costs and more considered buying habits continue to shape business",
+      "url": "https://www.theartnewspaper.com/2026/12/04/art-basel-miami-beach-caps-year-recovery-art-market",
+      "source": "The Art Newspaper",
+      "sourceDomain": "theartnewspaper.com",
+      "discoveredVia": "google",
+      "resolved": true,
+      "publishedAt": "2026-12-04T23:24:56.000Z",
+      "coverage": 1,
+      "image": "https://cdn.sanity.io/images/cxgd3urn/production/850d71ba947955b91d703a1eaacaf030277c6917-2400x3600.jpg?rect=0,789,2400,1440&w=1200&h=720&q=85&fit=crop&auto=format",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "0941d398effe",
+      "rank": 3,
+      "score": 85,
+      "category": "museum",
+      "articleType": "news",
+      "titleOriginal": "Paris museums celebrate French Impressionist Monet 100 years after his death",
+      "titleKo": "Paris museums celebrate French Impressionist Monet 100 years after his death",
+      "summaryKo": "Saturday marks a century since the death of renowned French Impressionist Claude Monet. Museums across the French capital are marking the centenary with exhibitions celebrating the painter. At the Musée…",
+      "url": "https://www.france24.com/en/france/20261205-paris-museums-celebrate-french-impressionist-monet-100-years-after-his-death",
+      "source": "France 24",
+      "sourceDomain": "france24.com",
+      "discoveredVia": "google",
+      "resolved": true,
+      "publishedAt": "2026-12-05T10:01:52.000Z",
+      "coverage": 9,
+      "image": "https://s.france24.com/media/display/966e990c-f08f-11f1-84fb-bb901a9e300d/w:1280/p:16x9/AP26337674031742.jpg",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "431b8ab46c2c",
+      "rank": 4,
+      "score": 81,
+      "category": "fair",
+      "articleType": "news",
+      "titleOriginal": "The Highlights From Art Basel Miami Beach 2026",
+      "titleKo": "The Highlights From Art Basel Miami Beach 2026",
+      "summaryKo": "From Abstract Expressionism dominance to a very, very tired Spider-man, the best from Art Basel Miami Beach 2026.",
+      "url": "https://www.wmagazine.com/culture/art-basel-miami-beach-highlights-2026",
+      "source": "W Magazine",
+      "sourceDomain": "wmagazine.com",
+      "discoveredVia": "google",
+      "resolved": true,
+      "publishedAt": "2026-12-05T16:46:11.000Z",
+      "coverage": 4,
+      "image": "https://imgix.bustle.com/uploads/getty/2026/12/5/548582cd/miami-florida-december-02.jpg?w=1200&h=630&fit=crop&crop=faces&fm=jpg",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "268d5e9409c8",
+      "rank": 5,
+      "score": 75,
+      "category": "fair",
+      "articleType": "news",
+      "titleOriginal": "A Living Canvas: India Biennale at Delhi",
+      "titleKo": "A Living Canvas: India Biennale at Delhi",
+      "summaryKo": "AT Cell 11 of Purana Qila, a Partition story returns to the walls that once sheltered its refugees. One of the women whose testimony appears in filmmaker Gurinder Chadha’s video installation ‘When These Walls Talk’ — part of Sarah H Singh’s site-specific work ‘The Palace of Neon Light’ — had taken r",
+      "url": "https://www.tribuneindia.com/news/spectrum/a-living-canvas-india-biennale-at-delhi",
+      "source": "The Tribune",
+      "sourceDomain": "tribuneindia.com",
+      "discoveredVia": "google",
+      "resolved": true,
+      "publishedAt": "2026-12-05T22:06:44.000Z",
+      "coverage": 3,
+      "image": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYTJhOWZkNmYwLWYwZjgtMTFmMS1iZjQ2LThmMTIyOWM0OWE3YS5qcGc=",
+      "imageWidth": null,
+      "imageHeight": null
+    }
+  ],
+  "karina": null
+}
