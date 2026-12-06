@@ -1,0 +1,218 @@
+{
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-07T07:41:35.409+09:00",
+  "briefing": {
+    "headline": "오늘은 시장 신호가 가장 두드러집니다.",
+    "distribution": {
+      "market": 2,
+      "museum": 1,
+      "fair": 2,
+      "artist": 0,
+      "general": 0
+    },
+    "focus": [
+      {
+        "title": "PM Modi to Inaugurate The India Biennale’26 at Purana Qila on Dec 7",
+        "why": "7개 매체가 함께 보도했습니다. 국제 미술계의 의제와 교류 흐름을 보여주는 소식입니다."
+      },
+      {
+        "title": "Art Basel Miami Beach caps a year of recovery for the art market",
+        "why": "시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
+      },
+      {
+        "title": "Paris museums celebrate French painter Monet 100 years after his deat…",
+        "why": "7개 매체가 함께 보도했습니다. 주요 기관의 운영과 전시 지형에 영향을 줄 소식입니다."
+      }
+    ]
+  },
+  "domestic": {
+    "headline": "오늘 국내 미술계는 미술계 신호가 두드러집니다.",
+    "distribution": {
+      "market": 0,
+      "museum": 2,
+      "fair": 0,
+      "artist": 1,
+      "general": 2
+    },
+    "items": [
+      {
+        "rank": 1,
+        "score": 57,
+        "category": "general",
+        "articleType": "news",
+        "title": "윤형근부터 샘바이펜까지…PKM갤러리, 아트바젤 마이애미 참가",
+        "summary": "[서울=뉴시스] 박현주 미술전문 기자 = 단색화의 거장 윤형근부터 대중문화의 이미지를 회화로 재해석하는 샘바이펜까지 한국 미술의 다양한 세대를 아우르는 작품들이 미국 마이애미에 나왔다.PKM갤러리는 오는 6일(현지시간)까지 미국 마이애미 비치 컨벤션센터에서 열리는 '아트바젤 마이애미 비치 2026'에 윤형근, 정현, 코디 최, 이원우, 이근민, 샘바이펜 등..",
+        "url": "https://www.newsis.com/view/NISX20261204_0003896701",
+        "source": "뉴시스",
+        "publishedAt": "2026-12-04T09:05:12.000Z",
+        "coverage": 2,
+        "qualityCoverage": 2,
+        "resolved": true,
+        "image": "https://img1.newsis.com/2026/12/04/NISI20261204_0002311304_web.jpg"
+      },
+      {
+        "rank": 2,
+        "score": 54,
+        "category": "artist",
+        "articleType": "news",
+        "title": "한불 수교 140주년 청년작가 교류전 부산서 개막",
+        "summary": "",
+        "url": "https://amp.seoul.co.kr/go/20261206500124",
+        "source": "서울신문",
+        "publishedAt": "2026-12-06T13:08:23.000Z",
+        "coverage": 1,
+        "qualityCoverage": 1,
+        "resolved": true,
+        "image": "https://img.seoul.co.kr/img/upload/2026/12/06/SSC_20261206220820.jpg.webp"
+      },
+      {
+        "rank": 3,
+        "score": 50,
+        "category": "general",
+        "articleType": "news",
+        "title": "체크인 없이 아트인…미술감상하러 호텔 가는 시대",
+        "summary": "거장 작품 즐비한 메리어트 제주 숙박객 아니어도 관람할 수 있어 인천 파라다이스시티엔 3천여점 구사마 야요이 호박 설치 작품도 정년퇴직이 얼마 남지 않은 이아무개(58)씨는 최근 서울 예술의전당과 리움미술관 유료 회원에 가입했다. 평소 미술 관람을 취미 삼진 않았지만,",
+        "url": "https://www.hani.co.kr/arti/culture/travel/1290679.html",
+        "source": "한겨레",
+        "publishedAt": "2026-12-05T23:45:00.000Z",
+        "coverage": 1,
+        "qualityCoverage": 1,
+        "resolved": true,
+        "image": "https://flexible.img.hani.co.kr/flexible/normal/1000/557/imgdb/original/2026/1202/20261202503975.webp"
+      },
+      {
+        "rank": 4,
+        "score": 42,
+        "category": "museum",
+        "articleType": "news",
+        "title": "미국 독립 250주년 기념 ‘뉴욕 별 헤는 밤’ 전시 성황리 개막",
+        "summary": "미국 독립 250주년을 기념하는 특별전 ‘뉴욕 별 헤는 밤(New York A Night of Stars)’이 지난 12월 3일 뉴욕 맨해튼 첼시에 위치한 코스모스 갤러리(NY Cosmos Gallery)에서 성황리에 개막했다. 세계 현대미술의 중심지 중 하나인 뉴욕 첼시에서 열리는",
+        "url": "https://www.artkoreatv.com/news/articleView.html?idxno=105993",
+        "source": "아트코리아방송",
+        "publishedAt": "2026-12-06T07:14:13.000Z",
+        "coverage": 1,
+        "qualityCoverage": 1,
+        "resolved": true,
+        "image": "https://cdn.artkoreatv.com/news/thumbnail/202612/105993_340646_1025_v150.jpg"
+      },
+      {
+        "rank": 5,
+        "score": 42,
+        "category": "museum",
+        "articleType": "news",
+        "title": "2026부산 국제아트페어 BEXCO 2전시장에서 개최",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE40QkVKdG13X2o5cDhfSmZ2c3N5OHFXSEZ5MW1aOXJETmk2aUFrQWRzTTN2V0c3Nk81Y0FEbVM1QldXTFc1bG1OdDlhdnVNSjUwVER1dzFxbzI4ZjhyOUdKUGxxS19UX1dsYVFHbmhSLWE?oc=5",
+        "source": "아트월드뉴스",
+        "publishedAt": "2026-12-05T01:16:52.000Z",
+        "coverage": 5,
+        "qualityCoverage": 1,
+        "resolved": false,
+        "image": null
+      }
+    ]
+  },
+  "top5": [
+    {
+      "id": "e7b0e7fef3ae",
+      "rank": 1,
+      "score": 99,
+      "category": "fair",
+      "articleType": "news",
+      "titleOriginal": "PM Modi to Inaugurate The India Biennale’26 at Purana Qila on Dec 7",
+      "titleKo": "PM Modi to Inaugurate The India Biennale’26 at Purana Qila on Dec 7",
+      "summaryKo": "PM Modi inaugurates The India Biennale’26 at Purana Qila, bringing 108 days of art, architecture, and performances across 22 Delhi venues.",
+      "url": "https://pragativadi.com/pm-modi-to-inaugurate-the-india-biennale26-at-purana-qila-on-dec-7",
+      "source": "Pragativadi",
+      "sourceDomain": "pragativadi.com",
+      "discoveredVia": "google",
+      "resolved": true,
+      "publishedAt": "2026-12-06T21:22:37.000Z",
+      "coverage": 7,
+      "image": "https://pragativadi.com/wp-content/uploads/2026/10/%E2%80%8BPM-Modi-Highlights-UN-Limitations-Warns-Trade-and-Technology-Are-Being-Weaponised-at-NDTV-World-Summit.jpg",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "2127d5d51a2f",
+      "rank": 2,
+      "score": 79,
+      "category": "market",
+      "articleType": "news",
+      "titleOriginal": "Art Basel Miami Beach caps a year of recovery for the art market",
+      "titleKo": "Art Basel Miami Beach caps a year of recovery for the art market",
+      "summaryKo": "Dealers report renewed enthusiasm among collectors following the US midterm elections, even as rising costs and more considered buying habits continue to shape business",
+      "url": "https://www.theartnewspaper.com/2026/12/04/art-basel-miami-beach-caps-year-recovery-art-market",
+      "source": "The Art Newspaper",
+      "sourceDomain": "theartnewspaper.com",
+      "discoveredVia": "google",
+      "resolved": true,
+      "publishedAt": "2026-12-04T23:24:56.000Z",
+      "coverage": 1,
+      "image": "https://cdn.sanity.io/images/cxgd3urn/production/850d71ba947955b91d703a1eaacaf030277c6917-2400x3600.jpg?rect=0,789,2400,1440&w=1200&h=720&q=85&fit=crop&auto=format",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "35bddffb7c7a",
+      "rank": 3,
+      "score": 74,
+      "category": "museum",
+      "articleType": "news",
+      "titleOriginal": "Paris museums celebrate French painter Monet 100 years after his death, in photos",
+      "titleKo": "Paris museums celebrate French painter Monet 100 years after his death, in photos",
+      "summaryKo": "",
+      "url": "https://www.guardonline.com/news/world/paris-museums-celebrate-french-painter-monet-100-years-after-his-death-in-photos/article_70ad2575-38ce-53f3-b117-f2e3b7474305.html",
+      "source": "The Batesville Daily Guard",
+      "sourceDomain": "guardonline.com",
+      "discoveredVia": "google",
+      "resolved": true,
+      "publishedAt": "2026-12-05T08:53:40.000Z",
+      "coverage": 7,
+      "image": null,
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "3fc1fae72afe",
+      "rank": 4,
+      "score": 74,
+      "category": "market",
+      "articleType": "news",
+      "titleOriginal": "Ancient Chinese bronzes from dealer’s collection pulled from auction over looting concerns",
+      "titleKo": "Ancient Chinese bronzes from dealer’s collection pulled from auction over looting concerns",
+      "summaryKo": "The three seventh-century objects were consigned to Bonhams Paris by the Belgian gallerist Gisèle Croës",
+      "url": "https://www.theartnewspaper.com/2026/12/02/ancient-chinese-bronzes-pulled-from-paris-sale-over-looting-allegations",
+      "source": "The Art Newspaper",
+      "sourceDomain": "theartnewspaper.com",
+      "discoveredVia": "direct",
+      "resolved": true,
+      "publishedAt": "2026-12-02T16:57:13.000Z",
+      "coverage": 1,
+      "image": "https://cdn.sanity.io/images/cxgd3urn/production/a86782b206a558cfb3d355918518e1282f60911f-960x480.jpg?w=460",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "431b8ab46c2c",
+      "rank": 5,
+      "score": 67,
+      "category": "fair",
+      "articleType": "news",
+      "titleOriginal": "The Highlights From Art Basel Miami Beach 2026",
+      "titleKo": "The Highlights From Art Basel Miami Beach 2026",
+      "summaryKo": "From Abstract Expressionism dominance to a very, very tired Spider-man, the best from Art Basel Miami Beach 2026.",
+      "url": "https://www.wmagazine.com/culture/art-basel-miami-beach-highlights-2026",
+      "source": "W Magazine",
+      "sourceDomain": "wmagazine.com",
+      "discoveredVia": "google",
+      "resolved": true,
+      "publishedAt": "2026-12-05T16:46:11.000Z",
+      "coverage": 4,
+      "image": "https://imgix.bustle.com/uploads/getty/2026/12/5/548582cd/miami-florida-december-02.jpg?w=1200&h=630&fit=crop&crop=faces&fm=jpg",
+      "imageWidth": null,
+      "imageHeight": null
+    }
+  ],
+  "karina": null
+}
