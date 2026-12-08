@@ -1,0 +1,218 @@
+{
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T07:41:54.208+09:00",
+  "briefing": {
+    "headline": "오늘은 시장 신호가 가장 두드러집니다.",
+    "distribution": {
+      "market": 3,
+      "museum": 1,
+      "fair": 0,
+      "artist": 0,
+      "general": 1
+    },
+    "focus": [
+      {
+        "title": "Sotheby’s $41.6 M. Lalanne Sale Caps a Record Year for the Artists",
+        "why": "시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
+      },
+      {
+        "title": "Frank Miller, influential comic book creator behind ‘Batman: The Dark…",
+        "why": "10개 매체가 함께 보도했습니다. 미술계 전반의 흐름을 이해하는 데 주목할 소식입니다."
+      },
+      {
+        "title": "Phillips Stages Priciest U.S. Watch Auction Ever, at $110.1 M., Led b…",
+        "why": "시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
+      }
+    ]
+  },
+  "domestic": {
+    "headline": "오늘 국내 미술계는 미술관·기관 신호가 두드러집니다.",
+    "distribution": {
+      "market": 2,
+      "museum": 2,
+      "fair": 1,
+      "artist": 0,
+      "general": 0
+    },
+    "items": [
+      {
+        "rank": 1,
+        "score": 81,
+        "category": "fair",
+        "articleType": "news",
+        "title": "서울도시건축비엔날레 내년 주제 ‘오픈 서울’…AI로 시민 목소리 담는다",
+        "summary": "",
+        "url": "https://www.sedaily.com/article/20124145",
+        "source": "서울경제",
+        "publishedAt": "2026-12-08T05:51:46.000Z",
+        "coverage": 11,
+        "qualityCoverage": 3,
+        "resolved": true,
+        "image": null
+      },
+      {
+        "rank": 2,
+        "score": 68,
+        "category": "museum",
+        "articleType": "news",
+        "title": "국립현대미술관, '소망나무' 행사…아동 미술 심리치료 지원",
+        "summary": "(서울=연합뉴스) 김예나 기자 = 국립현대미술관은 내년 1월 10일까지 서울관에서 관람객 참여형 예술 나눔 행사인 'MMCA 소망나무'를 연다고...",
+        "url": "https://www.yna.co.kr/view/AKR20261208166300005",
+        "source": "연합뉴스",
+        "publishedAt": "2026-12-08T08:37:07.000Z",
+        "coverage": 5,
+        "qualityCoverage": 2,
+        "resolved": true,
+        "image": "https://img4.yna.co.kr/etc/inner/KR/2026/12/08/AKR20261208166300005_02_i_P4.jpg"
+      },
+      {
+        "rank": 3,
+        "score": 68,
+        "category": "market",
+        "articleType": "news",
+        "title": "[기고] 예술의 가치가 존중받는 미술시장을 향해",
+        "summary": "[기고] 예술의 가치가 존중받는 미술시장을 향해, 오피니언",
+        "url": "https://www.hankyung.com/article/2026120743597",
+        "source": "한국경제",
+        "publishedAt": "2026-12-07T06:53:53.000Z",
+        "coverage": 1,
+        "qualityCoverage": 1,
+        "resolved": true,
+        "image": "https://static.hankyung.com/img/logo/logo-news-sns.png?v=20201130"
+      },
+      {
+        "rank": 4,
+        "score": 66,
+        "category": "market",
+        "articleType": "news",
+        "title": "연말 미술시장 온도차…마이애미 아트바젤 7만6000명 방문",
+        "summary": "[서울=뉴시스] 박현주 미술전문 기자 = 세계 미술시장의 연말 흐름을 가늠할 수 있는 '아트바젤 마이애미 비치(Art Basel Miami Beach) 2026'이 6일(현지시간) 폐막했다. 아트바젤 측에 따르면 올해 24회를 맞은 이번 행사에는 세계 40여개 국가와 지역에서 272개 갤러리가 참가했다. 지난 2~3일 VIP 프리뷰를 시작으로 6일까지 미국..",
+        "url": "https://www.newsis.com/view/NISX20261207_0003898311",
+        "source": "뉴시스",
+        "publishedAt": "2026-12-07T01:43:31.000Z",
+        "coverage": 1,
+        "qualityCoverage": 1,
+        "resolved": true,
+        "image": "https://img1.newsis.com/2026/12/07/NISI20261207_0002312428_web.jpg"
+      },
+      {
+        "rank": 5,
+        "score": 64,
+        "category": "museum",
+        "articleType": "news",
+        "title": "박대출 \"국립현대미술관 진주관 예산 신속 집행 촉구\"",
+        "summary": "국비로 타당성 조사 마쳐…부지·건물 정해진 사업 발목 잡기 박대출 국민의힘 의원(경남 진주갑)이 7일 국회 소통관에서 기자회견을 열고 국립현대미술관 진주관 예산의 신속 집행을 촉구했다.박 의원에 따르면 국립현대미술관 진주 …",
+        "url": "https://www.news1.kr/local/busan-gyeongnam/6378338",
+        "source": "뉴스1",
+        "publishedAt": "2026-12-07T04:22:39.000Z",
+        "coverage": 17,
+        "qualityCoverage": 2,
+        "resolved": true,
+        "image": "https://i3n.news1.kr/system/photos/2026/12/7/8250905/high.jpg"
+      }
+    ]
+  },
+  "top5": [
+    {
+      "id": "1ee0d7ee3507",
+      "rank": 1,
+      "score": 94,
+      "category": "market",
+      "articleType": "news",
+      "titleOriginal": "Sotheby’s $41.6 M. Lalanne Sale Caps a Record Year for the Artists",
+      "titleKo": "Sotheby’s $41.6 M. Lalanne Sale Caps a Record Year for the Artists",
+      "summaryKo": "Sotheby’s sold all 31 lots in its dedicated Les Lalanne auction, bringing its annual sales for the French artists to a record $133.4 million.",
+      "url": "https://www.artnews.com/art-news/market/sothebys-les-lalanne-auction-record-2026-1234809853",
+      "source": "ARTnews.com",
+      "sourceDomain": "artnews.com",
+      "discoveredVia": "google",
+      "resolved": true,
+      "publishedAt": "2026-12-08T20:20:00.000Z",
+      "coverage": 1,
+      "image": "https://www.artnews.com/wp-content/uploads/2026/12/Francois-Xavier-Lalanne-Three-Mouton-de-Pierre-and-Two-Agneau.jpg.jpg?w=1024",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "7ed2d7524421",
+      "rank": 2,
+      "score": 93,
+      "category": "general",
+      "articleType": "news",
+      "titleOriginal": "Frank Miller, influential comic book creator behind ‘Batman: The Dark Knight Returns,’ ‘Sin City,’ dies at 69",
+      "titleKo": "Frank Miller, influential comic book creator behind ‘Batman: The Dark Knight Returns,’ ‘Sin City,’ dies at 69",
+      "summaryKo": "-Award-winning writer, artist reshaped comic book industry with landmark works featuring Batman, Daredevil, influencing generations of creators | Anadolu",
+      "url": "https://aa.com.tr/en/culture/frank-miller-influential-comic-book-creator-behind-batman-the-dark-knight-returns-sin-city-dies-at-69/4152464",
+      "source": "Anadolu Ajansı",
+      "sourceDomain": "com.tr",
+      "discoveredVia": "google",
+      "resolved": true,
+      "publishedAt": "2026-12-08T21:00:56.000Z",
+      "coverage": 10,
+      "image": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/08/thumbs_b_c_45b328f3349ec6c98ff7dade51da0c18.jpg",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "0e7d49c3bebf",
+      "rank": 3,
+      "score": 91,
+      "category": "market",
+      "articleType": "news",
+      "titleOriginal": "Phillips Stages Priciest U.S. Watch Auction Ever, at $110.1 M., Led by an F.P.Journe That Fetched $8.8 M.",
+      "titleKo": "Phillips Stages Priciest U.S. Watch Auction Ever, at $110.1 M., Led by an F.P.Journe That Fetched $8.8 M.",
+      "summaryKo": "Phillips staged a record-setting $110.1 million sale of timepieces at its New York saleroom, led by an F.P.Journe that fetched $8.8 million.",
+      "url": "https://www.artnews.com/art-news/market/phillips-stages-priciest-watch-auction-ever-1234809516",
+      "source": "ARTnews.com",
+      "sourceDomain": "artnews.com",
+      "discoveredVia": "google",
+      "resolved": true,
+      "publishedAt": "2026-12-07T19:15:00.000Z",
+      "coverage": 1,
+      "image": "https://www.artnews.com/wp-content/uploads/2026/12/Phillips-watch-sale-December-2026.jpg?w=1024",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "e224980e6029",
+      "rank": 4,
+      "score": 87,
+      "category": "market",
+      "articleType": "news",
+      "titleOriginal": "Michael Jackson’s Thriller jacket sells at auction for record $13.3 million",
+      "titleKo": "Michael Jackson’s Thriller jacket sells at auction for record $13.3 million",
+      "summaryKo": "Michael Jackson's iconic red-and-black leather jacket from the Thriller music video sells at an Abu Dhabi auction for a record $13.33 million.",
+      "url": "https://ukrmedia.news/en/show-biz/michael-jackson-thriller-jacket-sold",
+      "source": "UkrMedia News",
+      "sourceDomain": "ukrmedia.news",
+      "discoveredVia": "google",
+      "resolved": true,
+      "publishedAt": "2026-12-08T15:56:52.000Z",
+      "coverage": 2,
+      "image": "https://ukrmedia.news/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-08-at-17.49.38.jpeg",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "ee4b4b88f7c3",
+      "rank": 5,
+      "score": 77,
+      "category": "museum",
+      "articleType": "news",
+      "titleOriginal": "Shanita Brackett Named Director Of Smithsonian’s National Museum of African American History And Culture",
+      "titleKo": "Shanita Brackett Named Director Of Smithsonian’s National Museum of African American History And Culture",
+      "summaryKo": "Shanita Brackett will lead the Smithsonian’s African American history museum as it faces political scrutiny and a leadership transition.",
+      "url": "https://www.blackenterprise.com/shanita-brackett-smithsonian-national-museum-of-african-american-history-and-culture",
+      "source": "Black Enterprise",
+      "sourceDomain": "blackenterprise.com",
+      "discoveredVia": "google",
+      "resolved": true,
+      "publishedAt": "2026-12-08T16:02:18.000Z",
+      "coverage": 4,
+      "image": "https://blackenterprise-prod.b-cdn.net/wp-content/blogs.dir/1/files/2025/04/1024px-National_Museum_of_African_American_History_and_Culture_in_February_2020.jpg",
+      "imageWidth": null,
+      "imageHeight": null
+    }
+  ],
+  "karina": null
+}
