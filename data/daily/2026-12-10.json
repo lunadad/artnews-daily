@@ -12,15 +12,15 @@
     },
     "focus": [
       {
-        "title": "Mark Leckey Chosen as Great Britain’s Representative at the 2028 Veni…",
+        "title": "마크 레키(Mark Leckey), 2028 베니스 비엔날레 영국 대표로 선정",
         "why": "9개 매체가 함께 보도했습니다. 국제 미술계의 의제와 교류 흐름을 보여주는 소식입니다."
       },
       {
-        "title": "Princess Diana’s Little Black ‘Revenge’ Dress Fetches $7.2 M. at Soth…",
+        "title": "다이애나 왕세자비의 리틀 블랙 '복수' 드레스가 소더비에서 720만 달러에 낙찰되어 모든 패션 의류에 대한 기록을 세웠습니다.",
         "why": "시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
       },
       {
-        "title": "'Dune' exhibition to open at Abu Dhabi Natural History Museum",
+        "title": "아부다비 자연사박물관에서 '듄' 전시회 개막",
         "why": "5개 매체가 함께 보도했습니다. 주요 기관의 운영과 전시 지형에 영향을 줄 소식입니다."
       }
     ]
@@ -120,8 +120,8 @@
       "category": "fair",
       "articleType": "news",
       "titleOriginal": "Mark Leckey Chosen as Great Britain’s Representative at the 2028 Venice Biennale",
-      "titleKo": "Mark Leckey Chosen as Great Britain’s Representative at the 2028 Venice Biennale",
-      "summaryKo": "In 2008, the artist was the recipient of the Turner Prize and he also participated in the 55th Venice Biennale in 2013.",
+      "titleKo": "마크 레키(Mark Leckey), 2028 베니스 비엔날레 영국 대표로 선정",
+      "summaryKo": "2008년 터너상을 수상했으며, 2013년 제55회 베니스 비엔날레에도 참여했다.",
       "url": "https://www.artnews.com/art-news/news/mark-leckey-british-pavilion-2028-venice-biennale-1234810078",
       "source": "ARTnews.com",
       "sourceDomain": "artnews.com",
@@ -140,8 +140,8 @@
       "category": "market",
       "articleType": "news",
       "titleOriginal": "Princess Diana’s Little Black ‘Revenge’ Dress Fetches $7.2 M. at Sotheby’s, Record for Any Fashion Garment",
-      "titleKo": "Princess Diana’s Little Black ‘Revenge’ Dress Fetches $7.2 M. at Sotheby’s, Record for Any Fashion Garment",
-      "summaryKo": "The previous high for a Diana-worn garment was $1.1 million.",
+      "titleKo": "다이애나 왕세자비의 리틀 블랙 '복수' 드레스가 소더비에서 720만 달러에 낙찰되어 모든 패션 의류에 대한 기록을 세웠습니다.",
+      "summaryKo": "다이애나가 착용한 의류의 이전 최고가는 110만 달러였습니다.",
       "url": "https://www.artnews.com/art-news/market/princess-diana-revenge-dress-sothebys-record-fashion-1234810113",
       "source": "ARTnews",
       "sourceDomain": "artnews.com",
@@ -160,7 +160,7 @@
       "category": "museum",
       "articleType": "news",
       "titleOriginal": "'Dune' exhibition to open at Abu Dhabi Natural History Museum",
-      "titleKo": "'Dune' exhibition to open at Abu Dhabi Natural History Museum",
+      "titleKo": "아부다비 자연사박물관에서 '듄' 전시회 개막",
       "summaryKo": "",
       "url": "https://www.gdnonline.com/Details/1415409/Dune-exhibition-to-open-at-Abu-Dhabi-Natural-History-Museum",
       "source": "Gulf Daily News (Bahrain)",
@@ -180,8 +180,8 @@
       "category": "market",
       "articleType": "news",
       "titleOriginal": "Art Basel Miami Beach caps a year of recovery for the art market",
-      "titleKo": "Art Basel Miami Beach caps a year of recovery for the art market",
-      "summaryKo": "Dealers report renewed enthusiasm among collectors following the US midterm elections, even as rising costs and more considered buying habits continue to shape business",
+      "titleKo": "아트 바젤 마이애미 비치, 미술 시장 회복의 한 해를 마감하다",
+      "summaryKo": "딜러들은 미국 중간선거 이후 수집가들 사이에서 새로운 열정이 생겼다고 보고합니다. 비용 상승과 구매 습관에 대한 고려가 계속해서 비즈니스를 형성하고 있음에도 불구하고 말입니다.",
       "url": "https://www.theartnewspaper.com/2026/12/04/art-basel-miami-beach-caps-year-recovery-art-market",
       "source": "The Art Newspaper",
       "sourceDomain": "theartnewspaper.com",
@@ -200,7 +200,7 @@
       "category": "market",
       "articleType": "news",
       "titleOriginal": "Artprice by Artmarket.com launches Artprice Visual Search: the proprietary AI freeing collectors from the keyword barrier across 24 centuries of art history",
-      "titleKo": "Artprice by Artmarket.com launches Artprice Visual Search: the proprietary AI freeing collectors from the keyword barrier across 24 centuries of art history",
+      "titleKo": "Artmarket.com의 Artprice, Artprice Visual Search 출시: 24세기 미술사에 걸쳐 키워드 장벽으로부터 수집가를 해방시키는 독점 AI",
       "summaryKo": "",
       "url": "https://themalaysianreserve.com/2026/12/09/artprice-by-artmarket-com-launches-artprice-visual-search-the-proprietary-ai-freeing-collectors-from-the-keyword-barrier-across-24-centuries-of-art-history/amp",
       "source": "The Malaysian Reserve",
