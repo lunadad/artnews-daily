@@ -1,0 +1,218 @@
+{
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T07:42:01.850+09:00",
+  "briefing": {
+    "headline": "오늘은 시장 신호가 가장 두드러집니다.",
+    "distribution": {
+      "market": 3,
+      "museum": 1,
+      "fair": 1,
+      "artist": 0,
+      "general": 0
+    },
+    "focus": [
+      {
+        "title": "Mark Leckey Chosen as Great Britain’s Representative at the 2028 Veni…",
+        "why": "9개 매체가 함께 보도했습니다. 국제 미술계의 의제와 교류 흐름을 보여주는 소식입니다."
+      },
+      {
+        "title": "Princess Diana’s Little Black ‘Revenge’ Dress Fetches $7.2 M. at Soth…",
+        "why": "시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
+      },
+      {
+        "title": "'Dune' exhibition to open at Abu Dhabi Natural History Museum",
+        "why": "5개 매체가 함께 보도했습니다. 주요 기관의 운영과 전시 지형에 영향을 줄 소식입니다."
+      }
+    ]
+  },
+  "domestic": {
+    "headline": "오늘 국내 미술계는 시장·경매 신호가 두드러집니다.",
+    "distribution": {
+      "market": 2,
+      "museum": 1,
+      "fair": 1,
+      "artist": 1,
+      "general": 0
+    },
+    "items": [
+      {
+        "rank": 1,
+        "score": 81,
+        "category": "fair",
+        "articleType": "news",
+        "title": "서울도시건축비엔날레 내년 주제 ‘오픈 서울’…AI로 시민 목소리 담는다",
+        "summary": "서울시가 시민의 목소리를 도시·건축에 반영하는 새로운 서울도시건축비엔날레를 선보인다. 인공지능(AI)을 활용해 시민 의견을 수렴하고 서울의 젊은 건축가들이 이를 건축적 해법으로 구현하는 것이 핵심이다. 내년 출범 10주년을 맞아 국제교류도 확대한다. 서울시는 8일 서울",
+        "url": "https://www.sedaily.com/article/20124145",
+        "source": "서울경제",
+        "publishedAt": "2026-12-08T05:51:46.000Z",
+        "coverage": 13,
+        "qualityCoverage": 3,
+        "resolved": true,
+        "image": "https://wimg.sedaily.com/news/cms/2026/12/08/news-p.v1.20261208.27ce9e2d1a704e2496bcec51def71109_Z1.jpg"
+      },
+      {
+        "rank": 2,
+        "score": 62,
+        "category": "market",
+        "articleType": "news",
+        "title": "[기고] 예술의 가치가 존중받는 미술시장을 향해",
+        "summary": "[기고] 예술의 가치가 존중받는 미술시장을 향해, 오피니언",
+        "url": "https://www.hankyung.com/article/2026120743597",
+        "source": "한국경제",
+        "publishedAt": "2026-12-07T06:53:53.000Z",
+        "coverage": 1,
+        "qualityCoverage": 1,
+        "resolved": true,
+        "image": "https://static.hankyung.com/img/logo/logo-news-sns.png?v=20201130"
+      },
+      {
+        "rank": 3,
+        "score": 60,
+        "category": "museum",
+        "articleType": "news",
+        "title": "국립현대미술관, '소망나무' 행사…아동 미술 심리치료 지원",
+        "summary": "(서울=연합뉴스) 김예나 기자 = 국립현대미술관은 내년 1월 10일까지 서울관에서 관람객 참여형 예술 나눔 행사인 'MMCA 소망나무'를 연다고...",
+        "url": "https://www.yna.co.kr/view/AKR20261208166300005",
+        "source": "연합뉴스",
+        "publishedAt": "2026-12-08T08:37:07.000Z",
+        "coverage": 6,
+        "qualityCoverage": 2,
+        "resolved": true,
+        "image": "https://img4.yna.co.kr/etc/inner/KR/2026/12/08/AKR20261208166300005_02_i_P4.jpg"
+      },
+      {
+        "rank": 4,
+        "score": 60,
+        "category": "market",
+        "articleType": "news",
+        "title": "연말 미술시장 온도차…마이애미 아트바젤 7만6000명 방문",
+        "summary": "[서울=뉴시스] 박현주 미술전문 기자 = 세계 미술시장의 연말 흐름을 가늠할 수 있는 '아트바젤 마이애미 비치(Art Basel Miami Beach) 2026'이 6일(현지시간) 폐막했다. 아트바젤 측에 따르면 올해 24회를 맞은 이번 행사에는 세계 40여개 국가와 지역에서 272개 갤러리가 참가했다. 지난 2~3일 VIP 프리뷰를 시작으로 6일까지 미국..",
+        "url": "https://www.newsis.com/view/NISX20261207_0003898311",
+        "source": "뉴시스",
+        "publishedAt": "2026-12-07T01:43:31.000Z",
+        "coverage": 1,
+        "qualityCoverage": 1,
+        "resolved": true,
+        "image": "https://img1.newsis.com/2026/12/07/NISI20261207_0002312428_web.jpg"
+      },
+      {
+        "rank": 5,
+        "score": 60,
+        "category": "artist",
+        "articleType": "news",
+        "title": "상상이 현실이 되는 공간…이화익갤러리 박기일 개인전",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5yVmFwTEExY2pEVnpSZkpKZ1FscWE3aFVmb09sVFdFbzl0SENidlNQRGowZ1ZYU2RLWjRBNVZld0F3MjNTRlJ1UDl1Y0hRa1lfZ2JzRldQMFBJenQ0SEJjSmJRTGgtMnFsTjFqRVB3cFh1QXVDRXF3b9IBeEFVX3lxTE5yVmFwTEExY2pEVnpSZkpKZ1FscWE3aFVmb09sVFdFbzl0SENidlNQRGowZ1ZYU2RLWjRBNVZld0F3MjNTRlJ1UDl1Y0hRa1lfZ2JzRldQMFBJenQ0SEJjSmJRTGgtMnFsTjFqRVB3cFh1QXVDRXF3bw?oc=5",
+        "source": "뉴시스",
+        "publishedAt": "2026-12-09T05:14:27.000Z",
+        "coverage": 2,
+        "qualityCoverage": 2,
+        "resolved": false,
+        "image": null
+      }
+    ]
+  },
+  "top5": [
+    {
+      "id": "d46e26fa88e9",
+      "rank": 1,
+      "score": 116,
+      "category": "fair",
+      "articleType": "news",
+      "titleOriginal": "Mark Leckey Chosen as Great Britain’s Representative at the 2028 Venice Biennale",
+      "titleKo": "Mark Leckey Chosen as Great Britain’s Representative at the 2028 Venice Biennale",
+      "summaryKo": "In 2008, the artist was the recipient of the Turner Prize and he also participated in the 55th Venice Biennale in 2013.",
+      "url": "https://www.artnews.com/art-news/news/mark-leckey-british-pavilion-2028-venice-biennale-1234810078",
+      "source": "ARTnews.com",
+      "sourceDomain": "artnews.com",
+      "discoveredVia": "google",
+      "resolved": true,
+      "publishedAt": "2026-12-09T15:55:00.000Z",
+      "coverage": 9,
+      "image": "https://www.artnews.com/wp-content/uploads/2026/12/2026_BM_MarkLeckey-79.jpeg?w=1024",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "0b36eadb3327",
+      "rank": 2,
+      "score": 94,
+      "category": "market",
+      "articleType": "news",
+      "titleOriginal": "Princess Diana’s Little Black ‘Revenge’ Dress Fetches $7.2 M. at Sotheby’s, Record for Any Fashion Garment",
+      "titleKo": "Princess Diana’s Little Black ‘Revenge’ Dress Fetches $7.2 M. at Sotheby’s, Record for Any Fashion Garment",
+      "summaryKo": "The previous high for a Diana-worn garment was $1.1 million.",
+      "url": "https://www.artnews.com/art-news/market/princess-diana-revenge-dress-sothebys-record-fashion-1234810113",
+      "source": "ARTnews",
+      "sourceDomain": "artnews.com",
+      "discoveredVia": "direct",
+      "resolved": true,
+      "publishedAt": "2026-12-09T17:58:16.000Z",
+      "coverage": 1,
+      "image": "https://www.artnews.com/wp-content/uploads/2026/12/Princess-Diana-wearing-the-Revenge-Dress_Photo-by-Jayne-Fincher-for-Getty-Images_Licensed-for-Editorial-by-Sothebys.jpg?w=400",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "9ed7268c4fc4",
+      "rank": 3,
+      "score": 93,
+      "category": "museum",
+      "articleType": "news",
+      "titleOriginal": "'Dune' exhibition to open at Abu Dhabi Natural History Museum",
+      "titleKo": "'Dune' exhibition to open at Abu Dhabi Natural History Museum",
+      "summaryKo": "",
+      "url": "https://www.gdnonline.com/Details/1415409/Dune-exhibition-to-open-at-Abu-Dhabi-Natural-History-Museum",
+      "source": "Gulf Daily News (Bahrain)",
+      "sourceDomain": "gdnonline.com",
+      "discoveredVia": "google",
+      "resolved": true,
+      "publishedAt": "2026-12-09T18:47:42.000Z",
+      "coverage": 5,
+      "image": "https://www.gdnonline.com/gdnimages/20261209/20261209213851WebsiteSize(5).jpg",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "2127d5d51a2f",
+      "rank": 4,
+      "score": 73,
+      "category": "market",
+      "articleType": "news",
+      "titleOriginal": "Art Basel Miami Beach caps a year of recovery for the art market",
+      "titleKo": "Art Basel Miami Beach caps a year of recovery for the art market",
+      "summaryKo": "Dealers report renewed enthusiasm among collectors following the US midterm elections, even as rising costs and more considered buying habits continue to shape business",
+      "url": "https://www.theartnewspaper.com/2026/12/04/art-basel-miami-beach-caps-year-recovery-art-market",
+      "source": "The Art Newspaper",
+      "sourceDomain": "theartnewspaper.com",
+      "discoveredVia": "direct",
+      "resolved": true,
+      "publishedAt": "2026-12-04T23:24:29.000Z",
+      "coverage": 1,
+      "image": "https://cdn.sanity.io/images/cxgd3urn/production/850d71ba947955b91d703a1eaacaf030277c6917-2400x3600.jpg?w=460",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "cf7077df9d6b",
+      "rank": 5,
+      "score": 70,
+      "category": "market",
+      "articleType": "news",
+      "titleOriginal": "Artprice by Artmarket.com launches Artprice Visual Search: the proprietary AI freeing collectors from the keyword barrier across 24 centuries of art history",
+      "titleKo": "Artprice by Artmarket.com launches Artprice Visual Search: the proprietary AI freeing collectors from the keyword barrier across 24 centuries of art history",
+      "summaryKo": "",
+      "url": "https://themalaysianreserve.com/2026/12/09/artprice-by-artmarket-com-launches-artprice-visual-search-the-proprietary-ai-freeing-collectors-from-the-keyword-barrier-across-24-centuries-of-art-history/amp",
+      "source": "The Malaysian Reserve",
+      "sourceDomain": "themalaysianreserve.com",
+      "discoveredVia": "google",
+      "resolved": true,
+      "publishedAt": "2026-12-09T13:56:04.000Z",
+      "coverage": 2,
+      "image": null,
+      "imageWidth": null,
+      "imageHeight": null
+    }
+  ],
+  "karina": null
+}
