@@ -1,0 +1,218 @@
+{
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T07:41:39.362+09:00",
+  "briefing": {
+    "headline": "오늘은 시장 신호가 가장 두드러집니다.",
+    "distribution": {
+      "market": 3,
+      "museum": 0,
+      "fair": 1,
+      "artist": 1,
+      "general": 0
+    },
+    "focus": [
+      {
+        "title": "Princess Diana’s Iconic ‘Revenge Dress’ Just Sold for a Record $7.2 M…",
+        "why": "3개 매체가 함께 보도했습니다. 시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
+      },
+      {
+        "title": "Mark Leckey Chosen as Great Britain’s Representative at the 2028 Veni…",
+        "why": "9개 매체가 함께 보도했습니다. 국제 미술계의 의제와 교류 흐름을 보여주는 소식입니다."
+      },
+      {
+        "title": "Princess Diana’s Little Black ‘Revenge’ Dress Fetches $7.2 M. at Soth…",
+        "why": "시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
+      }
+    ]
+  },
+  "domestic": {
+    "headline": "오늘 국내 미술계는 미술관·기관 신호가 두드러집니다.",
+    "distribution": {
+      "market": 0,
+      "museum": 2,
+      "fair": 1,
+      "artist": 0,
+      "general": 2
+    },
+    "items": [
+      {
+        "rank": 1,
+        "score": 60,
+        "category": "museum",
+        "articleType": "news",
+        "title": "부산현대미술관 국제전 '세상은 어떻게 읽히는가' 전시",
+        "summary": "[부산=뉴시스]김민지 기자 = 글과 이미지로 세상을 읽고 이해하는 국제 기획전이 부산현대미술관에서 펼쳐진다.10일 부산현대미술관에 따르면 오는 11일부터 내년 3월28일까지 미술관 1층과 지하 1층 전시장에서 '세상은 어떻게 읽히는가'가 전시된다.국내외 작가 61명(팀)이 참여하는 이번 전시는 회화, 사진, 영상, 설치, 사운드, 퍼포먼스 등 280여 점의..",
+        "url": "https://www.newsis.com/view/NISX20261210_0003902899",
+        "source": "뉴시스",
+        "publishedAt": "2026-12-09T23:01:22.000Z",
+        "coverage": 4,
+        "qualityCoverage": 2,
+        "resolved": true,
+        "image": "https://img1.newsis.com/2026/12/10/NISI20261210_0002315537_web.jpg"
+      },
+      {
+        "rank": 2,
+        "score": 58,
+        "category": "general",
+        "articleType": "news",
+        "title": "뜨거웠던 80년대 함께했던 진보 미술인들의 작품과 활동 [.txt]",
+        "summary": "한국의 1980년대는 변혁의 열망으로 들끓으며 사회 각 부문에서 조직적이며 역동적인 움직임을 끌어냈다. 학생운동과 노동운동을 중심으로 한 사회운동에 문화예술인들 역시 자신들의 영역에서 힘을 보탰다. 자유실천문인협의회로 출발해 민족문학작가회의(현재의 한국작가회의)로 이름",
+        "url": "https://www.hani.co.kr/arti/culture/book/1291527.html",
+        "source": "한겨레",
+        "publishedAt": "2026-12-10T20:01:00.000Z",
+        "coverage": 1,
+        "qualityCoverage": 1,
+        "resolved": true,
+        "image": "https://flexible.img.hani.co.kr/flexible/normal/800/541/imgdb/original/2026/1210/20261210504168.webp"
+      },
+      {
+        "rank": 3,
+        "score": 56,
+        "category": "museum",
+        "articleType": "news",
+        "title": "서울시립 북서울미술관 국제교류전 '사운드는 언제나 살아있다'",
+        "summary": "(서울=연합뉴스) 김준태 기자 = 10일 서울시립미술관은 국제교류전 '사운드는 언제나 살아있다'를 이날부터 내년 3월 21일까지 서울시립 북서울...",
+        "url": "https://www.yna.co.kr/view/AKR20261209171500004",
+        "source": "연합뉴스",
+        "publishedAt": "2026-12-10T02:00:09.000Z",
+        "coverage": 14,
+        "qualityCoverage": 1,
+        "resolved": true,
+        "image": "https://img8.yna.co.kr/etc/inner/KR/2026/12/09/AKR20261209171500004_01_i_P4.jpg"
+      },
+      {
+        "rank": 4,
+        "score": 48,
+        "category": "general",
+        "articleType": "interview",
+        "title": "[이집트 미라전 인터뷰] \"고대 이집트 장인정신 통해 수공예 가치 되새기길\"",
+        "summary": "(서울=연합뉴스) 성도현 기자 = \"5천 년 전 고대 이집트의 주조·조각·도자기 기법은 오늘날에도 이어지고 있습니다. 대량생산 시대에 손으로 빚...",
+        "url": "https://www.yna.co.kr/view/AKR20261210161700371",
+        "source": "연합뉴스",
+        "publishedAt": "2026-12-10T08:17:11.000Z",
+        "coverage": 1,
+        "qualityCoverage": 1,
+        "resolved": true,
+        "image": "https://img5.yna.co.kr/photo/yna/YH/2026/12/10/PYH2026121013370001300_P4.jpg"
+      },
+      {
+        "rank": 5,
+        "score": 42,
+        "category": "fair",
+        "articleType": "news",
+        "title": "한국화 113명, 인사동에서 다시 묻다-제1회 ‘2026 한국화 아트페어’",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1DOXNFelpRS3VzRXhoUWxGOVhIcS0wYjkyM2RCM1RKWk5SdVpVRUtjR0U2SGY3Z21Sd1llZmU4czI5MmVjV3dqM3pPb2RQdDFsbmFpaXhvY1ExMlE5WlRwd0FUaWhSU1ZwSUlDQVJn?oc=5",
+        "source": "아트코리아방송",
+        "publishedAt": "2026-12-10T03:27:44.000Z",
+        "coverage": 2,
+        "qualityCoverage": 1,
+        "resolved": false,
+        "image": null
+      }
+    ]
+  },
+  "top5": [
+    {
+      "id": "d63e614aa620",
+      "rank": 1,
+      "score": 108,
+      "category": "market",
+      "articleType": "news",
+      "titleOriginal": "Princess Diana’s Iconic ‘Revenge Dress’ Just Sold for a Record $7.2 Million",
+      "titleKo": "Princess Diana’s Iconic ‘Revenge Dress’ Just Sold for a Record $7.2 Million",
+      "summaryKo": "The “revenge dress” Princess Diana wore hours after the then-Prince Charles publicly admitted to having an affair sold for a record $7.2 million.",
+      "url": "https://robbreport.com/shelter/art-collectibles/princess-diana-revenge-dress-auction-record-1238902257",
+      "source": "Robb Report",
+      "sourceDomain": "robbreport.com",
+      "discoveredVia": "google",
+      "resolved": true,
+      "publishedAt": "2026-12-10T12:00:00.000Z",
+      "coverage": 3,
+      "image": "https://robbreport.com/wp-content/uploads/2026/09/princess-diana-revenge-dress1.jpg?w=681&h=383&crop=1",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "d46e26fa88e9",
+      "rank": 2,
+      "score": 102,
+      "category": "fair",
+      "articleType": "news",
+      "titleOriginal": "Mark Leckey Chosen as Great Britain’s Representative at the 2028 Venice Biennale",
+      "titleKo": "Mark Leckey Chosen as Great Britain’s Representative at the 2028 Venice Biennale",
+      "summaryKo": "In 2008, the artist was the recipient of the Turner Prize and he also participated in the 55th Venice Biennale in 2013.",
+      "url": "https://www.artnews.com/art-news/news/mark-leckey-british-pavilion-2028-venice-biennale-1234810078",
+      "source": "ARTnews.com",
+      "sourceDomain": "artnews.com",
+      "discoveredVia": "google",
+      "resolved": true,
+      "publishedAt": "2026-12-09T15:55:00.000Z",
+      "coverage": 9,
+      "image": "https://www.artnews.com/wp-content/uploads/2026/12/2026_BM_MarkLeckey-79.jpeg?w=1024",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "0b36eadb3327",
+      "rank": 3,
+      "score": 91,
+      "category": "market",
+      "articleType": "news",
+      "titleOriginal": "Princess Diana’s Little Black ‘Revenge’ Dress Fetches $7.2 M. at Sotheby’s, Record for Any Fashion Garment",
+      "titleKo": "Princess Diana’s Little Black ‘Revenge’ Dress Fetches $7.2 M. at Sotheby’s, Record for Any Fashion Garment",
+      "summaryKo": "Princess Diana's \"revenge\" dress, designed by Christina Stambolian, fetched $7.2 million at Sotheby's on Wednesday, a record for any fashion garment.",
+      "url": "https://www.artnews.com/art-news/market/princess-diana-revenge-dress-sothebys-record-fashion-1234810113",
+      "source": "ARTnews.com",
+      "sourceDomain": "artnews.com",
+      "discoveredVia": "google",
+      "resolved": true,
+      "publishedAt": "2026-12-09T17:58:00.000Z",
+      "coverage": 1,
+      "image": "https://www.artnews.com/wp-content/uploads/2026/12/Princess-Dianas-Revenge-Dress_Sothebys-New-York-Luxury-Week_December-2026_Main_photo-by-Campbell-Addy-for-Sothebys_hr-1.jpg?w=1024",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "4d602c645dc9",
+      "rank": 4,
+      "score": 87,
+      "category": "market",
+      "articleType": "news",
+      "titleOriginal": "Marked improvement for London Old Master sales at Christie's and Sotheby's",
+      "titleKo": "Marked improvement for London Old Master sales at Christie's and Sotheby's",
+      "summaryKo": "Despite the season's top lot, Turner's Rome, from Mount Aventine, falling short of expectations, both sales were significant increases on last year's equivalent auctions",
+      "url": "https://www.theartnewspaper.com/2026/12/10/marked-improvement-for-london-old-master-sales-at-christies-and-sothebys",
+      "source": "The Art Newspaper",
+      "sourceDomain": "theartnewspaper.com",
+      "discoveredVia": "direct",
+      "resolved": true,
+      "publishedAt": "2026-12-10T18:12:06.000Z",
+      "coverage": 1,
+      "image": "https://cdn.sanity.io/images/cxgd3urn/production/d88c571aca36f2c4a69e0b3acf55a637cb77bdcc-3000x2000.jpg?w=460",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "15885bd87f80",
+      "rank": 5,
+      "score": 86,
+      "category": "artist",
+      "articleType": "news",
+      "titleOriginal": "Simeon Barclay Wins 2026 Turner Prize With Epic Poem",
+      "titleKo": "Simeon Barclay Wins 2026 Turner Prize With Epic Poem",
+      "summaryKo": "British artist Simeon Barclay has been named the winner of the Turner Prize, the UK’s top contemporary art award. He will receive £25,000 (about $32,000). Barclay was recognized for his hourlong spoken-word poem The Ruin, 2025, becoming the first artist to be honored for a performance work. Touching",
+      "url": "https://www.artforum.com/news/simeon-barclay-wins-2026-turner-prize-for-epic-poem-1234765635",
+      "source": "Artforum",
+      "sourceDomain": "artforum.com",
+      "discoveredVia": "direct",
+      "resolved": true,
+      "publishedAt": "2026-12-10T22:13:16.000Z",
+      "coverage": 3,
+      "image": "https://www.artforum.com/wp-content/uploads/2026/12/simeon-barclay.jpeg?w=650",
+      "imageWidth": null,
+      "imageHeight": null
+    }
+  ],
+  "karina": null
+}
