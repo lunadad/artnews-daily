@@ -1,0 +1,218 @@
+{
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T07:41:38.748+09:00",
+  "briefing": {
+    "headline": "오늘은 시장 신호가 가장 두드러집니다.",
+    "distribution": {
+      "market": 3,
+      "museum": 1,
+      "fair": 0,
+      "artist": 0,
+      "general": 1
+    },
+    "focus": [
+      {
+        "title": "Christie’s Nets a Record $8.5 Billion in Sales in 2026",
+        "why": "3개 매체가 함께 보도했습니다. 시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
+      },
+      {
+        "title": "Sotheby’s Brought in $58 M. with Seven Auctions During Abu Dhabi Coll…",
+        "why": "시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
+      },
+      {
+        "title": "Sotheby’s Abu Dhabi sales exceed $58 million as Mohamed Ahmed Ibrahim…",
+        "why": "2개 매체가 함께 보도했습니다. 시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
+      }
+    ]
+  },
+  "domestic": {
+    "headline": "오늘 국내 미술계는 시장·경매 신호가 두드러집니다.",
+    "distribution": {
+      "market": 3,
+      "museum": 2,
+      "fair": 0,
+      "artist": 0,
+      "general": 0
+    },
+    "items": [
+      {
+        "rank": 1,
+        "score": 91,
+        "category": "market",
+        "articleType": "news",
+        "title": "서울옥션 vs 케이옥션…200억치 연말 미술품 경매 대전",
+        "summary": "[서울=뉴시스] 박현주 미술전문 기자 = 푸른 화면 위로 흰 학 두 마리가 날아오른다. 학을 감싸는 둥근 선들은 구름 문양을 닮았다. 김환기가 파리에 머물던 1958년에 그린 '날으는 새'다. 1994년 환기미술관 회고전 이후 32년 만에 다시 공개되는 작품으로, 추정가는 12억~20억원이다.국내 양대 미술품 경매사가 올해 마지막 메이저 경매를 연다. 서울..",
+        "url": "https://www.newsis.com/view/NISX20261211_0003904822",
+        "source": "뉴시스",
+        "publishedAt": "2026-12-11T00:03:42.000Z",
+        "coverage": 1,
+        "qualityCoverage": 1,
+        "resolved": true,
+        "image": "https://img1.newsis.com/2026/12/11/NISI20261211_0002316716_web.jpg"
+      },
+      {
+        "rank": 2,
+        "score": 91,
+        "category": "market",
+        "articleType": "news",
+        "title": "박수근 말년작 '노상'·겸재 정선의 '설경산수' 출격…서울옥션 12월 경매",
+        "summary": "총 126랏 낮은 추정가 약 101억 원 출품 22일 오후 4시 서울 강남센터 서울옥션이 한국 근현대 거장 박수근의 말년작 '노상'과 이우환, 게르하르트 리히터의 주요 대작을 앞세워 22일 오후 4시 서울 강남센터에서 올해 마지막 라이브 경 …",
+        "url": "https://www.news1.kr/life-culture/performance-exhibition/6384412",
+        "source": "뉴스1",
+        "publishedAt": "2026-12-11T08:46:20.000Z",
+        "coverage": 4,
+        "qualityCoverage": 1,
+        "resolved": true,
+        "image": "https://i3n.news1.kr/system/photos/2026/12/11/8260041/high.jpg"
+      },
+      {
+        "rank": 3,
+        "score": 87,
+        "category": "market",
+        "articleType": "news",
+        "title": "김환기 '날으는 새', 32년 만에 경매…추정가 최대 20억원",
+        "summary": "(서울=연합뉴스) 박의래 기자 = 한국 추상미술의 선구자 김환기의 1958년 작 '날으는 새'가 1994년 환기미술관 회고전 이후 32년 만에 ...",
+        "url": "https://www.yna.co.kr/view/AKR20261211119400005",
+        "source": "연합뉴스",
+        "publishedAt": "2026-12-11T06:24:38.000Z",
+        "coverage": 2,
+        "qualityCoverage": 1,
+        "resolved": true,
+        "image": "https://img8.yna.co.kr/etc/inner/KR/2026/12/11/AKR20261211119400005_01_i_P4.jpg"
+      },
+      {
+        "rank": 4,
+        "score": 62,
+        "category": "museum",
+        "articleType": "news",
+        "title": "오금란 서울시의원, 북서울미술관 국제교류전 축사… 예술을 통한 국제교류의 가치 강조",
+        "summary": "오금란 서울시의원이 지난 10일 서울시립 북서울미술관 국제교류전 개막식에 참석해 축사를 했다. 그는 서울시립미술관의 전시 확대와 국내외 문화예술기관의 협력을 언급하며, 미술관을 매개로 한 국가 간 교류가 문화예술 발전에 의미 있다고 말했다.",
+        "url": "https://go.seoul.co.kr/news/newsView.php?id=20261211500218",
+        "source": "서울Pn",
+        "publishedAt": "2026-12-11T07:16:31.000Z",
+        "coverage": 21,
+        "qualityCoverage": 2,
+        "resolved": true,
+        "image": "https://imggo.seoul.co.kr/img/go_share.png"
+      },
+      {
+        "rank": 5,
+        "score": 54,
+        "category": "museum",
+        "articleType": "news",
+        "title": "[Culture] AI 영화와 넷플릭스의 시대, 극장의 의미를 묻다…전시 ‘온 스크린, 오프 스크린: 한국 극장 건축’",
+        "summary": "극장은 지극히 일상적인 공간인 동시에, 낯선 타인과 일시적인 공동체를 이루게 되는 이상한 공간이다. 대기업 멀티플렉스마저 문을 닫는 스트리밍 시대, 극장이라는 공간을 통해 영화가 지닌 의미를 돌아보는 전시가 열리고 있다. 한국영화박물관에서 열리고 있는 기획전 ‘온 스크린, 오프 스크린: 한국 극장 건축’ 얘기다.",
+        "url": "https://www.mk.co.kr/news/culture/12232366",
+        "source": "매일경제",
+        "publishedAt": "2026-12-11T12:55:57.000Z",
+        "coverage": 1,
+        "qualityCoverage": 1,
+        "resolved": true,
+        "image": "https://pimg.mk.co.kr/news/cms/202612/11/news-p.v1.20261211.337a5dbb5e8b49e59bc86a0b8c02f8ad_R.png"
+      }
+    ]
+  },
+  "top5": [
+    {
+      "id": "04dc176cce5a",
+      "rank": 1,
+      "score": 118,
+      "category": "market",
+      "articleType": "news",
+      "titleOriginal": "Christie’s Nets a Record $8.5 Billion in Sales in 2026",
+      "titleKo": "Christie’s Nets a Record $8.5 Billion in Sales in 2026",
+      "summaryKo": "Christie’s is projecting total sales of $8.5 billion for 2026 as the year comes to a close, marking the highest sales record in the auction house’s 260-year history, according to Artnet. This total represents an increase of 38 percent over 2025. While private sales increased by some 32 percent, auct",
+      "url": "https://www.artforum.com/news/christies-nets-a-record-8-billion-in-sales-in-2026-1234765671",
+      "source": "Artforum",
+      "sourceDomain": "artforum.com",
+      "discoveredVia": "direct",
+      "resolved": true,
+      "publishedAt": "2026-12-11T17:08:16.000Z",
+      "coverage": 3,
+      "image": "https://www.artforum.com/wp-content/uploads/2024/05/GettyImages-2149295505.jpg?w=650",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "c6f830a78c5b",
+      "rank": 2,
+      "score": 103,
+      "category": "market",
+      "articleType": "news",
+      "titleOriginal": "Sotheby’s Brought in $58 M. with Seven Auctions During Abu Dhabi Collectors’ Week",
+      "titleKo": "Sotheby’s Brought in $58 M. with Seven Auctions During Abu Dhabi Collectors’ Week",
+      "summaryKo": "The auction house beat its low estimate of $55.68 million, while achieving almost $85 million for 2026 in the Middle East.",
+      "url": "https://www.artnews.com/art-news/market/sothebys-brought-in-58-million-seven-auction-abu-dhabi-1234810440",
+      "source": "ARTnews",
+      "sourceDomain": "artnews.com",
+      "discoveredVia": "direct",
+      "resolved": true,
+      "publishedAt": "2026-12-11T19:59:24.000Z",
+      "coverage": 1,
+      "image": "https://www.artnews.com/wp-content/uploads/2026/12/CR1_3127.jpg?w=1024",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "2cc1fcd4fe97",
+      "rank": 3,
+      "score": 96,
+      "category": "market",
+      "articleType": "news",
+      "titleOriginal": "Sotheby’s Abu Dhabi sales exceed $58 million as Mohamed Ahmed Ibrahim sets auction record",
+      "titleKo": "Sotheby’s Abu Dhabi sales exceed $58 million as Mohamed Ahmed Ibrahim sets auction record",
+      "summaryKo": "Works by Picasso and Warhol lead emirate’s first international fine art auction, with several Middle Eastern artists beating estimates",
+      "url": "https://www.thenationalnews.com/arts-culture/2026/12/11/sothebys-abu-dhabi-sales-exceed-58-million-as-mohamed-ahmed-ibrahim-sets-auction-record",
+      "source": "The National",
+      "sourceDomain": "thenationalnews.com",
+      "discoveredVia": "google",
+      "resolved": true,
+      "publishedAt": "2026-12-11T10:47:04.000Z",
+      "coverage": 2,
+      "image": "https://www.thenationalnews.com/resizer/v2/DAUY4D6Y6VB47KVNUSDORB6JXQ.jpg?auth=41c53bfdfa93ee6cf584bd5f96f6f8cb010d8ed8126bf0de086798a96a375539&smart=true&width=1200&height=630",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "390ded3d313e",
+      "rank": 4,
+      "score": 65,
+      "category": "museum",
+      "articleType": "news",
+      "titleOriginal": "The Memphis Art Museum Has Opened Its Remarkable New Herzog & de Meuron–Designed Home. It’s Time for a Visit.",
+      "titleKo": "The Memphis Art Museum Has Opened Its Remarkable New Herzog & de Meuron–Designed Home. It’s Time for a Visit.",
+      "summaryKo": "The $222 million, 123,500-square-foot cultural campus greatly expands gallery and public space for the century-old institution.",
+      "url": "https://www.artnews.com/art-news/reviews/memphis-art-museum-new-campus-opening-1234810011",
+      "source": "ARTnews",
+      "sourceDomain": "artnews.com",
+      "discoveredVia": "direct",
+      "resolved": true,
+      "publishedAt": "2026-12-11T13:45:00.000Z",
+      "coverage": 1,
+      "image": "https://www.artnews.com/wp-content/uploads/2026/12/Memphis-art-museum-courtyard.jpg?w=400",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "2edaebd9b27a",
+      "rank": 5,
+      "score": 63,
+      "category": "general",
+      "articleType": "news",
+      "titleOriginal": "Princess Diana’s ‘revenge dress’ sells for record $7.2 million",
+      "titleKo": "Princess Diana’s ‘revenge dress’ sells for record $7.2 million",
+      "summaryKo": "",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPS2Nmb3Y3OXh1TXFMaS13Q2VIVWRVSkVLTVFKMzJsX2FmcGJxQko5X3M2ZWNHMWJERWpVWWhubkp3SGpYUUNGUThXUjdKNGk5b3BUd3FUdURhcWNUbFYwazVZQkRQaFRrbTlVcTFxMDNvU1hjVzRLbHl6ZUV5SmlzVlZGdXdDRkliaHdkY3RrcDlTMzNrRklfTzJnLS1JZnloamtSdFBwYmRuWEhI?oc=5",
+      "source": "The Kathmandu Post",
+      "sourceDomain": "kathmandupost.com",
+      "discoveredVia": "google",
+      "resolved": false,
+      "publishedAt": "2026-12-11T08:09:12.000Z",
+      "coverage": 2,
+      "image": null,
+      "imageWidth": null,
+      "imageHeight": null
+    }
+  ],
+  "karina": null
+}
