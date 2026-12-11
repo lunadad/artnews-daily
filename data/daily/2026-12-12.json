@@ -12,15 +12,15 @@
     },
     "focus": [
       {
-        "title": "Christie’s Nets a Record $8.5 Billion in Sales in 2026",
+        "title": "크리스티, 2026년 85억 달러 매출 기록 달성",
         "why": "3개 매체가 함께 보도했습니다. 시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
       },
       {
-        "title": "Sotheby’s Brought in $58 M. with Seven Auctions During Abu Dhabi Coll…",
+        "title": "Sotheby's는 아부다비 수집가 주간 동안 7번의 경매를 통해 5,800만 달러를 유치했습니다.",
         "why": "시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
       },
       {
-        "title": "Sotheby’s Abu Dhabi sales exceed $58 million as Mohamed Ahmed Ibrahim…",
+        "title": "모하메드 아흐메드 이브라힘이 경매 기록을 세우면서 소더비 아부다비 매출 5,800만 달러 초과",
         "why": "2개 매체가 함께 보도했습니다. 시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
       }
     ]
@@ -120,8 +120,8 @@
       "category": "market",
       "articleType": "news",
       "titleOriginal": "Christie’s Nets a Record $8.5 Billion in Sales in 2026",
-      "titleKo": "Christie’s Nets a Record $8.5 Billion in Sales in 2026",
-      "summaryKo": "Christie’s is projecting total sales of $8.5 billion for 2026 as the year comes to a close, marking the highest sales record in the auction house’s 260-year history, according to Artnet. This total represents an increase of 38 percent over 2025. While private sales increased by some 32 percent, auct",
+      "titleKo": "크리스티, 2026년 85억 달러 매출 기록 달성",
+      "summaryKo": "아트넷(Artnet)에 따르면 크리스티 경매는 연말이 다가옴에 따라 2026년 총 매출이 85억 달러에 이를 것으로 예상하고 있으며 이는 경매사 260년 역사상 최고 판매 기록을 세울 것으로 예상된다. 이 총액은 2025년에 비해 38% 증가한 수치입니다. 개인 판매는 약 32% 증가했지만,",
       "url": "https://www.artforum.com/news/christies-nets-a-record-8-billion-in-sales-in-2026-1234765671",
       "source": "Artforum",
       "sourceDomain": "artforum.com",
@@ -140,8 +140,8 @@
       "category": "market",
       "articleType": "news",
       "titleOriginal": "Sotheby’s Brought in $58 M. with Seven Auctions During Abu Dhabi Collectors’ Week",
-      "titleKo": "Sotheby’s Brought in $58 M. with Seven Auctions During Abu Dhabi Collectors’ Week",
-      "summaryKo": "The auction house beat its low estimate of $55.68 million, while achieving almost $85 million for 2026 in the Middle East.",
+      "titleKo": "Sotheby's는 아부다비 수집가 주간 동안 7번의 경매를 통해 5,800만 달러를 유치했습니다.",
+      "summaryKo": "경매사는 최저 예상치인 5,568만 달러를 넘어섰고, 중동에서는 2026년에 거의 8,500만 달러를 달성했습니다.",
       "url": "https://www.artnews.com/art-news/market/sothebys-brought-in-58-million-seven-auction-abu-dhabi-1234810440",
       "source": "ARTnews",
       "sourceDomain": "artnews.com",
@@ -160,8 +160,8 @@
       "category": "market",
       "articleType": "news",
       "titleOriginal": "Sotheby’s Abu Dhabi sales exceed $58 million as Mohamed Ahmed Ibrahim sets auction record",
-      "titleKo": "Sotheby’s Abu Dhabi sales exceed $58 million as Mohamed Ahmed Ibrahim sets auction record",
-      "summaryKo": "Works by Picasso and Warhol lead emirate’s first international fine art auction, with several Middle Eastern artists beating estimates",
+      "titleKo": "모하메드 아흐메드 이브라힘이 경매 기록을 세우면서 소더비 아부다비 매출 5,800만 달러 초과",
+      "summaryKo": "피카소와 워홀의 작품이 에미레이트 최초의 국제 미술 경매를 주도하며 여러 중동 예술가들이 예상치를 뛰어넘었습니다.",
       "url": "https://www.thenationalnews.com/arts-culture/2026/12/11/sothebys-abu-dhabi-sales-exceed-58-million-as-mohamed-ahmed-ibrahim-sets-auction-record",
       "source": "The National",
       "sourceDomain": "thenationalnews.com",
@@ -180,8 +180,8 @@
       "category": "museum",
       "articleType": "news",
       "titleOriginal": "The Memphis Art Museum Has Opened Its Remarkable New Herzog & de Meuron–Designed Home. It’s Time for a Visit.",
-      "titleKo": "The Memphis Art Museum Has Opened Its Remarkable New Herzog & de Meuron–Designed Home. It’s Time for a Visit.",
-      "summaryKo": "The $222 million, 123,500-square-foot cultural campus greatly expands gallery and public space for the century-old institution.",
+      "titleKo": "멤피스 미술관(Memphis Art Museum)이 Herzog & de Meuron이 디자인한 놀라운 새 집을 개장했습니다. 방문할 시간입니다.",
+      "summaryKo": "2억 2,200만 달러, 123,500평방피트 규모의 문화 캠퍼스는 100년 된 기관을 위한 갤러리와 공공 공간을 크게 확장합니다.",
       "url": "https://www.artnews.com/art-news/reviews/memphis-art-museum-new-campus-opening-1234810011",
       "source": "ARTnews",
       "sourceDomain": "artnews.com",
@@ -200,7 +200,7 @@
       "category": "general",
       "articleType": "news",
       "titleOriginal": "Princess Diana’s ‘revenge dress’ sells for record $7.2 million",
-      "titleKo": "Princess Diana’s ‘revenge dress’ sells for record $7.2 million",
+      "titleKo": "다이애나 왕세자비 '복수 드레스' 720만 달러에 낙찰",
       "summaryKo": "",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPS2Nmb3Y3OXh1TXFMaS13Q2VIVWRVSkVLTVFKMzJsX2FmcGJxQko5X3M2ZWNHMWJERWpVWWhubkp3SGpYUUNGUThXUjdKNGk5b3BUd3FUdURhcWNUbFYwazVZQkRQaFRrbTlVcTFxMDNvU1hjVzRLbHl6ZUV5SmlzVlZGdXdDRkliaHdkY3RrcDlTMzNrRklfTzJnLS1JZnloamtSdFBwYmRuWEhI?oc=5",
       "source": "The Kathmandu Post",
