@@ -12,15 +12,15 @@
     },
     "focus": [
       {
-        "title": "A work by Japanese artist Hokusai set a price record at auction",
+        "title": "일본 예술가 호쿠사이 작품이 경매에서 최고가를 기록했습니다.",
         "why": "4개 매체가 함께 보도했습니다. 시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
       },
       {
-        "title": "Christie’s Nets a Record $8.5 Billion in Sales in 2026",
+        "title": "크리스티, 2026년 85억 달러 매출 기록 달성",
         "why": "3개 매체가 함께 보도했습니다. 시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
       },
       {
-        "title": "Saber Falls Short at Sotheby’s Amid Doubts About Its Napoleon Attribu…",
+        "title": "세이버는 나폴레옹 귀속에 대한 의심 속에서 소더비에서 부족하다",
         "why": "시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
       }
     ]
@@ -120,8 +120,8 @@
       "category": "market",
       "articleType": "news",
       "titleOriginal": "A work by Japanese artist Hokusai set a price record at auction",
-      "titleKo": "A work by Japanese artist Hokusai set a price record at auction",
-      "summaryKo": "On Friday, December 11, at an auction in France, the print “The Great Wave off Kanagawa” by the famous Japanese artist Katsushika Hokusai sold for a record €2.74 million. This is the highest amount ever paid for this work by the artist.",
+      "titleKo": "일본 예술가 호쿠사이 작품이 경매에서 최고가를 기록했습니다.",
+      "summaryKo": "12월 11일 금요일, 프랑스 경매에서 유명한 일본 화가 가쓰시카 호쿠사이의 판화 “가나가와의 대파도”가 기록적인 274만 유로에 팔렸습니다. 이는 작가가 이 작품에 지불한 역대 최고 금액이다.",
       "url": "https://ua.news/en/culture/robota-iaponskogo-khudozhnika-khokusaia-vstanovila-tsinovii-rekord-na-auktsioni",
       "source": "UA.NEWS",
       "sourceDomain": "ua.news",
@@ -140,8 +140,8 @@
       "category": "market",
       "articleType": "news",
       "titleOriginal": "Christie’s Nets a Record $8.5 Billion in Sales in 2026",
-      "titleKo": "Christie’s Nets a Record $8.5 Billion in Sales in 2026",
-      "summaryKo": "Christie’s is projecting total sales of $8.5 billion for 2026 as the year comes to a close, marking the highest sales record in the auction house’s 260-year history, according to Artnet. This total represents an increase of 38 percent over 2025. While private sales increased by some 32 percent, auct",
+      "titleKo": "크리스티, 2026년 85억 달러 매출 기록 달성",
+      "summaryKo": "아트넷(Artnet)에 따르면 크리스티 경매는 연말이 다가옴에 따라 2026년 총 매출이 85억 달러에 이를 것으로 예상하고 있으며 이는 경매사 260년 역사상 최고 판매 기록을 세울 것으로 예상된다. 이 총액은 2025년에 비해 38% 증가한 수치입니다. 개인 판매는 약 32% 증가했지만,",
       "url": "https://www.artforum.com/news/christies-nets-a-record-8-billion-in-sales-in-2026-1234765671",
       "source": "Artforum",
       "sourceDomain": "artforum.com",
@@ -160,8 +160,8 @@
       "category": "market",
       "articleType": "news",
       "titleOriginal": "Saber Falls Short at Sotheby’s Amid Doubts About Its Napoleon Attribution",
-      "titleKo": "Saber Falls Short at Sotheby’s Amid Doubts About Its Napoleon Attribution",
-      "summaryKo": "The auction house affirms Napoleon Bonaparte took the saber on the Battle of Marengo in 1800, but it sold for $3.4 million with fees, bellow a $5.39 million \"price upon request.\"",
+      "titleKo": "세이버는 나폴레옹 귀속에 대한 의심 속에서 소더비에서 부족하다",
+      "summaryKo": "경매소는 나폴레옹 보나파르트가 1800년 마렝고 전투에서 이 세이버를 가져갔지만 수수료를 포함해 340만 달러에 팔렸으며 \"요청 시 가격\"은 539만 달러에 달했다고 확인했습니다.",
       "url": "https://www.artnews.com/art-news/market/saber-sale-sothebys-doubts-napoleon-attribution-1234810452",
       "source": "ARTnews",
       "sourceDomain": "artnews.com",
@@ -180,8 +180,8 @@
       "category": "museum",
       "articleType": "news",
       "titleOriginal": "Guggenheim Abu Dhabi opens with artist commissions and inaugural exhibitions",
-      "titleKo": "Guggenheim Abu Dhabi opens with artist commissions and inaugural exhibitions",
-      "summaryKo": "Guggenheim Abu Dhabi has opened in the Saadiyat Cultural District, adding a major modern and contemporary art museum to the emirate's cultural attractions. The museum features 28 galleries, artist commissions and three inaugural exhibitions, alongside a three-day public programme featuring performan",
+      "titleKo": "구겐하임 아부다비, 아티스트 커미션 및 개관 전시회로 개장",
+      "summaryKo": "구겐하임 아부다비는 사디야트 문화 지구에 문을 열었으며 토후국의 문화 명소에 주요 현대 미술관을 추가했습니다. 박물관에는 28개의 갤러리, 예술가 커미션, 3개의 개관 전시회와 공연예술가가 출연하는 3일간의 공개 프로그램이 있습니다.",
       "url": "https://travel.economictimes.indiatimes.com/news/destination/global/guggenheim-abu-dhabi-opens-with-artist-commissions-and-inaugural-exhibitions/136673981",
       "source": "ET TravelWorld",
       "sourceDomain": "indiatimes.com",
@@ -200,7 +200,7 @@
       "category": "museum",
       "articleType": "news",
       "titleOriginal": "New Guggenheim Abu Dhabi Museum Opens in the United Arab Emirates",
-      "titleKo": "New Guggenheim Abu Dhabi Museum Opens in the United Arab Emirates",
+      "titleKo": "아랍에미리트에 새로운 구겐하임 아부다비 미술관 개관",
       "summaryKo": "",
       "url": "https://www.nytimes.com/2026/12/11/arts/design/guggenheim-abu-dhabi-art-museum-united-arab-emirates-delayed.html",
       "source": "The New York Times",
