@@ -1,0 +1,218 @@
+{
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15T07:40:58.989+09:00",
+  "briefing": {
+    "headline": "오늘은 시장 신호가 가장 두드러집니다.",
+    "distribution": {
+      "market": 3,
+      "museum": 1,
+      "fair": 0,
+      "artist": 1,
+      "general": 0
+    },
+    "focus": [
+      {
+        "title": "Sotheby’s Achieves Record Design Total for 2026 with $276.7 M.",
+        "why": "시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
+      },
+      {
+        "title": "Abu Dhabi hosts its first international fine art auction as Collector…",
+        "why": "시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
+      },
+      {
+        "title": "Christie’s Nets a Record $8.5 Billion in Sales in 2026",
+        "why": "시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
+      }
+    ]
+  },
+  "domestic": {
+    "headline": "오늘 국내 미술계는 시장·경매 신호가 두드러집니다.",
+    "distribution": {
+      "market": 3,
+      "museum": 1,
+      "fair": 0,
+      "artist": 0,
+      "general": 1
+    },
+    "items": [
+      {
+        "rank": 1,
+        "score": 105,
+        "category": "market",
+        "articleType": "news",
+        "title": "'외로운 학'이 그린 두 마리 학…추정가 20억원에 경매 올라",
+        "summary": "'외로운 학'이 그린 두 마리 학…추정가 20억원에 경매 올라, 케이옥션 올해 마지막 경매 유영국 김창열 이우환 등 거장 명작 106점 출품",
+        "url": "https://www.hankyung.com/article/2026121492941",
+        "source": "한국경제",
+        "publishedAt": "2026-12-14T09:37:37.000Z",
+        "coverage": 4,
+        "qualityCoverage": 2,
+        "resolved": true,
+        "image": "https://img.hankyung.com/photo/202612/AA.46743212.1.jpg"
+      },
+      {
+        "rank": 2,
+        "score": 82,
+        "category": "market",
+        "articleType": "news",
+        "title": "“박수근 말년작 나온다”...서울옥션, 22일 올해 마지막 경매",
+        "summary": "서울옥션이 12월 22일 오후 4시 서울 강남센터에서 올해 마지막 라이브 경매인 ‘제196회 미술품 경매’를 개최한다. 근현대 90랏, 고미술 27랏, 럭셔리 9랏 등 총 126랏(경매 단위)이 출품된다. 박수근이 작고 2년 전 그린 1963년작 ‘노상’은 길가에 앉은 두 여인과 아이를 담은 말년작이다. 화강암을 연상시키는 거친 회갈색 바탕 위로 아이의 옷에 스민 옅은 분홍빛이 드러나는 작품이다. 올해 볼프강 한상을 수상한 이우환의 회화 5점도 출품된다.",
+        "url": "https://www.joongang.co.kr/article/25487332",
+        "source": "중앙일보",
+        "publishedAt": "2026-12-14T05:13:00.000Z",
+        "coverage": 3,
+        "qualityCoverage": 1,
+        "resolved": true,
+        "image": "https://assets.joongang.co.kr/images/share/ja-opengraph-img.png"
+      },
+      {
+        "rank": 3,
+        "score": 80,
+        "category": "general",
+        "articleType": "news",
+        "title": "LG전자, ‘갤러리 플러스’ 콘텐츠 확대",
+        "summary": "TV 제조사들이 예술 작품을 감상할 수 있는 서비스를 강화한다. LG전자는 아트 콘텐츠 서비스 ‘LG 갤러리 플러스’에 인도의 전통문화와 현대 예술을 접목한 ‘인도 컬렉션’ 35점을 추가했다고 13일 밝혔다. 컬렉션은 ‘살아 있는 신화’를 주제로 인도의 문화적 전통과…",
+        "url": "https://sports.donga.com/it/article/all/20261213/135190896/1",
+        "source": "스포츠동아",
+        "publishedAt": "2026-12-13T07:27:04.000Z",
+        "coverage": 11,
+        "qualityCoverage": 4,
+        "resolved": true,
+        "image": "https://dimg.donga.com/wps/SPORTS/IMAGE/2026/12/13/135190901.1.jpg"
+      },
+      {
+        "rank": 4,
+        "score": 78,
+        "category": "market",
+        "articleType": "news",
+        "title": "크리스티, Z세대 명품 수요 힘입어 매출 최대…미술시장 회복세 가속화",
+        "summary": "청년, 시계·보석·와인·자동차 관심 Z세대 지출 중 78%가 럭셔리 부문 크리스티 CEO “기존 세대들과 달라”",
+        "url": "https://m.mk.co.kr/amp/12232818",
+        "source": "매일경제",
+        "publishedAt": "2026-12-13T02:44:13.000Z",
+        "coverage": 1,
+        "qualityCoverage": 1,
+        "resolved": true,
+        "image": "https://static.mk.co.kr/facebook_mknews.jpg"
+      },
+      {
+        "rank": 5,
+        "score": 60,
+        "category": "museum",
+        "articleType": "news",
+        "title": "스위스 현대미술 거장 존 M 암레더, 우양미술관서 국내 첫 회고전",
+        "summary": "[서울=뉴시스] 박현주 미술전문 기자 = 1986년 베니스비엔날레 스위스관 대표 작가로 참여하고 이듬해 독일 카셀 도쿠멘타에 초청된 스위스 현대미술의 거장 존 M 암레더(78·John M Armleder)의 반세기 작업 세계가 경주에서 펼쳐진다",
+        "url": "https://mobile.newsis.com/view_amp.html?ar_id=NISX20261214_0003907607",
+        "source": "뉴시스",
+        "publishedAt": "2026-12-14T02:06:13.000Z",
+        "coverage": 2,
+        "qualityCoverage": 1,
+        "resolved": true,
+        "image": "https://img1.newsis.com/2026/12/14/NISI20261214_0002318749_web.jpg"
+      }
+    ]
+  },
+  "top5": [
+    {
+      "id": "14850a747358",
+      "rank": 1,
+      "score": 103,
+      "category": "market",
+      "articleType": "news",
+      "titleOriginal": "Sotheby’s Achieves Record Design Total for 2026 with $276.7 M.",
+      "titleKo": "Sotheby’s Achieves Record Design Total for 2026 with $276.7 M.",
+      "summaryKo": "December design sale achieved $73 million from five dedicated sales, beating its high estimate of $56 million with a sell through rate of 96 percent.",
+      "url": "https://www.artnews.com/art-news/market/sothebys-achieves-record-design-total-with-276-7-m-2026-1234810620",
+      "source": "ARTnews.com",
+      "sourceDomain": "artnews.com",
+      "discoveredVia": "google",
+      "resolved": true,
+      "publishedAt": "2026-12-14T21:14:00.000Z",
+      "coverage": 1,
+      "image": "https://www.artnews.com/wp-content/uploads/2026/12/split-image-1000-9.jpg?w=1000",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "ed6dc34292ce",
+      "rank": 2,
+      "score": 74,
+      "category": "market",
+      "articleType": "news",
+      "titleOriginal": "Abu Dhabi hosts its first international fine art auction as Collectors' Week realises $58m",
+      "titleKo": "Abu Dhabi hosts its first international fine art auction as Collectors' Week realises $58m",
+      "summaryKo": "The auction held by Sotheby's set a new record for Emirati pioneer Mohamed Ahmed Ibrahim, alongside sales of work by Pablo Picasso and Andy Warhol",
+      "url": "https://www.theartnewspaper.com/2026/12/11/abu-dhabi-hosts-its-first-international-fine-art-auction-as-collectors-week-realises-58m",
+      "source": "The Art Newspaper",
+      "sourceDomain": "theartnewspaper.com",
+      "discoveredVia": "direct",
+      "resolved": true,
+      "publishedAt": "2026-12-11T14:39:27.000Z",
+      "coverage": 1,
+      "image": "https://cdn.sanity.io/images/cxgd3urn/production/96d4561fbed2516ccb38334f8f5b84de5abf0092-2000x2639.jpg?w=460",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "04dc176cce5a",
+      "rank": 3,
+      "score": 74,
+      "category": "market",
+      "articleType": "news",
+      "titleOriginal": "Christie’s Nets a Record $8.5 Billion in Sales in 2026",
+      "titleKo": "Christie’s Nets a Record $8.5 Billion in Sales in 2026",
+      "summaryKo": "Christie’s is projecting total sales of $8.5 billion for 2026 as the year comes to a close, marking the highest sales record in the auction house’s 260-year history, according to Artnet. This total represents an increase of 38 percent over 2025. While private sales increased by some 32 percent, auct",
+      "url": "https://www.artforum.com/news/christies-nets-a-record-8-billion-in-sales-in-2026-1234765671",
+      "source": "Artforum",
+      "sourceDomain": "artforum.com",
+      "discoveredVia": "direct",
+      "resolved": true,
+      "publishedAt": "2026-12-11T17:08:16.000Z",
+      "coverage": 1,
+      "image": "https://www.artforum.com/wp-content/uploads/2024/05/GettyImages-2149295505.jpg?w=650",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "0ead49359640",
+      "rank": 4,
+      "score": 69,
+      "category": "museum",
+      "articleType": "news",
+      "titleOriginal": "Guggenheim Skimped on NYC Flagship to Splurge on New Abu Dhabi Outpost",
+      "titleKo": "Guggenheim Skimped on NYC Flagship to Splurge on New Abu Dhabi Outpost",
+      "summaryKo": "The Solomon R. Guggenheim Foundation unveiled its Frank Gehry–designed “Guggenheim Abu Dhabi” branch last week at the expense of its New York flagship museum, the New York Times reports. Guggenheim Abu Dhabi, which took more than twenty years to complete and cost over $1 billion, siphoned resources",
+      "url": "https://www.artforum.com/news/guggenheim-skimped-on-nyc-to-splurge-on-abu-dhabi-outpost-1234765840",
+      "source": "Artforum",
+      "sourceDomain": "artforum.com",
+      "discoveredVia": "direct",
+      "resolved": true,
+      "publishedAt": "2026-12-14T18:54:24.000Z",
+      "coverage": 1,
+      "image": "https://www.artforum.com/wp-content/uploads/2026/07/Hero-Shot-4-Courtesy-of-Guggenheim-Abu-Dhabi.jpg?w=650",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "4806d5471a1a",
+      "rank": 5,
+      "score": 62,
+      "category": "artist",
+      "articleType": "news",
+      "titleOriginal": "Martin Kippenberger Gets Danish Retrospective, First in Scandinavia",
+      "titleKo": "Martin Kippenberger Gets Danish Retrospective, First in Scandinavia",
+      "summaryKo": "",
+      "url": "https://news.artnet.com/art-world/martin-kippenberger-louisiana-museum-retrospective-2849643",
+      "source": "Artnet News",
+      "sourceDomain": "artnet.com",
+      "discoveredVia": "google",
+      "resolved": true,
+      "publishedAt": "2026-12-14T20:24:27.000Z",
+      "coverage": 1,
+      "image": null,
+      "imageWidth": null,
+      "imageHeight": null
+    }
+  ],
+  "karina": null
+}
