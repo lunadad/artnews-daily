@@ -1,0 +1,218 @@
+{
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T01:12:37.215+09:00",
+  "briefing": {
+    "headline": "오늘은 시장 신호가 가장 두드러집니다.",
+    "distribution": {
+      "market": 3,
+      "museum": 2,
+      "fair": 0,
+      "artist": 0,
+      "general": 0
+    },
+    "focus": [
+      {
+        "title": "Sotheby’s Achieves Record Design Total for 2026 with $276.7 M.",
+        "why": "시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
+      },
+      {
+        "title": "Latest Sotheby’s accounts reveal details of $909m Abu Dhabi investment",
+        "why": "시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
+      },
+      {
+        "title": "Li Zhongmou Appointed Director of Hong Kong Palace Museum",
+        "why": "4개 매체가 함께 보도했습니다. 주요 기관의 운영과 전시 지형에 영향을 줄 소식입니다."
+      }
+    ]
+  },
+  "domestic": {
+    "headline": "오늘 국내 미술계는 시장·경매 신호가 두드러집니다.",
+    "distribution": {
+      "market": 2,
+      "museum": 0,
+      "fair": 0,
+      "artist": 1,
+      "general": 2
+    },
+    "items": [
+      {
+        "rank": 1,
+        "score": 129,
+        "category": "market",
+        "articleType": "news",
+        "title": "김환기 ‘날으는 새’ 32년만에 경매…박수근 말년작도",
+        "summary": "케이옥션·서울옥션 12월 경매 근현대 블루칩 등 200억 규모 한국 추상미술의 선구자 김환기의 1958년 작 ‘날으는 새’가 1994년 환기미술관 회고전 이후 32년 만에 경매에 나와 주목된다. 박수근의 말년작 ‘노상’과 이우환의 시기별 회화 등 근현대 미술 블루칩 작",
+        "url": "https://www.munhwa.com/article/11638781",
+        "source": "문화일보",
+        "publishedAt": "2026-12-15T02:28:39.000Z",
+        "coverage": 5,
+        "qualityCoverage": 4,
+        "resolved": true,
+        "image": "https://wimg.munhwa.com/news/cms/2026/12/15/news-p.v1.20261215.3ed83baedd634e259cd29a50456319f8_R.png"
+      },
+      {
+        "rank": 2,
+        "score": 109,
+        "category": "artist",
+        "articleType": "news",
+        "title": "파리로 간 화가들 … 낯선 땅서 꽃피운 韓 추상미술",
+        "summary": "",
+        "url": "https://www.mk.co.kr/news/culture/12234789",
+        "source": "매일경제",
+        "publishedAt": "2026-12-15T08:02:05.000Z",
+        "coverage": 16,
+        "qualityCoverage": 6,
+        "resolved": true,
+        "image": "https://pimg.mk.co.kr/news/cms/202612/16/20261216_01110131000001_L00.jpg"
+      },
+      {
+        "rank": 3,
+        "score": 75,
+        "category": "market",
+        "articleType": "news",
+        "title": "전시와 경매·디너 결합한 신개념 아트페어 상륙",
+        "summary": "내년 1월 7~8일 이틀간 강남 라움아트센터서 13개국 70여명 작가 참여 200여점 미술품 한자리 설립자 박봉규 이사장 “작가와 컬렉터 직접 연결 경제와 예술이 만난다” 막강한 최고경영자(CEO) 네트워크를 보유한 포럼 기획 전문가가 국내 아트페어 시장에 도전장을 낸다. 주인공은 지난 24년간 코리아씨이오서밋을 이끌어 온 박봉규 이사장(66)이다. 박 이",
+        "url": "https://www.mk.co.kr/news/culture/12233274",
+        "source": "매일경제",
+        "publishedAt": "2026-12-13T23:31:03.000Z",
+        "coverage": 1,
+        "qualityCoverage": 1,
+        "resolved": true,
+        "image": "https://pimg.mk.co.kr/news/cms/202612/14/news-p.v1.20261214.8206ec8833b74d478715fabb4f7cf776_R.jpg"
+      },
+      {
+        "rank": 4,
+        "score": 58,
+        "category": "general",
+        "articleType": "news",
+        "title": "광기 번득이는 한국근현대미술사의 난장판 평창동에 펼쳐졌다",
+        "summary": "광기 어린 한국근현대미술의 난장판이다. 서울 평창동 북한산 자락 토탈미술관이 개관 50돌을 맞아 차려놓은 기념전시의 풍경이 예사롭지 않다. 내년 2월28일까지 이어지는 특별전 ‘한국미술 0년: 42개의 이야기’는 개막 직후부터 ‘가장 전위적인 한국 미술사 전시,‘기존",
+        "url": "https://www.hani.co.kr/arti/culture/music/1292173.html",
+        "source": "한겨레",
+        "publishedAt": "2026-12-15T10:20:00.000Z",
+        "coverage": 1,
+        "qualityCoverage": 1,
+        "resolved": true,
+        "image": "https://flexible.img.hani.co.kr/flexible/normal/1066/800/imgdb/original/2026/1215/20261215503405.webp"
+      },
+      {
+        "rank": 5,
+        "score": 56,
+        "category": "general",
+        "articleType": "news",
+        "title": "상금 2000만원에 런던 레지던시까지…송은미술대상 본선 20인전",
+        "summary": "[서울=뉴시스] 박현주 미술전문 기자 = 화물차 뒤에 붙은 졸음운전 방지용 왕눈이 스티커가 작품이 되고, 자연 속에서 암석처럼 변한 폐플라스틱이 새로운 풍경을 만들어낸다.일상의 사물부터 환경, 기술, 노동, 인간의 정체성까지 동시대의 문제를 탐구하는 한국 작가 20인의 신작이 한자리에 모였다.송은문화재단(이사장 유상덕)은 16일부터 내년 2월20일까지 서울..",
+        "url": "https://www.newsis.com/view/NISX20261215_0003910230",
+        "source": "뉴시스",
+        "publishedAt": "2026-12-15T15:01:00.000Z",
+        "coverage": 2,
+        "qualityCoverage": 1,
+        "resolved": true,
+        "image": "https://img1.newsis.com/2026/12/15/NISI20261215_0002320581_web.jpg"
+      }
+    ]
+  },
+  "top5": [
+    {
+      "id": "14850a747358",
+      "rank": 1,
+      "score": 95,
+      "category": "market",
+      "articleType": "news",
+      "titleOriginal": "Sotheby’s Achieves Record Design Total for 2026 with $276.7 M.",
+      "titleKo": "Sotheby’s Achieves Record Design Total for 2026 with $276.7 M.",
+      "summaryKo": "December design sale achieved $73 million from five dedicated sales, beating its high estimate of $56 million with a sell through rate of 96 percent.",
+      "url": "https://www.artnews.com/art-news/market/sothebys-achieves-record-design-total-with-276-7-m-2026-1234810620",
+      "source": "ARTnews.com",
+      "sourceDomain": "artnews.com",
+      "discoveredVia": "google",
+      "resolved": true,
+      "publishedAt": "2026-12-14T21:14:00.000Z",
+      "coverage": 1,
+      "image": "https://www.artnews.com/wp-content/uploads/2026/12/split-image-1000-9.jpg?w=1000",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "2674b943731d",
+      "rank": 2,
+      "score": 87,
+      "category": "market",
+      "articleType": "news",
+      "titleOriginal": "Latest Sotheby’s accounts reveal details of $909m Abu Dhabi investment",
+      "titleKo": "Latest Sotheby’s accounts reveal details of $909m Abu Dhabi investment",
+      "summaryKo": "Filings also show Sotheby’s London headquarters were remortgaged to the tune of £105m, with UK staff cuts costing the auction house almost £9m in 2024 and 2025",
+      "url": "https://www.theartnewspaper.com/2026/12/15/latest-sothebys-accounts-reveals-details-of-909m-investment-by-abu-dhabi",
+      "source": "The Art Newspaper",
+      "sourceDomain": "theartnewspaper.com",
+      "discoveredVia": "direct",
+      "resolved": true,
+      "publishedAt": "2026-12-15T10:37:42.000Z",
+      "coverage": 1,
+      "image": "https://cdn.sanity.io/images/cxgd3urn/production/9eff623c6a4f718545c70f9542b7bab962db7fe9-2953x2215.jpg?w=460",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "f2649a4e7a3e",
+      "rank": 3,
+      "score": 87,
+      "category": "museum",
+      "articleType": "news",
+      "titleOriginal": "Li Zhongmou Appointed Director of Hong Kong Palace Museum",
+      "titleKo": "Li Zhongmou Appointed Director of Hong Kong Palace Museum",
+      "summaryKo": "Li succeeds founding director Dr Louis Ng, who established the museum in 2022",
+      "url": "https://www.theartjournal.com/articles/li-zhongmou-appointed-director-of-hong-kong-palace-museum",
+      "source": "The Art Journal",
+      "sourceDomain": "theartjournal.com",
+      "discoveredVia": "google",
+      "resolved": true,
+      "publishedAt": "2026-12-15T12:32:23.000Z",
+      "coverage": 4,
+      "image": "https://2ffgbymciqf94oxb.public.blob.vercel-storage.com/HKPM_Li%20Zhongmou_Headshot-1200x630.jpg",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "51679121007a",
+      "rank": 4,
+      "score": 79,
+      "category": "market",
+      "articleType": "news",
+      "titleOriginal": "Diana ‘revenge dress’ sale caps record year for luxury auctions",
+      "titleKo": "Diana ‘revenge dress’ sale caps record year for luxury auctions",
+      "summaryKo": "By Iain Withers LONDON, Dec 15 (Reuters) – The $7.2 million sale of Princess Diana’s famous black “revenge dress” to a Chilean collector this month caps a record year for auction sales of luxury collectibles, fuelled by the growing wealth of the super-rich and increasing desire for unique pieces in",
+      "url": "https://srnnews.com/diana-revenge-dress-sale-caps-record-year-for-luxury-auctions",
+      "source": "SRN News",
+      "sourceDomain": "srnnews.com",
+      "discoveredVia": "google",
+      "resolved": true,
+      "publishedAt": "2026-12-15T13:36:12.000Z",
+      "coverage": 2,
+      "image": "https://www.srnnews.com/media/2025/11/srnnews-site-image.png?x96505",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "357f6150fc2f",
+      "rank": 5,
+      "score": 69,
+      "category": "museum",
+      "articleType": "news",
+      "titleOriginal": "After 12 Years Directing the Cleveland Museum of Art, William Griswold To Retire, Having Raised Millions and Seen a Painting on a Bridgerton Wall",
+      "titleKo": "After 12 Years Directing the Cleveland Museum of Art, William Griswold To Retire, Having Raised Millions and Seen a Painting on a Bridgerton Wall",
+      "summaryKo": "In June, Griswold launched a $600 million fundraising campaign, the largest in the museum’s over-century-long history.",
+      "url": "https://www.artnews.com/art-news/news/cleveland-museum-art-director-william-griswold-to-retire-1234810514",
+      "source": "ARTnews",
+      "sourceDomain": "artnews.com",
+      "discoveredVia": "direct",
+      "resolved": true,
+      "publishedAt": "2026-12-15T14:30:00.000Z",
+      "coverage": 1,
+      "image": "https://www.artnews.com/wp-content/uploads/2026/12/Cleveland-Museum-of-Art-Atrium-at-Midday.jpg?w=400",
+      "imageWidth": null,
+      "imageHeight": null
+    }
+  ],
+  "karina": null
+}
