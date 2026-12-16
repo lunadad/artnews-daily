@@ -12,15 +12,15 @@
     },
     "focus": [
       {
-        "title": "Sotheby’s Posts Record $9.7B in 2026 Sales",
+        "title": "소더비 포스트, 2026년 매출 97억 달러 기록",
         "why": "2개 매체가 함께 보도했습니다. 시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
       },
       {
-        "title": "Auction Houses Chase Younger Collectors With Pop Culture, Diamonds, a…",
+        "title": "경매장, 대중문화, 다이아몬드, 영화 스타일 마케팅으로 젊은 수집가를 추적하다",
         "why": "시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
       },
       {
-        "title": "Diana 'revenge dress' sale caps record year for luxury auctions",
+        "title": "다이애나 '복수 드레스' 판매 올해 명품 경매 최고 기록",
         "why": "3개 매체가 함께 보도했습니다. 시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
       }
     ]
@@ -120,7 +120,7 @@
       "category": "market",
       "articleType": "news",
       "titleOriginal": "Sotheby’s Posts Record $9.7B in 2026 Sales",
-      "titleKo": "Sotheby’s Posts Record $9.7B in 2026 Sales",
+      "titleKo": "소더비 포스트, 2026년 매출 97억 달러 기록",
       "summaryKo": "",
       "url": "https://news.artnet.com/market/sothebys-2026-sales-results-2850301",
       "source": "Artnet News",
@@ -140,8 +140,8 @@
       "category": "market",
       "articleType": "news",
       "titleOriginal": "Auction Houses Chase Younger Collectors With Pop Culture, Diamonds, and Film-Style Marketing",
-      "titleKo": "Auction Houses Chase Younger Collectors With Pop Culture, Diamonds, and Film-Style Marketing",
-      "summaryKo": "As collecting habits change and spread into categories beyond fine art, the auction houses' client bases have begun to shift.",
+      "titleKo": "경매장, 대중문화, 다이아몬드, 영화 스타일 마케팅으로 젊은 수집가를 추적하다",
+      "summaryKo": "수집 습관이 변화하고 미술품 이외의 카테고리로 확산됨에 따라 경매장의 고객 기반도 변화하기 시작했습니다.",
       "url": "https://www.artnews.com/art-news/market/collectors-super-provenance-luxury-at-auction-houses-1234810924",
       "source": "ARTnews.com",
       "sourceDomain": "artnews.com",
@@ -160,7 +160,7 @@
       "category": "market",
       "articleType": "news",
       "titleOriginal": "Diana 'revenge dress' sale caps record year for luxury auctions",
-      "titleKo": "Diana 'revenge dress' sale caps record year for luxury auctions",
+      "titleKo": "다이애나 '복수 드레스' 판매 올해 명품 경매 최고 기록",
       "summaryKo": "",
       "url": "https://www.reuters.com/lifestyle/diana-revenge-dress-sale-caps-record-year-luxury-auctions-2026-12-15",
       "source": "Reuters",
@@ -180,8 +180,8 @@
       "category": "museum",
       "articleType": "news",
       "titleOriginal": "Li Zhongmou Named Director of the Hong Kong Palace Museum",
-      "titleKo": "Li Zhongmou Named Director of the Hong Kong Palace Museum",
-      "summaryKo": "The West Kowloon Cultural District Authority has named art historian Li Zhongmou as the next director of the Hong Kong Palace Museum.",
+      "titleKo": "리종모(Li Zhongmou), 홍콩 고궁박물원 관장에 임명",
+      "summaryKo": "서구룡문화구청은 차기 홍콩고궁박물원 관장으로 미술사학자 리종모(Li Zhongmou)를 임명했다.",
       "url": "https://www.artforum.com/news/li-zhongmou-named-director-of-hong-kong-palace-museum-1234765974",
       "source": "Artforum",
       "sourceDomain": "artforum.com",
@@ -200,8 +200,8 @@
       "category": "museum",
       "articleType": "news",
       "titleOriginal": "Istanbul archaeological museum showcases 100 repatriated antiquities in new exhibition",
-      "titleKo": "Istanbul archaeological museum showcases 100 repatriated antiquities in new exhibition",
-      "summaryKo": "The artefacts were recovered from museums, collectors and auction houses in the US following years of investigation",
+      "titleKo": "이스탄불 고고학 박물관, 새로운 전시회에서 송환된 유물 100점 선보여",
+      "summaryKo": "해당 유물은 수년간의 조사 끝에 미국의 박물관, 수집가, 경매장에서 회수되었습니다.",
       "url": "https://www.theartnewspaper.com/2026/12/16/istanbul-archaeological-museum-shows-off-100-repatriated-antiquities-in-new-exhibition",
       "source": "The Art Newspaper",
       "sourceDomain": "theartnewspaper.com",
