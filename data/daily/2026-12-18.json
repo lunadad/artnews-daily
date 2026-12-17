@@ -1,0 +1,218 @@
+{
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T07:41:32.213+09:00",
+  "briefing": {
+    "headline": "오늘은 시장 신호가 가장 두드러집니다.",
+    "distribution": {
+      "market": 3,
+      "museum": 2,
+      "fair": 0,
+      "artist": 0,
+      "general": 0
+    },
+    "focus": [
+      {
+        "title": "Sotheby’s Posts Record $9.7B in 2026 Sales",
+        "why": "4개 매체가 함께 보도했습니다. 시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
+      },
+      {
+        "title": "Phillips Records $1.3 B. in Global Sales for 2026, Driven by Watches …",
+        "why": "시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
+      },
+      {
+        "title": "Istanbul archaeological museum showcases 100 repatriated antiquities …",
+        "why": "시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
+      }
+    ]
+  },
+  "domestic": {
+    "headline": "오늘 국내 미술계는 미술관·기관 신호가 두드러집니다.",
+    "distribution": {
+      "market": 1,
+      "museum": 2,
+      "fair": 0,
+      "artist": 1,
+      "general": 1
+    },
+    "items": [
+      {
+        "rank": 1,
+        "score": 109,
+        "category": "museum",
+        "articleType": "news",
+        "title": "허스트·서도호 통했다… 국립현대미술관 연간 방문객 첫 400만명 돌파",
+        "summary": "① 국립현대미술관 4개관의 올해 방문객이 12월 15일 기준으로 처음 400만명을 넘었습니다. ② 서울관이 허스트 전시와 서도호 전시 인기에 힘입어 269만명 이상을 모아 전체 증가를 이끌었습니다. ③ 연말까지 추세가 이어지면 연간 방문객은 420만명 안팎이 될 전망이며 내년에는 로스코와 워홀 등 특별전이 추진됩니다.",
+        "url": "https://www.hankookilbo.com/news/article/A2026121715570005028",
+        "source": "한국일보",
+        "publishedAt": "2026-12-17T07:30:00.000Z",
+        "coverage": 38,
+        "qualityCoverage": 10,
+        "resolved": true,
+        "image": "https://newsimg.hankookilbo.com/2026/12/17/d3ec7b20-a1ae-46b0-8a30-9a87425107b9.jpg"
+      },
+      {
+        "rank": 2,
+        "score": 87,
+        "category": "market",
+        "articleType": "news",
+        "title": "김환기 ‘날으는 새’ 32년만에 경매…박수근 말년작도",
+        "summary": "케이옥션·서울옥션 12월 경매 근현대 블루칩 등 200억 규모 한국 추상미술의 선구자 김환기의 1958년 작 ‘날으는 새’가 1994년 환기미술관 회고전 이후 32년 만에 경매에 나와 주목된다. 박수근의 말년작 ‘노상’과 이우환의 시기별 회화 등 근현대 미술 블루칩 작",
+        "url": "https://www.munhwa.com/article/11638781",
+        "source": "문화일보",
+        "publishedAt": "2026-12-15T02:28:39.000Z",
+        "coverage": 2,
+        "qualityCoverage": 1,
+        "resolved": true,
+        "image": "https://wimg.munhwa.com/news/cms/2026/12/15/news-p.v1.20261215.3ed83baedd634e259cd29a50456319f8_R.png"
+      },
+      {
+        "rank": 3,
+        "score": 70,
+        "category": "museum",
+        "articleType": "pr",
+        "title": "루이 비통, 한불 수교 140주년 기념해 국립현대미술관 ‘파리의 이방인’ 전시 공식 후원사로 참여",
+        "summary": "루이 비통이 한불 수교 140주년을 기념해 국립현대미술관이 선보이는 전시를 후원한다. 주한 프랑스대사관이 주관하는 한불 수교 140주년 기념행사의 공식 후원사인 프랑스 하우스 루이 비통...",
+        "url": "https://sports.khan.co.kr/article/202612180507003",
+        "source": "스포츠경향",
+        "publishedAt": "2026-12-17T20:07:00.000Z",
+        "coverage": 8,
+        "qualityCoverage": 2,
+        "resolved": true,
+        "image": "https://images.khan.co.kr/article/2026/12/18/news-p.v1.20261218.6b3e78cd6a8841fc983e9dbdb4a96187_P1.jpg"
+      },
+      {
+        "rank": 4,
+        "score": 56,
+        "category": "artist",
+        "articleType": "news",
+        "title": "지역에서 키운 예술, 더 넓은 무대로…아르코, 작가 16명 릴레이展",
+        "summary": "[서울=뉴시스] 박현주 미술전문 기자 = 버려진 해녀복을 꿰매 여성들의 노동과 기억을 되살린다. 바다를 떠돌던 부유목은 조각이 되고, 풀과 빛, 습기가 인화지에 남긴 흔적은 카메라 없는 사진이 된다.서울과 제주를 오가는 진주아(51), 강원 횡성의 이하림(53), 대전의 김영진(40), 전남의 정민정(31). 각기 다른 지역에서 활동해 온 네 작가가 서울 ..",
+        "url": "https://www.newsis.com/view/NISX20261217_0003913441",
+        "source": "뉴시스",
+        "publishedAt": "2026-12-17T05:58:33.000Z",
+        "coverage": 14,
+        "qualityCoverage": 1,
+        "resolved": true,
+        "image": "https://img1.newsis.com/2026/12/17/NISI20261217_0002322737_web.jpg"
+      },
+      {
+        "rank": 5,
+        "score": 48,
+        "category": "general",
+        "articleType": "news",
+        "title": "'수집의 감각' 일깨우다…'2026 공예트렌드페어' 개막",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ZQzBUVDd3UHZoYUE3SmhQalpoUlQ5emNyemhpZUExeDExTTB2c1pOOGxDWE1uMl95bFQyb08tOTkxQW1WLTR2TUdnNW1FYTBHRTgwaEdNdml2VG5KVUxMM9IBeEFVX3lxTE9UVm9JOS1haFlTYnhSclBCQjlYRzdMeS12bEhKSWtXakR3bk5kMHBKcWJLOVdqWDZVRkhSWnpWckNIb3RqdUxuMUgwMVNCSFNJdmhjTHpsZTh5MmRadzNCVU5IZkV6QUFvQzlfLURuME1CVklOai1zSg?oc=5",
+        "source": "뉴시스",
+        "publishedAt": "2026-12-17T01:18:50.000Z",
+        "coverage": 1,
+        "qualityCoverage": 1,
+        "resolved": false,
+        "image": null
+      }
+    ]
+  },
+  "top5": [
+    {
+      "id": "074ba91f80ed",
+      "rank": 1,
+      "score": 125,
+      "category": "market",
+      "articleType": "news",
+      "titleOriginal": "Sotheby’s Posts Record $9.7B in 2026 Sales",
+      "titleKo": "Sotheby’s Posts Record $9.7B in 2026 Sales",
+      "summaryKo": "",
+      "url": "https://news.artnet.com/market/sothebys-2026-sales-results-2850301",
+      "source": "Artnet News",
+      "sourceDomain": "artnet.com",
+      "discoveredVia": "google",
+      "resolved": true,
+      "publishedAt": "2026-12-16T17:28:29.000Z",
+      "coverage": 4,
+      "image": null,
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "fbaa843d1a13",
+      "rank": 2,
+      "score": 94,
+      "category": "market",
+      "articleType": "news",
+      "titleOriginal": "Phillips Records $1.3 B. in Global Sales for 2026, Driven by Watches and Young Collectors",
+      "titleKo": "Phillips Records $1.3 B. in Global Sales for 2026, Driven by Watches and Young Collectors",
+      "summaryKo": "The auction house’s sales were largely driven by watches and young collectors.",
+      "url": "https://www.artnews.com/art-news/news/phillips-records-1-3-billion-sales-watches-young-collectors-1234811057",
+      "source": "ARTnews.com",
+      "sourceDomain": "artnews.com",
+      "discoveredVia": "google",
+      "resolved": true,
+      "publishedAt": "2026-12-17T21:00:00.000Z",
+      "coverage": 1,
+      "image": "https://www.artnews.com/wp-content/uploads/2026/12/Phillips-watch-sale-December-2026.jpg?w=1024",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "433ce419f062",
+      "rank": 3,
+      "score": 87,
+      "category": "market",
+      "articleType": "news",
+      "titleOriginal": "Istanbul archaeological museum showcases 100 repatriated antiquities in new exhibition",
+      "titleKo": "Istanbul archaeological museum showcases 100 repatriated antiquities in new exhibition",
+      "summaryKo": "The artefacts were recovered from museums, collectors and auction houses in the US following years of investigation",
+      "url": "https://www.theartnewspaper.com/2026/12/16/istanbul-archaeological-museum-shows-off-100-repatriated-antiquities-in-new-exhibition",
+      "source": "The Art Newspaper",
+      "sourceDomain": "theartnewspaper.com",
+      "discoveredVia": "direct",
+      "resolved": true,
+      "publishedAt": "2026-12-16T17:32:05.000Z",
+      "coverage": 1,
+      "image": "https://cdn.sanity.io/images/cxgd3urn/production/1a8615046fd7f58da78cac35110bd00618a66699-1509x1004.jpg?w=460",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "fcdaaa1fc792",
+      "rank": 4,
+      "score": 87,
+      "category": "museum",
+      "articleType": "news",
+      "titleOriginal": "Smithsonian Names New Acting Secretary: Air and Space Museum Director",
+      "titleKo": "Smithsonian Names New Acting Secretary: Air and Space Museum Director",
+      "summaryKo": "",
+      "url": "https://news.artnet.com/art-world/smithsonian-secretary-christopher-browne-2850918",
+      "source": "Artnet News",
+      "sourceDomain": "artnet.com",
+      "discoveredVia": "google",
+      "resolved": true,
+      "publishedAt": "2026-12-17T17:42:37.000Z",
+      "coverage": 3,
+      "image": null,
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "295a2e9e43d0",
+      "rank": 5,
+      "score": 81,
+      "category": "museum",
+      "articleType": "news",
+      "titleOriginal": "Arte Museum Los Angeles Opens at Santa Monica Place",
+      "titleKo": "Arte Museum Los Angeles Opens at Santa Monica Place",
+      "summaryKo": "Arte Museum Los Angeles opens in Santa Monica with 16 immersive digital art installations, interactive exhibits and more.",
+      "url": "https://lamag.com/art/arte-museum-los-angeles-opens-at-santa-monica-place",
+      "source": "LAmag",
+      "sourceDomain": "lamag.com",
+      "discoveredVia": "google",
+      "resolved": true,
+      "publishedAt": "2026-12-17T20:01:41.000Z",
+      "coverage": 4,
+      "image": "https://lamag.com/wp-content/uploads/2026/12/%E2%99%A7GARDEN_Santa-Claus-Is-Comin-to-Town_02-1200x675.png",
+      "imageWidth": null,
+      "imageHeight": null
+    }
+  ],
+  "karina": null
+}
