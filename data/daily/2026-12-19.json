@@ -1,0 +1,218 @@
+{
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T07:41:23.586+09:00",
+  "briefing": {
+    "headline": "오늘은 시장 신호가 가장 두드러집니다.",
+    "distribution": {
+      "market": 3,
+      "museum": 2,
+      "fair": 0,
+      "artist": 0,
+      "general": 0
+    },
+    "focus": [
+      {
+        "title": "Sotheby’s Projects Record $9.7 Billion in Sales for 2026",
+        "why": "3개 매체가 함께 보도했습니다. 시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
+      },
+      {
+        "title": "Christopher Browne Appointed Acting Secretary of the Smithsonian",
+        "why": "3개 매체가 함께 보도했습니다. 주요 기관의 운영과 전시 지형에 영향을 줄 소식입니다."
+      },
+      {
+        "title": "Christie’s to Auction Yves Saint Laurent’s Collection During Couture …",
+        "why": "시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
+      }
+    ]
+  },
+  "domestic": {
+    "headline": "오늘 국내 미술계는 미술관·기관 신호가 두드러집니다.",
+    "distribution": {
+      "market": 0,
+      "museum": 2,
+      "fair": 1,
+      "artist": 1,
+      "general": 1
+    },
+    "items": [
+      {
+        "rank": 1,
+        "score": 106,
+        "category": "museum",
+        "articleType": "news",
+        "title": "국립현대미술관 미술관교육과 공무직 채용공고",
+        "summary": "…",
+        "url": "https://go.seoul.co.kr/news/prnewsView.php?id=359196&section=jobcntr&page=1611",
+        "source": "서울Pn",
+        "publishedAt": "2026-12-17T21:16:58.000Z",
+        "coverage": 28,
+        "qualityCoverage": 9,
+        "resolved": true,
+        "image": "https://imggo.seoul.co.kr/img/go_share.png"
+      },
+      {
+        "rank": 2,
+        "score": 60,
+        "category": "museum",
+        "articleType": "news",
+        "title": "AI 시대, 서울시립 사진미술관…'눈을 감으면' 개막",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB5dW9SVzgtaFVoVzlqb1M1OVpTQ3pONTE4MmJvekVQMmVyV2FMb012Z1ZERldETFpVbFg5ODQyM3JQQ1o5WkF6aUxUamExVGF1amhWazhyWXRPY25yd25hSWlhbzFIQ2lpUEg2NG1OR1Z0Wk1qdHRZN9IBeEFVX3lxTFB5dW9SVzgtaFVoVzlqb1M1OVpTQ3pONTE4MmJvekVQMmVyV2FMb012Z1ZERldETFpVbFg5ODQyM3JQQ1o5WkF6aUxUamExVGF1amhWazhyWXRPY25yd25hSWlhbzFIQ2lpUEg2NG1OR1Z0Wk1qdHRZNw?oc=5",
+        "source": "뉴시스",
+        "publishedAt": "2026-12-18T06:45:25.000Z",
+        "coverage": 19,
+        "qualityCoverage": 2,
+        "resolved": false,
+        "image": null
+      },
+      {
+        "rank": 3,
+        "score": 50,
+        "category": "general",
+        "articleType": "news",
+        "title": "“韓 주거, 예술로 잇는다”…코르디아, 세계적인 현대미술가 이배 조각 작품 설치",
+        "summary": "",
+        "url": "https://m.mk.co.kr/amp/12237591",
+        "source": "매일경제",
+        "publishedAt": "2026-12-18T01:36:23.000Z",
+        "coverage": 2,
+        "qualityCoverage": 1,
+        "resolved": true,
+        "image": "https://wimg.mk.co.kr/news/cms/202612/18/news-p.v1.20261218.68ebee8c407740e5a2aeb7be75931a57_R.png"
+      },
+      {
+        "rank": 4,
+        "score": 50,
+        "category": "artist",
+        "articleType": "news",
+        "title": "옻칠·삼베 회화 작가 권영애, 24일부터 서울서 개인전 개최",
+        "summary": "① 권영애 작가는 2026년 12월 24일부터 31일까지 서울 서초구 한전갤러리에서 개인전 결 미학을 긷다를 개최합니다. ② 전시에는 뉴욕과 베니스 등 해외에서 선보인 작품과 전통 재료를 현대 회화에 적용한 작품이 함께 소개됩니다. ③ 작가는 나무 패널에 삼베를 붙인 뒤 옻칠과 안료를 여러 번 쌓아 올려 결이라는 주제로 시간과 노동의 기억을 표현했습니다.",
+        "url": "https://www.hankookilbo.com/news/article/A2026121813370000337",
+        "source": "한국일보",
+        "publishedAt": "2026-12-18T04:40:00.000Z",
+        "coverage": 1,
+        "qualityCoverage": 1,
+        "resolved": true,
+        "image": "https://newsimg.hankookilbo.com/2026/12/18/1b9f8450-2df2-43da-9969-fea09106ff3b.jpg"
+      },
+      {
+        "rank": 5,
+        "score": 46,
+        "category": "fair",
+        "articleType": "news",
+        "title": "[현장취재] 한국화의 날 10주년, 제1회 ‘한국화아트페어’ 개막…전통 넘어 세계시장 향한 새 출발",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9aUklfM2RuMzBGYV9oeWFHX1ZVcFJLUjBqaHBRS2VYUkFZT0RIMGtxVTB5Tk1XNml4a29QaTlqSWxtNGw5OThNQ0ZmR3VWUUI5UkdiYms2aGdvLWcyc2NScUV2TDhuNlo2LWM0bEhB?oc=5",
+        "source": "아트코리아방송",
+        "publishedAt": "2026-12-18T15:59:26.000Z",
+        "coverage": 1,
+        "qualityCoverage": 1,
+        "resolved": false,
+        "image": null
+      }
+    ]
+  },
+  "top5": [
+    {
+      "id": "2092897c87ad",
+      "rank": 1,
+      "score": 104,
+      "category": "market",
+      "articleType": "news",
+      "titleOriginal": "Sotheby’s Projects Record $9.7 Billion in Sales for 2026",
+      "titleKo": "Sotheby’s Projects Record $9.7 Billion in Sales for 2026",
+      "summaryKo": "Just a week after Christie’s announced record-breaking 2026 sales of $8.5 billion, Sotheby’s has projected a historic $9.7 billion in sales for the same year—the largest amount since its founding in 1744. The figure, which represents the total value of objects sold and not profit, marks a year-over-",
+      "url": "https://www.artforum.com/news/sothebys-projects-record-9-7-billion-in-sales-2026-1234766167",
+      "source": "Artforum",
+      "sourceDomain": "artforum.com",
+      "discoveredVia": "direct",
+      "resolved": true,
+      "publishedAt": "2026-12-17T17:57:10.000Z",
+      "coverage": 3,
+      "image": "https://www.artforum.com/wp-content/uploads/2026/06/GettyImages-2245543763.jpg?w=650",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "73be5083cf93",
+      "rank": 2,
+      "score": 92,
+      "category": "museum",
+      "articleType": "news",
+      "titleOriginal": "Christopher Browne Appointed Acting Secretary of the Smithsonian",
+      "titleKo": "Christopher Browne Appointed Acting Secretary of the Smithsonian",
+      "summaryKo": "The Smithsonian Institution has tapped Christopher Browne, a onetime fighter pilot and the director of the National Air and Space Museum (NASM) in Washington, DC, as its acting secretary. Browne will assume his new role on January 14, following the retirement of Secretary Lonnie G. Bunch III, who ha",
+      "url": "https://www.artforum.com/news/christopher-browne-named-acting-secretary-of-smithsonian-1234766192",
+      "source": "Artforum",
+      "sourceDomain": "artforum.com",
+      "discoveredVia": "direct",
+      "resolved": true,
+      "publishedAt": "2026-12-17T21:23:20.000Z",
+      "coverage": 3,
+      "image": "https://www.artforum.com/wp-content/uploads/2026/12/christopher_browne.jpeg?w=650",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "42a23e37e786",
+      "rank": 3,
+      "score": 87,
+      "category": "market",
+      "articleType": "news",
+      "titleOriginal": "Christie’s to Auction Yves Saint Laurent’s Collection During Couture Week",
+      "titleKo": "Christie’s to Auction Yves Saint Laurent’s Collection During Couture Week",
+      "summaryKo": "The collection also includes works by Andy Warhol, Piet Mondrian, and Les Lalanne.",
+      "url": "https://www.artnews.com/art-news/news/christies-auction-yves-saint-laurent-collection-couture-1234811180",
+      "source": "ARTnews",
+      "sourceDomain": "artnews.com",
+      "discoveredVia": "direct",
+      "resolved": true,
+      "publishedAt": "2026-12-18T18:17:09.000Z",
+      "coverage": 1,
+      "image": "https://www.artnews.com/wp-content/uploads/2026/12/Portrait-dYves-Saint-Laurent-par-Warhol-estimation-sur-demande.jpg?w=400",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "515175fc19db",
+      "rank": 4,
+      "score": 82,
+      "category": "market",
+      "articleType": "news",
+      "titleOriginal": "2026: our review of the year—podcast",
+      "titleKo": "2026: our review of the year—podcast",
+      "summaryKo": "In the final episode of 2026, Ben Luke reviews the year in art with our contemporary art correspondent, Louisa Buck, our art market editor, Kabir Jhala, and Ben Sutton, our global editor-in-chief",
+      "url": "https://www.theartnewspaper.com/2026/12/18/2026-our-review-of-the-year-podcast",
+      "source": "The Art Newspaper",
+      "sourceDomain": "theartnewspaper.com",
+      "discoveredVia": "direct",
+      "resolved": true,
+      "publishedAt": "2026-12-18T13:07:14.000Z",
+      "coverage": 1,
+      "image": "https://cdn.sanity.io/images/cxgd3urn/production/5a0d77d4a7cdeb95234d66bb316b7abe0da13895-1702x1012.png?w=460",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "fcdaaa1fc792",
+      "rank": 5,
+      "score": 73,
+      "category": "museum",
+      "articleType": "news",
+      "titleOriginal": "Smithsonian Names New Acting Secretary: Air and Space Museum Director",
+      "titleKo": "Smithsonian Names New Acting Secretary: Air and Space Museum Director",
+      "summaryKo": "",
+      "url": "https://news.artnet.com/art-world/smithsonian-secretary-christopher-browne-2850918",
+      "source": "Artnet News",
+      "sourceDomain": "artnet.com",
+      "discoveredVia": "google",
+      "resolved": true,
+      "publishedAt": "2026-12-17T17:42:37.000Z",
+      "coverage": 3,
+      "image": null,
+      "imageWidth": null,
+      "imageHeight": null
+    }
+  ],
+  "karina": null
+}
