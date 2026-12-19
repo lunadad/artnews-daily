@@ -1,0 +1,143 @@
+{
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T07:42:16.714+09:00",
+  "briefing": {
+    "headline": "오늘은 시장 신호가 가장 두드러집니다.",
+    "distribution": {
+      "market": 3,
+      "museum": 0,
+      "fair": 0,
+      "artist": 1,
+      "general": 1
+    },
+    "focus": [
+      {
+        "title": "Istanbul archaeological museum showcases 100 repatriated antiquities …",
+        "why": "시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
+      },
+      {
+        "title": "Sotheby’s Projects Record $9.7 Billion in Sales for 2026",
+        "why": "시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
+      },
+      {
+        "title": "Christie’s to Auction Yves Saint Laurent’s Collection During Couture …",
+        "why": "시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
+      }
+    ]
+  },
+  "domestic": {
+    "headline": "오늘 국내 미술계는 미술계 신호가 두드러집니다.",
+    "distribution": {
+      "market": 0,
+      "museum": 0,
+      "fair": 0,
+      "artist": 0,
+      "general": 0
+    },
+    "items": []
+  },
+  "top5": [
+    {
+      "id": "433ce419f062",
+      "rank": 1,
+      "score": 81,
+      "category": "market",
+      "articleType": "news",
+      "titleOriginal": "Istanbul archaeological museum showcases 100 repatriated antiquities in new exhibition",
+      "titleKo": "Istanbul archaeological museum showcases 100 repatriated antiquities in new exhibition",
+      "summaryKo": "The artefacts were recovered from museums, collectors and auction houses in the US following years of investigation",
+      "url": "https://www.theartnewspaper.com/2026/12/16/istanbul-archaeological-museum-shows-off-100-repatriated-antiquities-in-new-exhibition",
+      "source": "The Art Newspaper",
+      "sourceDomain": "theartnewspaper.com",
+      "discoveredVia": "direct",
+      "resolved": true,
+      "publishedAt": "2026-12-16T17:32:05.000Z",
+      "coverage": 1,
+      "image": "https://cdn.sanity.io/images/cxgd3urn/production/1a8615046fd7f58da78cac35110bd00618a66699-1509x1004.jpg?w=460",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "2092897c87ad",
+      "rank": 2,
+      "score": 74,
+      "category": "market",
+      "articleType": "news",
+      "titleOriginal": "Sotheby’s Projects Record $9.7 Billion in Sales for 2026",
+      "titleKo": "Sotheby’s Projects Record $9.7 Billion in Sales for 2026",
+      "summaryKo": "Just a week after Christie’s announced record-breaking 2026 sales of $8.5 billion, Sotheby’s has projected a historic $9.7 billion in sales for the same year—the largest amount since its founding in 1744. The figure, which represents the total value of objects sold and not profit, marks a year-over-",
+      "url": "https://www.artforum.com/news/sothebys-projects-record-9-7-billion-in-sales-2026-1234766167",
+      "source": "Artforum",
+      "sourceDomain": "artforum.com",
+      "discoveredVia": "direct",
+      "resolved": true,
+      "publishedAt": "2026-12-17T17:57:10.000Z",
+      "coverage": 1,
+      "image": "https://www.artforum.com/wp-content/uploads/2026/06/GettyImages-2245543763.jpg?w=650",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "42a23e37e786",
+      "rank": 3,
+      "score": 73,
+      "category": "market",
+      "articleType": "news",
+      "titleOriginal": "Christie’s to Auction Yves Saint Laurent’s Collection During Couture Week",
+      "titleKo": "Christie’s to Auction Yves Saint Laurent’s Collection During Couture Week",
+      "summaryKo": "The collection also includes works by Andy Warhol, Piet Mondrian, and Les Lalanne.",
+      "url": "https://www.artnews.com/art-news/news/christies-auction-yves-saint-laurent-collection-couture-1234811180",
+      "source": "ARTnews",
+      "sourceDomain": "artnews.com",
+      "discoveredVia": "direct",
+      "resolved": true,
+      "publishedAt": "2026-12-18T18:17:09.000Z",
+      "coverage": 1,
+      "image": "https://www.artnews.com/wp-content/uploads/2026/12/Portrait-dYves-Saint-Laurent-par-Warhol-estimation-sur-demande.jpg?w=400",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "36dedc6747da",
+      "rank": 4,
+      "score": 54,
+      "category": "general",
+      "articleType": "news",
+      "titleOriginal": "Beheaded statue of King George V restored in Melbourne",
+      "titleKo": "Beheaded statue of King George V restored in Melbourne",
+      "summaryKo": "Leslie Bowles’s statue of the monarch had its head cut off during a spate of attacks on monuments to colonial figures in 2024",
+      "url": "https://www.theartnewspaper.com/2026/12/18/beheaded-statue-king-george-v-restoration-melbourne",
+      "source": "The Art Newspaper",
+      "sourceDomain": "theartnewspaper.com",
+      "discoveredVia": "direct",
+      "resolved": true,
+      "publishedAt": "2026-12-19T01:30:09.000Z",
+      "coverage": 1,
+      "image": "https://cdn.sanity.io/images/cxgd3urn/production/5960358811a7c8fb046f2320af61c2b5f4bd378e-2000x3552.jpg?rect=0,0,2000,3318&w=460",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "825e034ea142",
+      "rank": 5,
+      "score": 49,
+      "category": "artist",
+      "articleType": "news",
+      "titleOriginal": "Nicole R. Fleetwood Names One Artwork That Still Astonishes Her",
+      "titleKo": "Nicole R. Fleetwood Names One Artwork That Still Astonishes Her",
+      "summaryKo": "A curator, author, and MacArthur “Genius,” whose memoir is out now, singles out a revelatory artist.",
+      "url": "https://www.artnews.com/art-in-america/columns/nicole-r-fleetwood-memoir-between-the-river-kevin-jerome-everson-1234811210",
+      "source": "ARTnews",
+      "sourceDomain": "artnews.com",
+      "discoveredVia": "direct",
+      "resolved": true,
+      "publishedAt": "2026-12-19T10:00:00.000Z",
+      "coverage": 1,
+      "image": null,
+      "imageWidth": null,
+      "imageHeight": null
+    }
+  ],
+  "karina": null,
+  "partial": true
+}
