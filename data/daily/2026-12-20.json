@@ -12,15 +12,15 @@
     },
     "focus": [
       {
-        "title": "Istanbul archaeological museum showcases 100 repatriated antiquities …",
+        "title": "이스탄불 고고학 박물관, 새로운 전시회에서 반환된 고대 유물 100점 선보여",
         "why": "시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
       },
       {
-        "title": "Sotheby’s Projects Record $9.7 Billion in Sales for 2026",
+        "title": "소더비, 2026년 매출액 97억 달러 달성 전망",
         "why": "시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
       },
       {
-        "title": "Christie’s to Auction Yves Saint Laurent’s Collection During Couture …",
+        "title": "크리스티, 쿠튀르 위크 기간 동안 이브 생 로랑 컬렉션 경매 예정",
         "why": "시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
       }
     ]
@@ -44,8 +44,8 @@
       "category": "market",
       "articleType": "news",
       "titleOriginal": "Istanbul archaeological museum showcases 100 repatriated antiquities in new exhibition",
-      "titleKo": "Istanbul archaeological museum showcases 100 repatriated antiquities in new exhibition",
-      "summaryKo": "The artefacts were recovered from museums, collectors and auction houses in the US following years of investigation",
+      "titleKo": "이스탄불 고고학 박물관, 새로운 전시회에서 반환된 고대 유물 100점 선보여",
+      "summaryKo": "이 유물들은 수년간의 조사 끝에 미국 내 박물관, 수집가 및 경매 회사로부터 회수되었습니다.",
       "url": "https://www.theartnewspaper.com/2026/12/16/istanbul-archaeological-museum-shows-off-100-repatriated-antiquities-in-new-exhibition",
       "source": "The Art Newspaper",
       "sourceDomain": "theartnewspaper.com",
@@ -64,8 +64,8 @@
       "category": "market",
       "articleType": "news",
       "titleOriginal": "Sotheby’s Projects Record $9.7 Billion in Sales for 2026",
-      "titleKo": "Sotheby’s Projects Record $9.7 Billion in Sales for 2026",
-      "summaryKo": "Just a week after Christie’s announced record-breaking 2026 sales of $8.5 billion, Sotheby’s has projected a historic $9.7 billion in sales for the same year—the largest amount since its founding in 1744. The figure, which represents the total value of objects sold and not profit, marks a year-over-",
+      "titleKo": "소더비, 2026년 매출액 97억 달러 달성 전망",
+      "summaryKo": "크리스티가 2026년 매출액 85억 달러로 사상 최고치를 기록했다고 발표한 지 불과 일주일 만에, 소더비는 같은 해 매출액이 97억 달러에 이를 것으로 전망했습니다. 이는 1744년 창립 이래 최대 규모입니다. 이 수치는 이익이 아닌 판매된 물품의 총 가치를 나타내며, 전년 대비",
       "url": "https://www.artforum.com/news/sothebys-projects-record-9-7-billion-in-sales-2026-1234766167",
       "source": "Artforum",
       "sourceDomain": "artforum.com",
@@ -84,8 +84,8 @@
       "category": "market",
       "articleType": "news",
       "titleOriginal": "Christie’s to Auction Yves Saint Laurent’s Collection During Couture Week",
-      "titleKo": "Christie’s to Auction Yves Saint Laurent’s Collection During Couture Week",
-      "summaryKo": "The collection also includes works by Andy Warhol, Piet Mondrian, and Les Lalanne.",
+      "titleKo": "크리스티, 쿠튀르 위크 기간 동안 이브 생 로랑 컬렉션 경매 예정",
+      "summaryKo": "이 컬렉션에는 앤디 워홀, 피트 몬드리안, 레스 랄란의 작품도 포함되어 있습니다.",
       "url": "https://www.artnews.com/art-news/news/christies-auction-yves-saint-laurent-collection-couture-1234811180",
       "source": "ARTnews",
       "sourceDomain": "artnews.com",
@@ -104,8 +104,8 @@
       "category": "general",
       "articleType": "news",
       "titleOriginal": "Beheaded statue of King George V restored in Melbourne",
-      "titleKo": "Beheaded statue of King George V restored in Melbourne",
-      "summaryKo": "Leslie Bowles’s statue of the monarch had its head cut off during a spate of attacks on monuments to colonial figures in 2024",
+      "titleKo": "멜버른에서 조지 5세 국왕의 목이 잘린 동상이 복원되었습니다.",
+      "summaryKo": "2024년 식민지 시대 인물들의 기념물에 대한 일련의 공격이 있었는데, 그 과정에서 레슬리 볼스의 군주 동상이 머리 부분이 잘려 나갔습니다.",
       "url": "https://www.theartnewspaper.com/2026/12/18/beheaded-statue-king-george-v-restoration-melbourne",
       "source": "The Art Newspaper",
       "sourceDomain": "theartnewspaper.com",
@@ -124,8 +124,8 @@
       "category": "artist",
       "articleType": "news",
       "titleOriginal": "Nicole R. Fleetwood Names One Artwork That Still Astonishes Her",
-      "titleKo": "Nicole R. Fleetwood Names One Artwork That Still Astonishes Her",
-      "summaryKo": "A curator, author, and MacArthur “Genius,” whose memoir is out now, singles out a revelatory artist.",
+      "titleKo": "니콜 R. 플리트우드가 여전히 자신을 놀라게 하는 한 작품을 꼽다",
+      "summaryKo": "큐레이터이자 작가이며 매케서 '천재'로 선정된 바 있는 이 인물은 최근 회고록을 출간했으며, 한 예술가를 특별히 주목합니다.",
       "url": "https://www.artnews.com/art-in-america/columns/nicole-r-fleetwood-memoir-between-the-river-kevin-jerome-everson-1234811210",
       "source": "ARTnews",
       "sourceDomain": "artnews.com",
