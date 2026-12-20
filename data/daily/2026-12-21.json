@@ -12,15 +12,15 @@
     },
     "focus": [
       {
-        "title": "Istanbul archaeological museum showcases 100 repatriated antiquities …",
+        "title": "이스탄불 고고학 박물관, 새로운 전시회에서 송환된 유물 100점 선보여",
         "why": "시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
       },
       {
-        "title": "Sotheby’s Projects Record $9.7 Billion in Sales for 2026",
+        "title": "소더비 프로젝트, 2026년 매출 97억 달러 기록",
         "why": "시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
       },
       {
-        "title": "Christie’s to Auction Yves Saint Laurent’s Collection During Couture …",
+        "title": "크리스티, 양재 주간 동안 이브 생 로랑 컬렉션 경매 예정",
         "why": "시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
       }
     ]
@@ -120,8 +120,8 @@
       "category": "market",
       "articleType": "news",
       "titleOriginal": "Istanbul archaeological museum showcases 100 repatriated antiquities in new exhibition",
-      "titleKo": "Istanbul archaeological museum showcases 100 repatriated antiquities in new exhibition",
-      "summaryKo": "The artefacts were recovered from museums, collectors and auction houses in the US following years of investigation",
+      "titleKo": "이스탄불 고고학 박물관, 새로운 전시회에서 송환된 유물 100점 선보여",
+      "summaryKo": "해당 유물은 수년간의 조사 끝에 미국의 박물관, 수집가, 경매장에서 회수되었습니다.",
       "url": "https://www.theartnewspaper.com/2026/12/16/istanbul-archaeological-museum-shows-off-100-repatriated-antiquities-in-new-exhibition",
       "source": "The Art Newspaper",
       "sourceDomain": "theartnewspaper.com",
@@ -140,8 +140,8 @@
       "category": "market",
       "articleType": "news",
       "titleOriginal": "Sotheby’s Projects Record $9.7 Billion in Sales for 2026",
-      "titleKo": "Sotheby’s Projects Record $9.7 Billion in Sales for 2026",
-      "summaryKo": "Just a week after Christie’s announced record-breaking 2026 sales of $8.5 billion, Sotheby’s has projected a historic $9.7 billion in sales for the same year—the largest amount since its founding in 1744. The figure, which represents the total value of objects sold and not profit, marks a year-over-",
+      "titleKo": "소더비 프로젝트, 2026년 매출 97억 달러 기록",
+      "summaryKo": "Christie가 기록적인 2026년 매출 85억 달러를 발표한 지 일주일 만에 Sotheby's는 같은 해 역사적인 97억 달러의 매출을 예상했습니다. 이는 1744년 창립 이래 최대 금액입니다. 이익이 아닌 판매된 물건의 총 가치를 나타내는 이 수치는 전년 대비 매출을 나타냅니다.",
       "url": "https://www.artforum.com/news/sothebys-projects-record-9-7-billion-in-sales-2026-1234766167",
       "source": "Artforum",
       "sourceDomain": "artforum.com",
@@ -160,8 +160,8 @@
       "category": "market",
       "articleType": "news",
       "titleOriginal": "Christie’s to Auction Yves Saint Laurent’s Collection During Couture Week",
-      "titleKo": "Christie’s to Auction Yves Saint Laurent’s Collection During Couture Week",
-      "summaryKo": "The collection also includes works by Andy Warhol, Piet Mondrian, and Les Lalanne.",
+      "titleKo": "크리스티, 양재 주간 동안 이브 생 로랑 컬렉션 경매 예정",
+      "summaryKo": "이 컬렉션에는 Andy Warhol, Piet Mondrian 및 Les Lalanne의 작품도 포함되어 있습니다.",
       "url": "https://www.artnews.com/art-news/news/christies-auction-yves-saint-laurent-collection-couture-1234811180",
       "source": "ARTnews",
       "sourceDomain": "artnews.com",
@@ -180,7 +180,7 @@
       "category": "fair",
       "articleType": "news",
       "titleOriginal": "MP Pavilion Opens at Bharat Biennale 2026 in Delhi",
-      "titleKo": "MP Pavilion Opens at Bharat Biennale 2026 in Delhi",
+      "titleKo": "MP 파빌리온, 델리 바라트 비엔날레 2026에서 개장",
       "summaryKo": "",
       "url": "https://english.dainikjagranmpcg.com/states/madhya-pradesh/mohan-yadav-gajendra-shekhawat-inaugurate-mp-pavilion-at-bharat-biennale/article-52615",
       "source": "Dainik Jagran MP CG",
@@ -200,8 +200,8 @@
       "category": "museum",
       "articleType": "news",
       "titleOriginal": "John Berger’s Little-Known Art Takes Over Two Museums",
-      "titleKo": "John Berger’s Little-Known Art Takes Over Two Museums",
-      "summaryKo": "“Far from dragging politics into art,” Berger said, “art has dragged me into politics.”",
+      "titleKo": "존 버거(John Berger)의 잘 알려지지 않은 예술품이 두 개의 박물관을 점령했습니다.",
+      "summaryKo": "버거는 “정치를 예술로 끌어들이기는커녕 예술이 나를 정치로 끌어들였다”고 말했다.",
       "url": "https://www.artnews.com/art-in-america/features/john-berger-biography-verso-artmandell-gallery-photo-elysee-1234810556",
       "source": "ARTnews",
       "sourceDomain": "artnews.com",
