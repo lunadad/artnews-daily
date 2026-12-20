@@ -1,0 +1,218 @@
+{
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T07:42:14.701+09:00",
+  "briefing": {
+    "headline": "오늘은 시장 신호가 가장 두드러집니다.",
+    "distribution": {
+      "market": 3,
+      "museum": 1,
+      "fair": 1,
+      "artist": 0,
+      "general": 0
+    },
+    "focus": [
+      {
+        "title": "Istanbul archaeological museum showcases 100 repatriated antiquities …",
+        "why": "시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
+      },
+      {
+        "title": "Sotheby’s Projects Record $9.7 Billion in Sales for 2026",
+        "why": "시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
+      },
+      {
+        "title": "Christie’s to Auction Yves Saint Laurent’s Collection During Couture …",
+        "why": "시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
+      }
+    ]
+  },
+  "domestic": {
+    "headline": "오늘 국내 미술계는 미술계 신호가 두드러집니다.",
+    "distribution": {
+      "market": 0,
+      "museum": 2,
+      "fair": 0,
+      "artist": 1,
+      "general": 2
+    },
+    "items": [
+      {
+        "rank": 1,
+        "score": 60,
+        "category": "general",
+        "articleType": "news",
+        "title": "깨달음은 빌릴 수 없다…싯다르타와 파리의 이방인[박현주 아트에세이 ㊵]",
+        "summary": "[서울=뉴시스] 박현주 미술전문 기자 = 싯다르타는 깨달음을 찾아 집을 떠났다. 한국의 화가들은 새로운 예술을 찾아 파리로 떠났다.길은 달랐지만 그들이 발견해야 할 것은 같았다. 자기 자신이었다.1922년 출간된 헤르만 헤세의 소설 '싯다르타'가 100여 년이 지난 오늘날 다시 읽히고 있다. 모든 것을 빠르게 배우고 검색할 수 있는 시대에 스스로 깨닫는다는..",
+        "url": "https://www.newsis.com/view/NISX20261218_0003914561",
+        "source": "뉴시스",
+        "publishedAt": "2026-12-18T15:01:00.000Z",
+        "coverage": 6,
+        "qualityCoverage": 2,
+        "resolved": true,
+        "image": "https://img1.newsis.com/2026/12/15/NISI20261215_0021568973_web.jpg"
+      },
+      {
+        "rank": 2,
+        "score": 57,
+        "category": "museum",
+        "articleType": "news",
+        "title": "크리스마스와 연말연시를 의미있게 보내는 방법! 국립현대미술관, 2026년〈MMCA 소망나무〉개최",
+        "summary": "국립현대미술관(MMCA, 관장 기혜경)은 연말을 맞아 관람객 참여형 예술 나눔 연례행사 2026년 〈MMCA 소망나무〉를 12월 8일(화)부터 2027년 1월 1",
+        "url": "https://www.artworldnews.co.kr/news/articleView.html?idxno=6426",
+        "source": "아트월드뉴스",
+        "publishedAt": "2026-12-20T22:24:39.000Z",
+        "coverage": 1,
+        "qualityCoverage": 1,
+        "resolved": true,
+        "image": "https://cdn.artworldnews.co.kr/news/thumbnail/202612/6426_151285_234_v150.jpg"
+      },
+      {
+        "rank": 3,
+        "score": 50,
+        "category": "museum",
+        "articleType": "news",
+        "title": "[모던 아트의 탄생] 방학 앞둔 가족관람객도 ‘눈이 가네’…미술관 문턱 낮추는 ‘쉬운 패널’부터 #해시태그, ‘전시감상지도’까지",
+        "summary": "서울 용산구 국립중앙박물관 특별전 ‘모던 아트의 탄생’이 어린이와 미술 초보자도 쉽게 볼 수 있도록 쉬운 패널과 전시감상지도, 디지털 체험 콘텐츠를 선보인다. 작품을 설명하기보다 질문으로 이끌어 관람객이 스스로 특징을 발견하게 한 점이 눈길을 끈다.",
+        "url": "https://www.seoul.co.kr/news/life/exhibition/2026/12/20/20261220500060",
+        "source": "서울신문",
+        "publishedAt": "2026-12-20T05:27:38.000Z",
+        "coverage": 1,
+        "qualityCoverage": 1,
+        "resolved": true,
+        "image": "https://img.seoul.co.kr//img/upload/2026/12/20/SSC_20261220142700_O2.png"
+      },
+      {
+        "rank": 4,
+        "score": 46,
+        "category": "general",
+        "articleType": "news",
+        "title": "[AK 주간매거진] 아트코리아 AK주간매거진 12월 3주차 발행",
+        "summary": "꿈에서 건너온 얼굴, 한 주의 예술을 기록하다아트코리아방송은 2026년 12월 13일부터 20일까지의 국내외 문화예술 소식을 중심으로 정리한 《아트코리아 AK주간매거진》 12월 3주차호(Vol. W26019)를 발행했다. 이번 호는 총 110쪽으로 현장·기획취재, 국내외 전시, 미술평",
+        "url": "https://www.artkoreatv.com/news/articleView.html?idxno=106200",
+        "source": "아트코리아방송",
+        "publishedAt": "2026-12-20T14:39:38.000Z",
+        "coverage": 1,
+        "qualityCoverage": 1,
+        "resolved": true,
+        "image": "https://cdn.artkoreatv.com/news/thumbnail/202612/106200_341612_3442_v150.jpg"
+      },
+      {
+        "rank": 5,
+        "score": 42,
+        "category": "artist",
+        "articleType": "news",
+        "title": "반 풍경 조성호 개인전 인사동 인사아트센터 3층 G&J갤러리에서 개최",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9RZFJmMmhfeV9RSmcxNGZyYUJjZ21kcDI5M3RTaDBOeWhMek02MG5GNnRWVDZUZ21fS2Z1WkUwQVlmTVA4ZG16VFM0LTlPNHBaNE1mbE9EdHVyTjlSRVNmV2U0c05zajVBQl9VVkhGMEU?oc=5",
+        "source": "아트월드뉴스",
+        "publishedAt": "2026-12-20T00:40:26.000Z",
+        "coverage": 1,
+        "qualityCoverage": 1,
+        "resolved": false,
+        "image": null
+      }
+    ]
+  },
+  "top5": [
+    {
+      "id": "433ce419f062",
+      "rank": 1,
+      "score": 81,
+      "category": "market",
+      "articleType": "news",
+      "titleOriginal": "Istanbul archaeological museum showcases 100 repatriated antiquities in new exhibition",
+      "titleKo": "Istanbul archaeological museum showcases 100 repatriated antiquities in new exhibition",
+      "summaryKo": "The artefacts were recovered from museums, collectors and auction houses in the US following years of investigation",
+      "url": "https://www.theartnewspaper.com/2026/12/16/istanbul-archaeological-museum-shows-off-100-repatriated-antiquities-in-new-exhibition",
+      "source": "The Art Newspaper",
+      "sourceDomain": "theartnewspaper.com",
+      "discoveredVia": "direct",
+      "resolved": true,
+      "publishedAt": "2026-12-16T17:32:05.000Z",
+      "coverage": 1,
+      "image": "https://cdn.sanity.io/images/cxgd3urn/production/1a8615046fd7f58da78cac35110bd00618a66699-1509x1004.jpg?w=460",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "2092897c87ad",
+      "rank": 2,
+      "score": 74,
+      "category": "market",
+      "articleType": "news",
+      "titleOriginal": "Sotheby’s Projects Record $9.7 Billion in Sales for 2026",
+      "titleKo": "Sotheby’s Projects Record $9.7 Billion in Sales for 2026",
+      "summaryKo": "Just a week after Christie’s announced record-breaking 2026 sales of $8.5 billion, Sotheby’s has projected a historic $9.7 billion in sales for the same year—the largest amount since its founding in 1744. The figure, which represents the total value of objects sold and not profit, marks a year-over-",
+      "url": "https://www.artforum.com/news/sothebys-projects-record-9-7-billion-in-sales-2026-1234766167",
+      "source": "Artforum",
+      "sourceDomain": "artforum.com",
+      "discoveredVia": "direct",
+      "resolved": true,
+      "publishedAt": "2026-12-17T17:57:10.000Z",
+      "coverage": 1,
+      "image": "https://www.artforum.com/wp-content/uploads/2026/06/GettyImages-2245543763.jpg?w=650",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "42a23e37e786",
+      "rank": 3,
+      "score": 67,
+      "category": "market",
+      "articleType": "news",
+      "titleOriginal": "Christie’s to Auction Yves Saint Laurent’s Collection During Couture Week",
+      "titleKo": "Christie’s to Auction Yves Saint Laurent’s Collection During Couture Week",
+      "summaryKo": "The collection also includes works by Andy Warhol, Piet Mondrian, and Les Lalanne.",
+      "url": "https://www.artnews.com/art-news/news/christies-auction-yves-saint-laurent-collection-couture-1234811180",
+      "source": "ARTnews",
+      "sourceDomain": "artnews.com",
+      "discoveredVia": "direct",
+      "resolved": true,
+      "publishedAt": "2026-12-18T18:17:09.000Z",
+      "coverage": 1,
+      "image": "https://www.artnews.com/wp-content/uploads/2026/12/Portrait-dYves-Saint-Laurent-par-Warhol-estimation-sur-demande.jpg?w=400",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "797c90ce859d",
+      "rank": 4,
+      "score": 56,
+      "category": "fair",
+      "articleType": "news",
+      "titleOriginal": "MP Pavilion Opens at Bharat Biennale 2026 in Delhi",
+      "titleKo": "MP Pavilion Opens at Bharat Biennale 2026 in Delhi",
+      "summaryKo": "",
+      "url": "https://english.dainikjagranmpcg.com/states/madhya-pradesh/mohan-yadav-gajendra-shekhawat-inaugurate-mp-pavilion-at-bharat-biennale/article-52615",
+      "source": "Dainik Jagran MP CG",
+      "sourceDomain": "dainikjagranmpcg.com",
+      "discoveredVia": "google",
+      "resolved": true,
+      "publishedAt": "2026-12-19T13:32:57.000Z",
+      "coverage": 3,
+      "image": null,
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "b2393a994353",
+      "rank": 5,
+      "score": 54,
+      "category": "museum",
+      "articleType": "news",
+      "titleOriginal": "John Berger’s Little-Known Art Takes Over Two Museums",
+      "titleKo": "John Berger’s Little-Known Art Takes Over Two Museums",
+      "summaryKo": "“Far from dragging politics into art,” Berger said, “art has dragged me into politics.”",
+      "url": "https://www.artnews.com/art-in-america/features/john-berger-biography-verso-artmandell-gallery-photo-elysee-1234810556",
+      "source": "ARTnews",
+      "sourceDomain": "artnews.com",
+      "discoveredVia": "direct",
+      "resolved": true,
+      "publishedAt": "2026-12-20T10:00:00.000Z",
+      "coverage": 1,
+      "image": "https://www.artnews.com/wp-content/uploads/2026/12/John-Berger_From-Life_Cover.jpg?w=400",
+      "imageWidth": null,
+      "imageHeight": null
+    }
+  ],
+  "karina": null
+}
