@@ -1,0 +1,218 @@
+{
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T07:42:01.826+09:00",
+  "briefing": {
+    "headline": "오늘은 시장 신호가 가장 두드러집니다.",
+    "distribution": {
+      "market": 3,
+      "museum": 1,
+      "fair": 1,
+      "artist": 0,
+      "general": 0
+    },
+    "focus": [
+      {
+        "title": "Art Collector Roman Abramovich Accused of Helping Russia Evade Wester…",
+        "why": "시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
+      },
+      {
+        "title": "Istanbul archaeological museum showcases 100 repatriated antiquities …",
+        "why": "시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
+      },
+      {
+        "title": "LPU students showcase ‘Kaal Rekha’ at Red Fort in India Biennale 2026",
+        "why": "3개 매체가 함께 보도했습니다. 국제 미술계의 의제와 교류 흐름을 보여주는 소식입니다."
+      }
+    ]
+  },
+  "domestic": {
+    "headline": "오늘 국내 미술계는 미술관·기관 신호가 두드러집니다.",
+    "distribution": {
+      "market": 1,
+      "museum": 2,
+      "fair": 0,
+      "artist": 2,
+      "general": 0
+    },
+    "items": [
+      {
+        "rank": 1,
+        "score": 102,
+        "category": "museum",
+        "articleType": "news",
+        "title": "‘400만 신기록’ 국립현대미술관 찾은 강유정 “국민 일상 예술로 풍요롭게”",
+        "summary": "강유정 문화체육관광부 장관이 21일 올해 개관 이래 관람객 400만 명을 돌파하며 최다 관람객을 기록한 국립현대미술관(국현미) 서울관을 찾아 직원들을 격려하고, 전시 관람 여건 등 현장을 점검했다. 문체부에 따르면 이날 강 장관은 “올해 국립현대미술관이 개관 이래 최다",
+        "url": "https://www.sedaily.com/article/20129217",
+        "source": "서울경제",
+        "publishedAt": "2026-12-21T04:53:46.000Z",
+        "coverage": 19,
+        "qualityCoverage": 6,
+        "resolved": true,
+        "image": "https://wimg.sedaily.com/news/cms/2026/12/21/news-p.v1.20261221.165696f1d6654477a83c8cf784f1e5c0_P1.jpg"
+      },
+      {
+        "rank": 2,
+        "score": 77,
+        "category": "market",
+        "articleType": "news",
+        "title": "[해외특집] 경매는 사상 최대인데 모두가 웃는 건 아니다…2026 세계 미술시장의 ‘K자 회복’",
+        "summary": "2026년 세계 미술시장은 다시 살아났다. 적어도 세계 주요 경매회사들이 발표한 숫자만 보면 그렇다. 소더비는 올해 연간 매출을 97억 달러로 전망하며 역대 최고 기록을 발표했고, 크리스티 역시 85억 달러로 260년 역사상 가장 높은 실적을 기록했다고 밝혔다. 필립스도 13억 달러의",
+        "url": "https://www.artkoreatv.com/news/articleView.html?idxno=106194",
+        "source": "아트코리아방송",
+        "publishedAt": "2026-12-20T05:02:24.000Z",
+        "coverage": 1,
+        "qualityCoverage": 1,
+        "resolved": true,
+        "image": "https://cdn.artkoreatv.com/news/thumbnail/202612/106194_341573_159_v150.jpg"
+      },
+      {
+        "rank": 3,
+        "score": 54,
+        "category": "museum",
+        "articleType": "news",
+        "title": "듣고, 들리고, 생각하고…소리가 주인공인 전시 ‘사운드는 언제나 살아있다’",
+        "summary": "캄캄한 전시장에 붉은 빛줄기가 부챗살처럼 펼쳐진다. 냉전기 폴란드 등 동구권 국가들은 방해 전파를 쏴 서방 라디오 방송의 청취를 막으려 했다. 폴란드 아담 미츠키에비츠 문화원과 공동 제작한 이번 전시는 기술이 무엇을 들리게 했고, 그 소리가 사람들을 어떻게 잇는지 살핀다.",
+        "url": "https://www.khan.co.kr/article/202612211953015/amp",
+        "source": "경향신문",
+        "publishedAt": "2026-12-21T10:53:00.000Z",
+        "coverage": 1,
+        "qualityCoverage": 1,
+        "resolved": true,
+        "image": "https://img.khan.co.kr/news/2026/12/21/l_2026122201000629400060471.jpg"
+      },
+      {
+        "rank": 4,
+        "score": 50,
+        "category": "artist",
+        "articleType": "news",
+        "title": "파리로 간 변방 화가들, 세계 미술의 길을 내다",
+        "summary": "파리로 간 변방 화가들, 세계 미술의 길을 내다, 국현 '파리의 이방인'展 서양미술 본고장 찾은 선구자들 佛 화풍 배워 韓 현대미술 개척 김환기 김창열 등 170여 점 전시",
+        "url": "https://www.hankyung.com/article/2026122134981",
+        "source": "한국경제",
+        "publishedAt": "2026-12-21T08:22:31.000Z",
+        "coverage": 1,
+        "qualityCoverage": 1,
+        "resolved": true,
+        "image": "https://img.hankyung.com/photo/202612/AA.46813313.1.jpg"
+      },
+      {
+        "rank": 5,
+        "score": 48,
+        "category": "artist",
+        "articleType": "news",
+        "title": "3년간 산골서 나방 기다린 최봉림…금산갤러리 개인전",
+        "summary": "[서울=뉴시스] 박현주 미술전문 기자 = 달이 뜨지 않는 무더운 여름밤을 기다렸다. 도시의 불빛을 피해 산골 오지로 들어갔다. 저녁 6시 무렵 조명 두 개를 설치하고 색지 보드를 세웠다. 해가 지면 유인등을 켰다. 나방이 날아들기 시작했다.수많은 나방이 불빛 주변을 맴돌았지만 정작 색지 위에 내려앉는 나방은 많지 않았다. 셔터를 누르는 시간은 대개 자정 무..",
+        "url": "https://www.newsis.com/view/NISX20261221_0003917814",
+        "source": "뉴시스",
+        "publishedAt": "2026-12-21T06:18:47.000Z",
+        "coverage": 1,
+        "qualityCoverage": 1,
+        "resolved": true,
+        "image": "https://img1.newsis.com/2026/12/21/NISI20261221_0002325763_web.jpg"
+      }
+    ]
+  },
+  "top5": [
+    {
+      "id": "0bb42886119c",
+      "rank": 1,
+      "score": 84,
+      "category": "market",
+      "articleType": "news",
+      "titleOriginal": "Art Collector Roman Abramovich Accused of Helping Russia Evade Western Sanctions",
+      "titleKo": "Art Collector Roman Abramovich Accused of Helping Russia Evade Western Sanctions",
+      "summaryKo": "Billionaire art collector Roman Abramovich allegedly helped build a Russian financial network designed to evade Western sanctions.",
+      "url": "https://www.artnews.com/art-news/news/roman-abramovich-art-collector-russia-sanctions-evasion-1234811406",
+      "source": "ARTnews.com",
+      "sourceDomain": "artnews.com",
+      "discoveredVia": "google",
+      "resolved": true,
+      "publishedAt": "2026-12-21T17:56:00.000Z",
+      "coverage": 1,
+      "image": "https://www.artnews.com/wp-content/uploads/2026/12/686293868.jpg?w=1024",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "433ce419f062",
+      "rank": 2,
+      "score": 81,
+      "category": "market",
+      "articleType": "news",
+      "titleOriginal": "Istanbul archaeological museum showcases 100 repatriated antiquities in new exhibition",
+      "titleKo": "Istanbul archaeological museum showcases 100 repatriated antiquities in new exhibition",
+      "summaryKo": "The artefacts were recovered from museums, collectors and auction houses in the US following years of investigation",
+      "url": "https://www.theartnewspaper.com/2026/12/16/istanbul-archaeological-museum-shows-off-100-repatriated-antiquities-in-new-exhibition",
+      "source": "The Art Newspaper",
+      "sourceDomain": "theartnewspaper.com",
+      "discoveredVia": "direct",
+      "resolved": true,
+      "publishedAt": "2026-12-16T17:32:05.000Z",
+      "coverage": 1,
+      "image": "https://cdn.sanity.io/images/cxgd3urn/production/1a8615046fd7f58da78cac35110bd00618a66699-1509x1004.jpg?w=460",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "1531583d5fed",
+      "rank": 3,
+      "score": 75,
+      "category": "fair",
+      "articleType": "news",
+      "titleOriginal": "LPU students showcase ‘Kaal Rekha’ at Red Fort in India Biennale 2026",
+      "titleKo": "LPU students showcase ‘Kaal Rekha’ at Red Fort in India Biennale 2026",
+      "summaryKo": "A team of over 30 students from Lovely Professional University’s (LPU) Lovely School of Architecture & Design (LSAD) has created ‘Kaal Rekha’, an exhibition tracing India’s architectural heritage, at the India Art, Architecture & Design Biennale (IAADB) 2026 at the historic Red Fort in New Delhi. Th",
+      "url": "https://www.tribuneindia.com/news/jalandhar/lpu-students-showcase-kaal-rekha-at-red-fort-in-india-biennale-2026/amp?utm=relatedarticles",
+      "source": "The Tribune",
+      "sourceDomain": "tribuneindia.com",
+      "discoveredVia": "google",
+      "resolved": true,
+      "publishedAt": "2026-12-21T22:07:39.000Z",
+      "coverage": 3,
+      "image": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYWY0YjJmOGMwLWZkOGEtMTFmMS04MjUyLTExN2QzZTZmNDUwOC5qcGc=",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "46d86b3aaa65",
+      "rank": 4,
+      "score": 74,
+      "category": "museum",
+      "articleType": "news",
+      "titleOriginal": "Bird Intrusion Forces Saint Louis Art Museum to Close Impressionism Show",
+      "titleKo": "Bird Intrusion Forces Saint Louis Art Museum to Close Impressionism Show",
+      "summaryKo": "The Saint Louis Art Museum on Sunday temporarily closed its exhibition “Women Impressionists and the Land” after a bird flew into the show’s galleries, the Saint Louis Dispatch reports. A spokesperson told the publication that no works had been harmed, and that the closure was meant to protect the a",
+      "url": "https://www.artforum.com/news/bird-intrusion-forces-saint-louis-art-museum-to-close-show-1234766289",
+      "source": "Artforum",
+      "sourceDomain": "artforum.com",
+      "discoveredVia": "direct",
+      "resolved": true,
+      "publishedAt": "2026-12-21T22:28:42.000Z",
+      "coverage": 2,
+      "image": "https://www.artforum.com/wp-content/uploads/2026/12/12.-Women-Impressionists-press-image.jpg?w=650",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "ed6dc34292ce",
+      "rank": 5,
+      "score": 74,
+      "category": "market",
+      "articleType": "news",
+      "titleOriginal": "Abu Dhabi hosts its first international fine art auction as Collectors' Week realises $58m",
+      "titleKo": "Abu Dhabi hosts its first international fine art auction as Collectors' Week realises $58m",
+      "summaryKo": "The auction held by Sotheby's set a new record for Emirati pioneer Mohamed Ahmed Ibrahim, alongside sales of work by Pablo Picasso and Andy Warhol",
+      "url": "https://www.theartnewspaper.com/2026/12/11/abu-dhabi-hosts-its-first-international-fine-art-auction-as-collectors-week-realises-58m",
+      "source": "The Art Newspaper",
+      "sourceDomain": "theartnewspaper.com",
+      "discoveredVia": "direct",
+      "resolved": true,
+      "publishedAt": "2026-12-11T14:39:27.000Z",
+      "coverage": 1,
+      "image": "https://cdn.sanity.io/images/cxgd3urn/production/96d4561fbed2516ccb38334f8f5b84de5abf0092-2000x2639.jpg?w=460",
+      "imageWidth": null,
+      "imageHeight": null
+    }
+  ],
+  "karina": null
+}
