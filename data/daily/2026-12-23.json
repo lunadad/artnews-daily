@@ -12,15 +12,15 @@
     },
     "focus": [
       {
-        "title": "Art Collector Roman Abramovich Accused of Helping Russia Evade Wester…",
+        "title": "미술품 수집가 로만 아브라모비치, 러시아가 서방 제재를 피하도록 도운 혐의로 기소",
         "why": "2개 매체가 함께 보도했습니다. 시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
       },
       {
-        "title": "Sale of Record-Breaking Romanian Painting Under Dispute Over Ownershi…",
+        "title": "소유권 주장 분쟁 중인 기록적인 루마니아 그림 판매",
         "why": "2개 매체가 함께 보도했습니다. 미술계 전반의 흐름을 이해하는 데 주목할 소식입니다."
       },
       {
-        "title": "Istanbul archaeological museum showcases 100 repatriated antiquities …",
+        "title": "이스탄불 고고학 박물관, 새로운 전시회에서 송환된 유물 100점 선보여",
         "why": "시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
       }
     ]
@@ -120,8 +120,8 @@
       "category": "market",
       "articleType": "news",
       "titleOriginal": "Art Collector Roman Abramovich Accused of Helping Russia Evade Western Sanctions",
-      "titleKo": "Art Collector Roman Abramovich Accused of Helping Russia Evade Western Sanctions",
-      "summaryKo": "Billionaire art collector Roman Abramovich allegedly helped build a Russian financial network designed to evade Western sanctions.",
+      "titleKo": "미술품 수집가 로만 아브라모비치, 러시아가 서방 제재를 피하도록 도운 혐의로 기소",
+      "summaryKo": "억만장자 미술품 수집가 로만 아브라모비치(Roman Abramovich)는 서방의 제재를 회피하기 위해 고안된 러시아 금융 네트워크 구축을 도운 것으로 알려졌습니다.",
       "url": "https://www.artnews.com/art-news/news/roman-abramovich-art-collector-russia-sanctions-evasion-1234811406",
       "source": "ARTnews.com",
       "sourceDomain": "artnews.com",
@@ -140,8 +140,8 @@
       "category": "general",
       "articleType": "news",
       "titleOriginal": "Sale of Record-Breaking Romanian Painting Under Dispute Over Ownership Claim",
-      "titleKo": "Sale of Record-Breaking Romanian Painting Under Dispute Over Ownership Claim",
-      "summaryKo": "A painting by Ioan Andreescu that broke an auction record in Romania has become the subject of a dispute.",
+      "titleKo": "소유권 주장 분쟁 중인 기록적인 루마니아 그림 판매",
+      "summaryKo": "루마니아에서 경매 기록을 경신한 이오안 안드레스쿠(Ioan Andreescu)의 그림이 논란의 대상이 되었습니다.",
       "url": "https://www.artnews.com/art-news/news/romanian-painting-ioan-andreescuauction-ownership-claim-1234811482",
       "source": "ARTnews.com",
       "sourceDomain": "artnews.com",
@@ -160,8 +160,8 @@
       "category": "market",
       "articleType": "news",
       "titleOriginal": "Istanbul archaeological museum showcases 100 repatriated antiquities in new exhibition",
-      "titleKo": "Istanbul archaeological museum showcases 100 repatriated antiquities in new exhibition",
-      "summaryKo": "The artefacts were recovered from museums, collectors and auction houses in the US following years of investigation",
+      "titleKo": "이스탄불 고고학 박물관, 새로운 전시회에서 송환된 유물 100점 선보여",
+      "summaryKo": "해당 유물은 수년간의 조사 끝에 미국의 박물관, 수집가, 경매장에서 회수되었습니다.",
       "url": "https://www.theartnewspaper.com/2026/12/16/istanbul-archaeological-museum-shows-off-100-repatriated-antiquities-in-new-exhibition",
       "source": "The Art Newspaper",
       "sourceDomain": "theartnewspaper.com",
@@ -180,7 +180,7 @@
       "category": "market",
       "articleType": "news",
       "titleOriginal": "What’s Ahead for the Art Market in 2027?",
-      "titleKo": "What’s Ahead for the Art Market in 2027?",
+      "titleKo": "2027년 미술시장은 어떻게 될까?",
       "summaryKo": "",
       "url": "https://news.artnet.com/multimedia/art-market-minute-dec-21-2851701",
       "source": "Artnet News",
@@ -200,8 +200,8 @@
       "category": "artist",
       "articleType": "news",
       "titleOriginal": "More than 80 artists face eviction as former Vancouver motel converted to studios is to be demolished",
-      "titleKo": "More than 80 artists face eviction as former Vancouver motel converted to studios is to be demolished",
-      "summaryKo": "The closure of the City Centre Motor Hotel, which has become a hub for the city's artistic community, underscores Vancouver’s growing shortage of affordable studio space",
+      "titleKo": "이전 밴쿠버 모텔이 스튜디오로 개조되면서 80명 이상의 예술가가 퇴거될 위기에 처해 있습니다.",
+      "summaryKo": "도시 예술 커뮤니티의 허브가 된 시티 센터 모터 호텔(City Center Motor Hotel)의 폐쇄는 밴쿠버의 저렴한 스튜디오 공간 부족 현상이 심화되고 있음을 보여줍니다.",
       "url": "https://www.theartnewspaper.com/2026/12/22/vancouver-city-centre-motor-hotel-artists-studios-demolition",
       "source": "The Art Newspaper",
       "sourceDomain": "theartnewspaper.com",
