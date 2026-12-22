@@ -1,0 +1,218 @@
+{
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T07:42:02.014+09:00",
+  "briefing": {
+    "headline": "오늘은 시장 신호가 가장 두드러집니다.",
+    "distribution": {
+      "market": 3,
+      "museum": 0,
+      "fair": 0,
+      "artist": 1,
+      "general": 1
+    },
+    "focus": [
+      {
+        "title": "Art Collector Roman Abramovich Accused of Helping Russia Evade Wester…",
+        "why": "2개 매체가 함께 보도했습니다. 시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
+      },
+      {
+        "title": "Sale of Record-Breaking Romanian Painting Under Dispute Over Ownershi…",
+        "why": "2개 매체가 함께 보도했습니다. 미술계 전반의 흐름을 이해하는 데 주목할 소식입니다."
+      },
+      {
+        "title": "Istanbul archaeological museum showcases 100 repatriated antiquities …",
+        "why": "시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
+      }
+    ]
+  },
+  "domestic": {
+    "headline": "오늘 국내 미술계는 미술관·기관 신호가 두드러집니다.",
+    "distribution": {
+      "market": 1,
+      "museum": 2,
+      "fair": 0,
+      "artist": 1,
+      "general": 1
+    },
+    "items": [
+      {
+        "rank": 1,
+        "score": 106,
+        "category": "museum",
+        "articleType": "news",
+        "title": "‘400만 신기록’ 국립현대미술관 찾은 강유정 “국민 일상 예술로 풍요롭게”",
+        "summary": "강유정 문화체육관광부 장관이 21일 올해 개관 이래 관람객 400만 명을 돌파하며 최다 관람객을 기록한 국립현대미술관(국현미) 서울관을 찾아 직원들을 격려하고, 전시 관람 여건 등 현장을 점검했다. 문체부에 따르면 이날 강 장관은 “올해 국립현대미술관이 개관 이래 최다",
+        "url": "https://www.sedaily.com/article/20129217",
+        "source": "서울경제",
+        "publishedAt": "2026-12-21T04:53:46.000Z",
+        "coverage": 17,
+        "qualityCoverage": 5,
+        "resolved": true,
+        "image": "https://wimg.sedaily.com/news/cms/2026/12/21/news-p.v1.20261221.165696f1d6654477a83c8cf784f1e5c0_P1.jpg"
+      },
+      {
+        "rank": 2,
+        "score": 91,
+        "category": "market",
+        "articleType": "news",
+        "title": "이우환 '점으로부터' 8억8000만원 낙찰…서울옥션 12월 경매",
+        "summary": "[서울=뉴시스] 박현주 미술전문 기자 = 이우환의 1975년작 '점으로부터(From Point)'가 서울옥션의 올해 마지막 경매에서 8억8000만원에 낙찰됐다.22일 오후 서울 강남센터에서 열린 서울옥션 제196회 미술품 경매에서 이 작품은 시작가에 현장에서 낙찰됐다. 40호(80×100㎝) 크기로 추정가는 8억8000만~16억원이었다.추정가 5억~8억원에..",
+        "url": "https://www.newsis.com/view/NISX20261222_0003920028",
+        "source": "뉴시스",
+        "publishedAt": "2026-12-22T08:48:32.000Z",
+        "coverage": 1,
+        "qualityCoverage": 1,
+        "resolved": true,
+        "image": "https://img1.newsis.com/2026/12/22/NISI20261222_0002327383_web.jpg"
+      },
+      {
+        "rank": 3,
+        "score": 57,
+        "category": "museum",
+        "articleType": "news",
+        "title": "서울시립미술관, 송수련컬렉션 기증기획전 《관조—추상》개최",
+        "summary": "□ 서울시립미술관(관장 최은주)은 한국화의 전통 재료에서 출발해 독자적인 추상 언어를 구축해 온 송수련(1945)의 기증 작품을 조명하는 송수련컬렉션 기증기획전",
+        "url": "https://www.artworldnews.co.kr/news/articleView.html?idxno=6429",
+        "source": "아트월드뉴스",
+        "publishedAt": "2026-12-21T22:24:39.000Z",
+        "coverage": 6,
+        "qualityCoverage": 1,
+        "resolved": true,
+        "image": "https://cdn.artworldnews.co.kr/news/thumbnail/202612/6429_151416_1114_v150.jpg"
+      },
+      {
+        "rank": 4,
+        "score": 50,
+        "category": "artist",
+        "articleType": "pr",
+        "title": "신진작가 키우고 갤러리 열고…예술에 공들이는 은행들",
+        "summary": "신한銀, 신진작가 4인 기획전 개최 24년간 전시 열어 작가 325명 배출 하나銀, 자산관리 결합한 아트뱅킹 KB금융, 국제아트페어 후원하고 우리銀, 모바일뱅킹 앱에 갤러리",
+        "url": "https://m.mk.co.kr/amp/12240127",
+        "source": "매일경제",
+        "publishedAt": "2026-12-22T02:20:15.000Z",
+        "coverage": 1,
+        "qualityCoverage": 1,
+        "resolved": true,
+        "image": "https://static.mk.co.kr/facebook_mknews.jpg"
+      },
+      {
+        "rank": 5,
+        "score": 48,
+        "category": "general",
+        "articleType": "news",
+        "title": "물과 빛으로 자연의 색 빚어낸 김택상 화백 별세",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16SFBaSEwzOTJxNzE0M0FPUjV1bjcyMEstc1ZlYkVaSkhwNGptWU9uSUVkNm0wdDdpRDVaWWlGaWhUN3UyZHM5LWRTTDlLdTdzanhrYlJXQjVPZ1HSAWBBVV95cUxQbm5KVjFYd2tZRHQwemVYR3BpaHJXbDd6bFQ2d19RSHhMa21hdmhMQ0dqeFZfbS1VdjdYcGF1UnI1Mmc2anZxVGxxX3JhWjg5WUFpWFdSSElCODNlMGhFMXE?oc=5",
+        "source": "연합뉴스",
+        "publishedAt": "2026-12-22T07:27:12.000Z",
+        "coverage": 3,
+        "qualityCoverage": 1,
+        "resolved": false,
+        "image": null
+      }
+    ]
+  },
+  "top5": [
+    {
+      "id": "0bb42886119c",
+      "rank": 1,
+      "score": 96,
+      "category": "market",
+      "articleType": "news",
+      "titleOriginal": "Art Collector Roman Abramovich Accused of Helping Russia Evade Western Sanctions",
+      "titleKo": "Art Collector Roman Abramovich Accused of Helping Russia Evade Western Sanctions",
+      "summaryKo": "Billionaire art collector Roman Abramovich allegedly helped build a Russian financial network designed to evade Western sanctions.",
+      "url": "https://www.artnews.com/art-news/news/roman-abramovich-art-collector-russia-sanctions-evasion-1234811406",
+      "source": "ARTnews.com",
+      "sourceDomain": "artnews.com",
+      "discoveredVia": "google",
+      "resolved": true,
+      "publishedAt": "2026-12-21T17:56:00.000Z",
+      "coverage": 2,
+      "image": "https://www.artnews.com/wp-content/uploads/2026/12/686293868.jpg?w=1024",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "e619d555d96a",
+      "rank": 2,
+      "score": 93,
+      "category": "general",
+      "articleType": "news",
+      "titleOriginal": "Sale of Record-Breaking Romanian Painting Under Dispute Over Ownership Claim",
+      "titleKo": "Sale of Record-Breaking Romanian Painting Under Dispute Over Ownership Claim",
+      "summaryKo": "A painting by Ioan Andreescu that broke an auction record in Romania has become the subject of a dispute.",
+      "url": "https://www.artnews.com/art-news/news/romanian-painting-ioan-andreescuauction-ownership-claim-1234811482",
+      "source": "ARTnews.com",
+      "sourceDomain": "artnews.com",
+      "discoveredVia": "google",
+      "resolved": true,
+      "publishedAt": "2026-12-22T17:01:00.000Z",
+      "coverage": 2,
+      "image": "https://www.artnews.com/wp-content/uploads/2026/12/erpsync-main-image-details.jpg?w=1024",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "433ce419f062",
+      "rank": 3,
+      "score": 81,
+      "category": "market",
+      "articleType": "news",
+      "titleOriginal": "Istanbul archaeological museum showcases 100 repatriated antiquities in new exhibition",
+      "titleKo": "Istanbul archaeological museum showcases 100 repatriated antiquities in new exhibition",
+      "summaryKo": "The artefacts were recovered from museums, collectors and auction houses in the US following years of investigation",
+      "url": "https://www.theartnewspaper.com/2026/12/16/istanbul-archaeological-museum-shows-off-100-repatriated-antiquities-in-new-exhibition",
+      "source": "The Art Newspaper",
+      "sourceDomain": "theartnewspaper.com",
+      "discoveredVia": "direct",
+      "resolved": true,
+      "publishedAt": "2026-12-16T17:32:05.000Z",
+      "coverage": 1,
+      "image": "https://cdn.sanity.io/images/cxgd3urn/production/1a8615046fd7f58da78cac35110bd00618a66699-1509x1004.jpg?w=460",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "1d2895fdf441",
+      "rank": 4,
+      "score": 67,
+      "category": "market",
+      "articleType": "news",
+      "titleOriginal": "What’s Ahead for the Art Market in 2027?",
+      "titleKo": "What’s Ahead for the Art Market in 2027?",
+      "summaryKo": "",
+      "url": "https://news.artnet.com/multimedia/art-market-minute-dec-21-2851701",
+      "source": "Artnet News",
+      "sourceDomain": "artnet.com",
+      "discoveredVia": "google",
+      "resolved": true,
+      "publishedAt": "2026-12-21T09:22:14.000Z",
+      "coverage": 1,
+      "image": null,
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "249e3ce10649",
+      "rank": 5,
+      "score": 62,
+      "category": "artist",
+      "articleType": "news",
+      "titleOriginal": "More than 80 artists face eviction as former Vancouver motel converted to studios is to be demolished",
+      "titleKo": "More than 80 artists face eviction as former Vancouver motel converted to studios is to be demolished",
+      "summaryKo": "The closure of the City Centre Motor Hotel, which has become a hub for the city's artistic community, underscores Vancouver’s growing shortage of affordable studio space",
+      "url": "https://www.theartnewspaper.com/2026/12/22/vancouver-city-centre-motor-hotel-artists-studios-demolition",
+      "source": "The Art Newspaper",
+      "sourceDomain": "theartnewspaper.com",
+      "discoveredVia": "direct",
+      "resolved": true,
+      "publishedAt": "2026-12-22T19:27:33.000Z",
+      "coverage": 1,
+      "image": "https://cdn.sanity.io/images/cxgd3urn/production/17080da661882dda310ee99bd50d09847b9d5e9a-2000x1467.jpg?w=460",
+      "imageWidth": null,
+      "imageHeight": null
+    }
+  ],
+  "karina": null
+}
