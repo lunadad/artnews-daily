@@ -1,0 +1,218 @@
+{
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T07:41:35.109+09:00",
+  "briefing": {
+    "headline": "오늘은 시장 신호가 가장 두드러집니다.",
+    "distribution": {
+      "market": 3,
+      "museum": 2,
+      "fair": 0,
+      "artist": 0,
+      "general": 0
+    },
+    "focus": [
+      {
+        "title": "The Gallerist Criticizes Art Market but Misses Capitalism",
+        "why": "4개 매체가 함께 보도했습니다. 시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
+      },
+      {
+        "title": "Bonhams Tops $1 B. in Sales, as Midsize Auction Houses All See Sales …",
+        "why": "시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
+      },
+      {
+        "title": "The 1973 Scull Auction Changed the Art Market Forever. Where Did Its …",
+        "why": "시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
+      }
+    ]
+  },
+  "domestic": {
+    "headline": "오늘 국내 미술계는 시장·경매 신호가 두드러집니다.",
+    "distribution": {
+      "market": 3,
+      "museum": 2,
+      "fair": 0,
+      "artist": 0,
+      "general": 0
+    },
+    "items": [
+      {
+        "rank": 1,
+        "score": 88,
+        "category": "market",
+        "articleType": "news",
+        "title": "미술시장 정체에도 새 전시공간 116곳…김창열·박서보·윤형근 공간 눈길",
+        "summary": "[서울=뉴시스] 박현주 미술전문 기자 = 미술시장 정체 속에서도 올해 전국에 116곳의 전시공간이 새로 문을 열었다. 신규 개관 수는 3년 연속 증가했다. 서울의 비중은 줄고 지역의 전시공간 개관이 두드러졌다.김달진미술연구소가 2026년 신규 전시공간을 조사한 결과, 서울에서 35곳(30.2%), 서울 외 지역에서 81곳(69.8%)이 개관했다.2005년부..",
+        "url": "https://www.newsis.com/view/NISX20261223_0003921466",
+        "source": "뉴시스",
+        "publishedAt": "2026-12-23T06:20:38.000Z",
+        "coverage": 6,
+        "qualityCoverage": 2,
+        "resolved": true,
+        "image": "https://img1.newsis.com/2026/08/18/NISI20260818_0002214860_web.jpg"
+      },
+      {
+        "rank": 2,
+        "score": 85,
+        "category": "market",
+        "articleType": "news",
+        "title": "이우환 '점으로부터' 8억8000만원 낙찰…서울옥션 12월 경매",
+        "summary": "[서울=뉴시스] 박현주 미술전문 기자 = 이우환의 1975년작 '점으로부터(From Point)'가 서울옥션의 올해 마지막 경매에서 8억8000만원에 낙찰됐다.22일 오후 서울 강남센터에서 열린 서울옥션 제196회 미술품 경매에서 이 작품은 시작가에 현장에서 낙찰됐다. 40호(80×100㎝) 크기로 추정가는 8억8000만~16억원이었다.추정가 5억~8억원에..",
+        "url": "https://www.newsis.com/view/NISX20261222_0003920028",
+        "source": "뉴시스",
+        "publishedAt": "2026-12-22T08:48:32.000Z",
+        "coverage": 1,
+        "qualityCoverage": 1,
+        "resolved": true,
+        "image": "https://img1.newsis.com/2026/12/22/NISI20261222_0002327383_web.jpg"
+      },
+      {
+        "rank": 3,
+        "score": 78,
+        "category": "museum",
+        "articleType": "news",
+        "title": "‘400만 신기록’ 국립현대미술관 찾은 강유정 “국민 일상 예술로 풍요롭게”",
+        "summary": "강유정 문화체육관광부 장관이 21일 올해 개관 이래 관람객 400만 명을 돌파하며 최다 관람객을 기록한 국립현대미술관(국현미) 서울관을 찾아 직원들을 격려하고, 전시 관람 여건 등 현장을 점검했다. 문체부에 따르면 이날 강 장관은 “올해 국립현대미술관이 개관 이래 최다",
+        "url": "https://www.sedaily.com/article/20129217",
+        "source": "서울경제",
+        "publishedAt": "2026-12-21T04:53:46.000Z",
+        "coverage": 14,
+        "qualityCoverage": 3,
+        "resolved": true,
+        "image": "https://wimg.sedaily.com/news/cms/2026/12/21/news-p.v1.20261221.165696f1d6654477a83c8cf784f1e5c0_P1.jpg"
+      },
+      {
+        "rank": 4,
+        "score": 59,
+        "category": "museum",
+        "articleType": "news",
+        "title": "인사동 갤러리보다 국내 유명 작가와 신진 작가가 함께하는 상설전시 개최",
+        "summary": "침체된 미술시장에 새로운 활력을 불어넣고 국내 작가들의 작품을 대중에게 폭넓게 소개하기 위한 상설전시가 12월 23일부터 인사동 갤러리보다는에서 개최된다.이번 전",
+        "url": "https://www.artworldnews.co.kr/news/articleView.html?idxno=6432",
+        "source": "아트월드뉴스",
+        "publishedAt": "2026-12-23T20:49:38.000Z",
+        "coverage": 1,
+        "qualityCoverage": 1,
+        "resolved": true,
+        "image": "https://cdn.artworldnews.co.kr/news/thumbnail/202612/6432_151447_420_v150.jpg"
+      },
+      {
+        "rank": 5,
+        "score": 35,
+        "category": "market",
+        "articleType": "news",
+        "title": "본햄스·프리먼스·라고 라이트, 2026년 중형 경매 하우스 일제히 성장",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE96X0NhUTVmN0w4SmtwcnFRZXNxaTFKT09XRTduUndHQkF0dlQ0UEEtN1Y1SFhWbU5QMkdOM2RRRnpKVW5VNkhPUXFR?oc=5",
+        "source": "얼리어답터뉴스",
+        "publishedAt": "2026-12-23T20:50:34.000Z",
+        "coverage": 1,
+        "qualityCoverage": 0,
+        "resolved": false,
+        "image": null
+      }
+    ]
+  },
+  "top5": [
+    {
+      "id": "7fd0267c7fdf",
+      "rank": 1,
+      "score": 96,
+      "category": "market",
+      "articleType": "news",
+      "titleOriginal": "The Gallerist Criticizes Art Market but Misses Capitalism",
+      "titleKo": "The Gallerist Criticizes Art Market but Misses Capitalism",
+      "summaryKo": "",
+      "url": "https://demokratis.co.id/en/gallerist-art-market-capitalism",
+      "source": "Demokratis.co.id",
+      "sourceDomain": "demokratis.co.id",
+      "discoveredVia": "google",
+      "resolved": true,
+      "publishedAt": "2026-12-23T13:12:08.000Z",
+      "coverage": 4,
+      "image": null,
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "95a5e17ed063",
+      "rank": 2,
+      "score": 87,
+      "category": "market",
+      "articleType": "news",
+      "titleOriginal": "Bonhams Tops $1 B. in Sales, as Midsize Auction Houses All See Sales Increases",
+      "titleKo": "Bonhams Tops $1 B. in Sales, as Midsize Auction Houses All See Sales Increases",
+      "summaryKo": "Luxury was a common dominator at Bonhams and Freeman's.",
+      "url": "https://www.artnews.com/art-news/market/bonhams-freemans-rago-wright-record-increased-sales-2026-1234811634",
+      "source": "ARTnews.com",
+      "sourceDomain": "artnews.com",
+      "discoveredVia": "google",
+      "resolved": true,
+      "publishedAt": "2026-12-23T18:53:00.000Z",
+      "coverage": 1,
+      "image": "https://www.artnews.com/wp-content/uploads/2026/12/GettyImages-2305344966.jpg?w=1024",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "46de3e51db28",
+      "rank": 3,
+      "score": 81,
+      "category": "market",
+      "articleType": "news",
+      "titleOriginal": "The 1973 Scull Auction Changed the Art Market Forever. Where Did Its Treasures End Up?",
+      "titleKo": "The 1973 Scull Auction Changed the Art Market Forever. Where Did Its Treasures End Up?",
+      "summaryKo": "",
+      "url": "https://news.artnet.com/art-world/1973-scull-auction-judd-tully-2852133",
+      "source": "Artnet News",
+      "sourceDomain": "artnet.com",
+      "discoveredVia": "google",
+      "resolved": true,
+      "publishedAt": "2026-12-23T20:04:12.000Z",
+      "coverage": 1,
+      "image": null,
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "d43560a3fb69",
+      "rank": 4,
+      "score": 76,
+      "category": "museum",
+      "articleType": "news",
+      "titleOriginal": "Manhattan District Attorney Returns Looted Artifacts to Six Countries",
+      "titleKo": "Manhattan District Attorney Returns Looted Artifacts to Six Countries",
+      "summaryKo": "Manhattan District Attorney Alvin L. Bragg, Jr., announced the return of twenty-four antiquities totaling more than $8.5 million to Egypt, Greece, Guatemala, India, Italy, and Turkey.",
+      "url": "https://www.artforum.com/news/manhattan-district-attorney-looted-artifacts-six-countries-1234766642",
+      "source": "Artforum",
+      "sourceDomain": "artforum.com",
+      "discoveredVia": "google",
+      "resolved": true,
+      "publishedAt": "2026-12-23T18:23:35.000Z",
+      "coverage": 1,
+      "image": "https://www.artforum.com/wp-content/uploads/2026/12/mosaic3-1024x883-1.jpg?w=650",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "ac70a91392e0",
+      "rank": 5,
+      "score": 75,
+      "category": "museum",
+      "articleType": "news",
+      "titleOriginal": "New DGs appointed to Bangla Academy and National Museum",
+      "titleKo": "New DGs appointed to Bangla Academy and National Museum",
+      "summaryKo": "The government has appointed two individuals on a contractual basis for one year as director generals of Bangla Academy and the Bangladesh National Mu",
+      "url": "https://viewsbangladesh.com/new-dgs-appointed-to-bangla-academy-and-national-museum",
+      "source": "Views Bangladesh",
+      "sourceDomain": "viewsbangladesh.com",
+      "discoveredVia": "google",
+      "resolved": true,
+      "publishedAt": "2026-12-23T20:05:04.000Z",
+      "coverage": 3,
+      "image": "https://imagedelivery.net/HRs_9pnDDn9uipVGixpHsg/22059b3c-5814-482f-c1dd-a6426bf0a200/public",
+      "imageWidth": null,
+      "imageHeight": null
+    }
+  ],
+  "karina": null
+}
