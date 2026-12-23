@@ -12,15 +12,15 @@
     },
     "focus": [
       {
-        "title": "The Gallerist Criticizes Art Market but Misses Capitalism",
+        "title": "갤러리스트는 미술시장을 비판하지만 자본주의를 그리워한다",
         "why": "4개 매체가 함께 보도했습니다. 시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
       },
       {
-        "title": "Bonhams Tops $1 B. in Sales, as Midsize Auction Houses All See Sales …",
+        "title": "Bonhams, 중형 경매장 모두 매출 증가로 매출 10억 달러 돌파",
         "why": "시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
       },
       {
-        "title": "The 1973 Scull Auction Changed the Art Market Forever. Where Did Its …",
+        "title": "1973년 스컬 경매는 미술 시장을 영원히 바꿔 놓았습니다. 그 보물은 어디로 갔는가?",
         "why": "시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
       }
     ]
@@ -120,7 +120,7 @@
       "category": "market",
       "articleType": "news",
       "titleOriginal": "The Gallerist Criticizes Art Market but Misses Capitalism",
-      "titleKo": "The Gallerist Criticizes Art Market but Misses Capitalism",
+      "titleKo": "갤러리스트는 미술시장을 비판하지만 자본주의를 그리워한다",
       "summaryKo": "",
       "url": "https://demokratis.co.id/en/gallerist-art-market-capitalism",
       "source": "Demokratis.co.id",
@@ -140,8 +140,8 @@
       "category": "market",
       "articleType": "news",
       "titleOriginal": "Bonhams Tops $1 B. in Sales, as Midsize Auction Houses All See Sales Increases",
-      "titleKo": "Bonhams Tops $1 B. in Sales, as Midsize Auction Houses All See Sales Increases",
-      "summaryKo": "Luxury was a common dominator at Bonhams and Freeman's.",
+      "titleKo": "Bonhams, 중형 경매장 모두 매출 증가로 매출 10억 달러 돌파",
+      "summaryKo": "럭셔리는 Bonhams와 Freeman's의 공통 지배자였습니다.",
       "url": "https://www.artnews.com/art-news/market/bonhams-freemans-rago-wright-record-increased-sales-2026-1234811634",
       "source": "ARTnews.com",
       "sourceDomain": "artnews.com",
@@ -160,7 +160,7 @@
       "category": "market",
       "articleType": "news",
       "titleOriginal": "The 1973 Scull Auction Changed the Art Market Forever. Where Did Its Treasures End Up?",
-      "titleKo": "The 1973 Scull Auction Changed the Art Market Forever. Where Did Its Treasures End Up?",
+      "titleKo": "1973년 스컬 경매는 미술 시장을 영원히 바꿔 놓았습니다. 그 보물은 어디로 갔는가?",
       "summaryKo": "",
       "url": "https://news.artnet.com/art-world/1973-scull-auction-judd-tully-2852133",
       "source": "Artnet News",
@@ -180,8 +180,8 @@
       "category": "museum",
       "articleType": "news",
       "titleOriginal": "Manhattan District Attorney Returns Looted Artifacts to Six Countries",
-      "titleKo": "Manhattan District Attorney Returns Looted Artifacts to Six Countries",
-      "summaryKo": "Manhattan District Attorney Alvin L. Bragg, Jr., announced the return of twenty-four antiquities totaling more than $8.5 million to Egypt, Greece, Guatemala, India, Italy, and Turkey.",
+      "titleKo": "맨해튼 지방 검사, 약탈된 유물을 6개국에 반환",
+      "summaryKo": "맨해튼 지방 검사 Alvin L. Bragg, Jr.는 총 850만 달러가 넘는 24개의 유물을 이집트, 그리스, 과테말라, 인도, 이탈리아 및 터키에 반환한다고 발표했습니다.",
       "url": "https://www.artforum.com/news/manhattan-district-attorney-looted-artifacts-six-countries-1234766642",
       "source": "Artforum",
       "sourceDomain": "artforum.com",
@@ -200,8 +200,8 @@
       "category": "museum",
       "articleType": "news",
       "titleOriginal": "New DGs appointed to Bangla Academy and National Museum",
-      "titleKo": "New DGs appointed to Bangla Academy and National Museum",
-      "summaryKo": "The government has appointed two individuals on a contractual basis for one year as director generals of Bangla Academy and the Bangladesh National Mu",
+      "titleKo": "Bangla Academy 및 국립 박물관에 새로운 DG 임명",
+      "summaryKo": "정부는 방글라 아카데미(Bangla Academy)와 방글라데시 국립 뮤(Bangladesh National Mu)의 사무총장으로 2명의 개인을 계약에 따라 1년 동안 임명했습니다.",
       "url": "https://viewsbangladesh.com/new-dgs-appointed-to-bangla-academy-and-national-museum",
       "source": "Views Bangladesh",
       "sourceDomain": "viewsbangladesh.com",
