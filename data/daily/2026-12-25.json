@@ -1,0 +1,218 @@
+{
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T07:41:14.609+09:00",
+  "briefing": {
+    "headline": "오늘은 시장 신호가 가장 두드러집니다.",
+    "distribution": {
+      "market": 3,
+      "museum": 2,
+      "fair": 0,
+      "artist": 0,
+      "general": 0
+    },
+    "focus": [
+      {
+        "title": "Istanbul archaeological museum showcases 100 repatriated antiquities …",
+        "why": "시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
+      },
+      {
+        "title": "Bonhams Tops $1 B. in Sales, as Midsize Auction Houses All See Sales …",
+        "why": "시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
+      },
+      {
+        "title": "The 1973 Scull Auction Changed the Art Market Forever. Where Did Its …",
+        "why": "시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
+      }
+    ]
+  },
+  "domestic": {
+    "headline": "오늘 국내 미술계는 시장·경매 신호가 두드러집니다.",
+    "distribution": {
+      "market": 2,
+      "museum": 1,
+      "fair": 0,
+      "artist": 1,
+      "general": 1
+    },
+    "items": [
+      {
+        "rank": 1,
+        "score": 96,
+        "category": "market",
+        "articleType": "news",
+        "title": "미술시장 정체에도 새 전시공간 116곳…김창열·박서보·윤형근 공간 눈길",
+        "summary": "[서울=뉴시스] 박현주 미술전문 기자 = 미술시장 정체 속에서도 올해 전국에 116곳의 전시공간이 새로 문을 열었다. 신규 개관 수는 3년 연속 증가했다. 서울의 비중은 줄고 지역의 전시공간 개관이 두드러졌다.김달진미술연구소가 2026년 신규 전시공간을 조사한 결과, 서울에서 35곳(30.2%), 서울 외 지역에서 81곳(69.8%)이 개관했다.2005년부..",
+        "url": "https://www.newsis.com/view/NISX20261223_0003921466",
+        "source": "뉴시스",
+        "publishedAt": "2026-12-23T06:20:38.000Z",
+        "coverage": 5,
+        "qualityCoverage": 3,
+        "resolved": true,
+        "image": "https://img1.newsis.com/2026/08/18/NISI20260818_0002214860_web.jpg"
+      },
+      {
+        "rank": 2,
+        "score": 79,
+        "category": "market",
+        "articleType": "news",
+        "title": "이우환 '점으로부터' 8억8000만원 낙찰…서울옥션 12월 경매",
+        "summary": "[서울=뉴시스] 박현주 미술전문 기자 = 이우환의 1975년작 '점으로부터(From Point)'가 서울옥션의 올해 마지막 경매에서 8억8000만원에 낙찰됐다.22일 오후 서울 강남센터에서 열린 서울옥션 제196회 미술품 경매에서 이 작품은 시작가에 현장에서 낙찰됐다. 40호(80×100㎝) 크기로 추정가는 8억8000만~16억원이었다.추정가 5억~8억원에..",
+        "url": "https://www.newsis.com/view/NISX20261222_0003920028",
+        "source": "뉴시스",
+        "publishedAt": "2026-12-22T08:48:32.000Z",
+        "coverage": 1,
+        "qualityCoverage": 1,
+        "resolved": true,
+        "image": "https://img1.newsis.com/2026/12/22/NISI20261222_0002327383_web.jpg"
+      },
+      {
+        "rank": 3,
+        "score": 68,
+        "category": "artist",
+        "articleType": "news",
+        "title": "[이사빈의 수장고 안팎 훑기] 해석·분류 거부하는 최고가 작가의 사진 추상",
+        "summary": "10대 소녀가 아기를 안고 있는 그림이 있다. 1932년에 찍은 사진을 1965년에 회화로 옮긴 작품으로, 물감이 마르기 전에 붓으로 문질러 윤곽을 흐릿하게 처리했다. 이 그림은 2006년 런던의 한 경매에서 당시 환율로 약 38억원에 낙찰되었다. 그림을 그린 화가는 게르하르트 리히터. 흔히 현존하는 가장 위대한 화가로 꼽힌다. 그는 1997년 베니스 비엔날레 황금사자상을 받았고, 독일 경제지 카피탈이 미술계 평판만으로 매기는 생존 작가 순위에서는 작년까지 22년 연속 1위를 지켰다.",
+        "url": "https://www.joongang.co.kr/article/25490719",
+        "source": "중앙일보",
+        "publishedAt": "2026-12-24T15:10:00.000Z",
+        "coverage": 1,
+        "qualityCoverage": 1,
+        "resolved": true,
+        "image": "https://assets.joongang.co.kr/images/share/ja-opengraph-img.png"
+      },
+      {
+        "rank": 4,
+        "score": 65,
+        "category": "museum",
+        "articleType": "news",
+        "title": "조선 분청사기와 한국 근현대미술 재조명한다…2027년 리움·호암미술관",
+        "summary": "오로즈코 국내 첫 미술관 개인전…아시아 최대 회고전 국가지정유산 분청사기 15여 점 등 180여 점 한자리에 리움미술관과 호암미술관이 2027년 전시 계획을 22일 공개했다. 조선 분청사기와 한국 근현대미술을 재조명하는 기획전부터 국내외 현대미술가의 대규모 개인전까지 전 …",
+        "url": "https://www.news1.kr/life-culture/performance-exhibition/6396036",
+        "source": "뉴스1",
+        "publishedAt": "2026-12-23T01:23:06.000Z",
+        "coverage": 5,
+        "qualityCoverage": 2,
+        "resolved": true,
+        "image": "https://image.news1.kr/system/photos/2026/12/23/8277417/original.gif"
+      },
+      {
+        "rank": 5,
+        "score": 59,
+        "category": "general",
+        "articleType": "news",
+        "title": "[현장취재] 인사아트프라자 ‘2026 송년의 밤’…예술인과 함께한 한 해, 새로운 도약을 향하다",
+        "summary": "서울 인사동의 대표적인 문화예술 공간인 인사아트프라자(회장 박복신)가 지난 12월 22일 오후 인사아트프라자 5층에서 ‘2026 송년의 밤’을 개최했다.이번 행사는 한 해 동안 인사아트프라자와 함께해 온 원로·중견 작가와 미술평론가, 문화예술계 관계자들을 초청해 감사의 마음을 전하고,",
+        "url": "https://www.artkoreatv.com/news/articleView.html?idxno=106236",
+        "source": "아트코리아방송",
+        "publishedAt": "2026-12-24T19:02:43.000Z",
+        "coverage": 7,
+        "qualityCoverage": 1,
+        "resolved": true,
+        "image": "https://cdn.artkoreatv.com/news/thumbnail/202612/106236_341931_5121_v150.jpg"
+      }
+    ]
+  },
+  "top5": [
+    {
+      "id": "433ce419f062",
+      "rank": 1,
+      "score": 81,
+      "category": "market",
+      "articleType": "news",
+      "titleOriginal": "Istanbul archaeological museum showcases 100 repatriated antiquities in new exhibition",
+      "titleKo": "Istanbul archaeological museum showcases 100 repatriated antiquities in new exhibition",
+      "summaryKo": "The artefacts were recovered from museums, collectors and auction houses in the US following years of investigation",
+      "url": "https://www.theartnewspaper.com/2026/12/16/istanbul-archaeological-museum-shows-off-100-repatriated-antiquities-in-new-exhibition",
+      "source": "The Art Newspaper",
+      "sourceDomain": "theartnewspaper.com",
+      "discoveredVia": "direct",
+      "resolved": true,
+      "publishedAt": "2026-12-16T17:32:05.000Z",
+      "coverage": 1,
+      "image": "https://cdn.sanity.io/images/cxgd3urn/production/1a8615046fd7f58da78cac35110bd00618a66699-1509x1004.jpg?w=460",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "95a5e17ed063",
+      "rank": 2,
+      "score": 73,
+      "category": "market",
+      "articleType": "news",
+      "titleOriginal": "Bonhams Tops $1 B. in Sales, as Midsize Auction Houses All See Sales Increases",
+      "titleKo": "Bonhams Tops $1 B. in Sales, as Midsize Auction Houses All See Sales Increases",
+      "summaryKo": "Luxury was a common dominator at Bonhams and Freeman's.",
+      "url": "https://www.artnews.com/art-news/market/bonhams-freemans-rago-wright-record-increased-sales-2026-1234811634",
+      "source": "ARTnews.com",
+      "sourceDomain": "artnews.com",
+      "discoveredVia": "google",
+      "resolved": true,
+      "publishedAt": "2026-12-23T18:53:00.000Z",
+      "coverage": 1,
+      "image": "https://www.artnews.com/wp-content/uploads/2026/12/GettyImages-2305344966.jpg?w=1024",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "46de3e51db28",
+      "rank": 3,
+      "score": 67,
+      "category": "market",
+      "articleType": "news",
+      "titleOriginal": "The 1973 Scull Auction Changed the Art Market Forever. Where Did Its Treasures End Up?",
+      "titleKo": "The 1973 Scull Auction Changed the Art Market Forever. Where Did Its Treasures End Up?",
+      "summaryKo": "",
+      "url": "https://news.artnet.com/art-world/1973-scull-auction-judd-tully-2852133",
+      "source": "Artnet News",
+      "sourceDomain": "artnet.com",
+      "discoveredVia": "google",
+      "resolved": true,
+      "publishedAt": "2026-12-23T20:04:12.000Z",
+      "coverage": 1,
+      "image": null,
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "7ce90bfa3a5d",
+      "rank": 4,
+      "score": 67,
+      "category": "museum",
+      "articleType": "news",
+      "titleOriginal": "Michael Oseghale appointed director of Yemisi Shyllon Museum of Art",
+      "titleKo": "Michael Oseghale appointed director of Yemisi Shyllon Museum of Art",
+      "summaryKo": "By Anthony Isibor MICHAEL Oseghale has been appointed Director of the Yemisi Shyllon Museum of Art (YSMA), Pan-Atlantic University, with effect from January 1, 2027. Oseghale succeeds Dr. Jess Castellote, who has led the museum since its establishment in 2019 and is moving to a newly created positio",
+      "url": "https://realnewsmagazine.net/michael-oseghale-appointed-director-of-yemisi-shyllon-museum-of-art",
+      "source": "Realnews Magazine",
+      "sourceDomain": "realnewsmagazine.net",
+      "discoveredVia": "google",
+      "resolved": true,
+      "publishedAt": "2026-12-23T22:45:10.000Z",
+      "coverage": 3,
+      "image": "https://realnewsmagazine.net/wp-content/uploads/2026/12/images-2-3.jpeg",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "e97a6c70abef",
+      "rank": 5,
+      "score": 58,
+      "category": "museum",
+      "articleType": "news",
+      "titleOriginal": "Was painting newly attributed to Dante Gabriel Rossetti a wedding gift to his muse?",
+      "titleKo": "Was painting newly attributed to Dante Gabriel Rossetti a wedding gift to his muse?",
+      "summaryKo": "Fitzwilliam Museum says that a work considered a ‘copy’ after the Pre-Raphaelite master is an original",
+      "url": "https://www.theartnewspaper.com/2026/12/24/was-painting-newly-attributed-to-dante-gabriel-rossetti-a-wedding-gift-to-his-muse",
+      "source": "The Art Newspaper",
+      "sourceDomain": "theartnewspaper.com",
+      "discoveredVia": "direct",
+      "resolved": true,
+      "publishedAt": "2026-12-24T10:48:54.000Z",
+      "coverage": 1,
+      "image": "https://cdn.sanity.io/images/cxgd3urn/production/8574a3ef3eb04aea06a16634ba5c28be0616530f-7174x8563.jpg?rect=0,0,7174,6527&w=460",
+      "imageWidth": null,
+      "imageHeight": null
+    }
+  ],
+  "karina": null
+}
