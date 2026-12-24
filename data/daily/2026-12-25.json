@@ -12,15 +12,15 @@
     },
     "focus": [
       {
-        "title": "Istanbul archaeological museum showcases 100 repatriated antiquities …",
+        "title": "이스탄불 고고학 박물관, 새로운 전시회에서 송환된 유물 100점 선보여",
         "why": "시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
       },
       {
-        "title": "Bonhams Tops $1 B. in Sales, as Midsize Auction Houses All See Sales …",
+        "title": "Bonhams, 중형 경매장 모두 매출 증가로 매출 10억 달러 돌파",
         "why": "시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
       },
       {
-        "title": "The 1973 Scull Auction Changed the Art Market Forever. Where Did Its …",
+        "title": "1973년 스컬 경매는 미술 시장을 영원히 바꿔 놓았습니다. 그 보물은 어디로 갔는가?",
         "why": "시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
       }
     ]
@@ -120,8 +120,8 @@
       "category": "market",
       "articleType": "news",
       "titleOriginal": "Istanbul archaeological museum showcases 100 repatriated antiquities in new exhibition",
-      "titleKo": "Istanbul archaeological museum showcases 100 repatriated antiquities in new exhibition",
-      "summaryKo": "The artefacts were recovered from museums, collectors and auction houses in the US following years of investigation",
+      "titleKo": "이스탄불 고고학 박물관, 새로운 전시회에서 송환된 유물 100점 선보여",
+      "summaryKo": "해당 유물은 수년간의 조사 끝에 미국의 박물관, 수집가, 경매장에서 회수되었습니다.",
       "url": "https://www.theartnewspaper.com/2026/12/16/istanbul-archaeological-museum-shows-off-100-repatriated-antiquities-in-new-exhibition",
       "source": "The Art Newspaper",
       "sourceDomain": "theartnewspaper.com",
@@ -140,8 +140,8 @@
       "category": "market",
       "articleType": "news",
       "titleOriginal": "Bonhams Tops $1 B. in Sales, as Midsize Auction Houses All See Sales Increases",
-      "titleKo": "Bonhams Tops $1 B. in Sales, as Midsize Auction Houses All See Sales Increases",
-      "summaryKo": "Luxury was a common dominator at Bonhams and Freeman's.",
+      "titleKo": "Bonhams, 중형 경매장 모두 매출 증가로 매출 10억 달러 돌파",
+      "summaryKo": "럭셔리는 Bonhams와 Freeman's의 공통 지배자였습니다.",
       "url": "https://www.artnews.com/art-news/market/bonhams-freemans-rago-wright-record-increased-sales-2026-1234811634",
       "source": "ARTnews.com",
       "sourceDomain": "artnews.com",
@@ -160,7 +160,7 @@
       "category": "market",
       "articleType": "news",
       "titleOriginal": "The 1973 Scull Auction Changed the Art Market Forever. Where Did Its Treasures End Up?",
-      "titleKo": "The 1973 Scull Auction Changed the Art Market Forever. Where Did Its Treasures End Up?",
+      "titleKo": "1973년 스컬 경매는 미술 시장을 영원히 바꿔 놓았습니다. 그 보물은 어디로 갔는가?",
       "summaryKo": "",
       "url": "https://news.artnet.com/art-world/1973-scull-auction-judd-tully-2852133",
       "source": "Artnet News",
@@ -180,8 +180,8 @@
       "category": "museum",
       "articleType": "news",
       "titleOriginal": "Michael Oseghale appointed director of Yemisi Shyllon Museum of Art",
-      "titleKo": "Michael Oseghale appointed director of Yemisi Shyllon Museum of Art",
-      "summaryKo": "By Anthony Isibor MICHAEL Oseghale has been appointed Director of the Yemisi Shyllon Museum of Art (YSMA), Pan-Atlantic University, with effect from January 1, 2027. Oseghale succeeds Dr. Jess Castellote, who has led the museum since its establishment in 2019 and is moving to a newly created positio",
+      "titleKo": "마이클 오세갈레(Michael Oseghale)가 예미시 실론 미술관(Yemisi Shyllon Museum of Art) 관장으로 임명되었습니다.",
+      "summaryKo": "저자: Anthony Isibor MICHAEL Oseghale은 2027년 1월 1일부터 Pan-Atlantic University의 Yemisi Shyllon Museum of Art(YSMA) 관장으로 임명되었습니다. Oseghale은 2019년 설립 이후 박물관을 이끌었던 Jess Castellote 박사의 뒤를 이어 새로 창설된 자리로 이사하게 됩니다.",
       "url": "https://realnewsmagazine.net/michael-oseghale-appointed-director-of-yemisi-shyllon-museum-of-art",
       "source": "Realnews Magazine",
       "sourceDomain": "realnewsmagazine.net",
@@ -200,8 +200,8 @@
       "category": "museum",
       "articleType": "news",
       "titleOriginal": "Was painting newly attributed to Dante Gabriel Rossetti a wedding gift to his muse?",
-      "titleKo": "Was painting newly attributed to Dante Gabriel Rossetti a wedding gift to his muse?",
-      "summaryKo": "Fitzwilliam Museum says that a work considered a ‘copy’ after the Pre-Raphaelite master is an original",
+      "titleKo": "단테 가브리엘 로세티의 그림이 그의 뮤즈에게 준 결혼 선물이었나요?",
+      "summaryKo": "피츠윌리엄 박물관은 라파엘 전파 거장 이후 '복사본'으로 간주되는 작품이 원본이라고 말합니다.",
       "url": "https://www.theartnewspaper.com/2026/12/24/was-painting-newly-attributed-to-dante-gabriel-rossetti-a-wedding-gift-to-his-muse",
       "source": "The Art Newspaper",
       "sourceDomain": "theartnewspaper.com",
