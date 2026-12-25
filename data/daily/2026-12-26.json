@@ -1,0 +1,218 @@
+{
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T07:41:43.917+09:00",
+  "briefing": {
+    "headline": "오늘은 시장 신호가 가장 두드러집니다.",
+    "distribution": {
+      "market": 3,
+      "museum": 1,
+      "fair": 1,
+      "artist": 0,
+      "general": 0
+    },
+    "focus": [
+      {
+        "title": "Istanbul archaeological museum showcases 100 repatriated antiquities …",
+        "why": "시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
+      },
+      {
+        "title": "Deals or no deals? Art market predictions for 2027",
+        "why": "시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
+      },
+      {
+        "title": "Abu Dhabi hosts its first international fine art auction as Collector…",
+        "why": "시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
+      }
+    ]
+  },
+  "domestic": {
+    "headline": "오늘 국내 미술계는 미술관·기관 신호가 두드러집니다.",
+    "distribution": {
+      "market": 1,
+      "museum": 2,
+      "fair": 0,
+      "artist": 2,
+      "general": 0
+    },
+    "items": [
+      {
+        "rank": 1,
+        "score": 90,
+        "category": "market",
+        "articleType": "news",
+        "title": "미술시장 정체에도 새 전시공간 116곳…김창열·박서보·윤형근 공간 눈길",
+        "summary": "",
+        "url": "https://www.newsis.com/view/NISX20261223_0003921466",
+        "source": "뉴시스",
+        "publishedAt": "2026-12-23T06:20:38.000Z",
+        "coverage": 7,
+        "qualityCoverage": 3,
+        "resolved": true,
+        "image": null
+      },
+      {
+        "rank": 2,
+        "score": 74,
+        "category": "museum",
+        "articleType": "news",
+        "title": "내년 바다미술제 전시감독, 이나연 전 제주도미술관장",
+        "summary": "[부산=뉴시스]진민현 기자 = 2027바다미술제 전시감독에 이나연 전 제주도립미술관장이 선정됐다.부산비엔날레조직위원회(조직위)는 지난 9월부터 진행한 전시감독 국제공모에 국내외 제안서 59건이 접수됐으며 선정위원회 심사와 지난 22일 임원회 승인을 거쳐 이나연 큐레이터를 전시감독으로 최종 선정했다고 24일 밝혔다.선정위원회는 지역의 역사와 사회적 맥락을 동..",
+        "url": "https://www.newsis.com/view/NISX20261224_0003922684",
+        "source": "뉴시스",
+        "publishedAt": "2026-12-24T01:45:02.000Z",
+        "coverage": 5,
+        "qualityCoverage": 2,
+        "resolved": true,
+        "image": "https://img1.newsis.com/2026/12/24/NISI20261224_0002329705_web.jpg"
+      },
+      {
+        "rank": 3,
+        "score": 62,
+        "category": "museum",
+        "articleType": "news",
+        "title": "유치 선언 5년 만에 국립현대미술관 진주관 건립 ‘청신호’[진주톡톡]",
+        "summary": "경남 진주시가 역점 사업으로 추진하는 ‘국립현대미술관 진주관’ 건립에 청신호가 켜졌다. 남부권 문화예술 거점 조성 사업이 본격적인 첫걸음을 떼게 됐다. 25일 진주시에 따르면 국립현대미술관은 22일 ‘국립현대미술관 진주관 설계 등을 위한 사전조사 용역’의 입찰 전 규격",
+        "url": "https://www.sedaily.com/article/20130658",
+        "source": "서울경제",
+        "publishedAt": "2026-12-24T23:00:00.000Z",
+        "coverage": 9,
+        "qualityCoverage": 2,
+        "resolved": true,
+        "image": "https://wimg.sedaily.com/news/cms/2026/12/24/news-p.v1.20261224.6f263f51a1df4fc9b85307c4ee904f3b_P1.jpg"
+      },
+      {
+        "rank": 4,
+        "score": 61,
+        "category": "artist",
+        "articleType": "news",
+        "title": "2026 서울아트쇼 주은영 작가 ‘기억과 시간의 밀도’…삶의 파편들이 피워낸 생명의 풍경",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBRVmd6WW5pQ2JvNkljLVRLRG90TlBxc2dNcUFzMTZ6WlBCb01rSGtNZjR3SFcxb1VNa2xpWTJiU2tFWEtfQ0xBbXpjVDFCaUdOWjQ2NUpVVVNCU3JDanlhRlVtVDBBN3JKVHhIX2hB?oc=5",
+        "source": "아트코리아방송",
+        "publishedAt": "2026-12-25T01:56:36.000Z",
+        "coverage": 9,
+        "qualityCoverage": 2,
+        "resolved": false,
+        "image": null
+      },
+      {
+        "rank": 5,
+        "score": 57,
+        "category": "artist",
+        "articleType": "news",
+        "title": "27개국 작가 72명이 마주한 ‘나’…포도뮤지엄 ‘다정한 응시’展",
+        "summary": "포도뮤지엄이 25일 새로운 기획전 ‘다정한 응시’(Tender Gaze)의 문을 연다. 내년 3월 29일까지 이어지는 이번 전시는 전 세계 27개국 작가 72명이 참여해 총 144점을 선보이는 자리다. 참여 작가 수와 출품작 수 모두 미술관 개관 이래 최대다.그동안 …",
+        "url": "https://www.donga.com/news/Culture/article/all/20261225/135266814/1",
+        "source": "동아일보",
+        "publishedAt": "2026-12-25T07:13:06.000Z",
+        "coverage": 2,
+        "qualityCoverage": 1,
+        "resolved": true,
+        "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/25/135266815.1.jpg"
+      }
+    ]
+  },
+  "top5": [
+    {
+      "id": "433ce419f062",
+      "rank": 1,
+      "score": 81,
+      "category": "market",
+      "articleType": "news",
+      "titleOriginal": "Istanbul archaeological museum showcases 100 repatriated antiquities in new exhibition",
+      "titleKo": "Istanbul archaeological museum showcases 100 repatriated antiquities in new exhibition",
+      "summaryKo": "The artefacts were recovered from museums, collectors and auction houses in the US following years of investigation",
+      "url": "https://www.theartnewspaper.com/2026/12/16/istanbul-archaeological-museum-shows-off-100-repatriated-antiquities-in-new-exhibition",
+      "source": "The Art Newspaper",
+      "sourceDomain": "theartnewspaper.com",
+      "discoveredVia": "direct",
+      "resolved": true,
+      "publishedAt": "2026-12-16T17:32:05.000Z",
+      "coverage": 1,
+      "image": "https://cdn.sanity.io/images/cxgd3urn/production/1a8615046fd7f58da78cac35110bd00618a66699-1509x1004.jpg?w=460",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "79908562c920",
+      "rank": 2,
+      "score": 79,
+      "category": "market",
+      "articleType": "news",
+      "titleOriginal": "Deals or no deals? Art market predictions for 2027",
+      "titleKo": "Deals or no deals? Art market predictions for 2027",
+      "summaryKo": "From the global economy to the rise of Athens as ‘the new Milan’, Jane Morris looks at six issues likely to shape the market in 2027",
+      "url": "https://apollo-magazine.com/art-market-predictions-2027",
+      "source": "Apollo – The International Art Magazine",
+      "sourceDomain": "apollo-magazine.com",
+      "discoveredVia": "google",
+      "resolved": true,
+      "publishedAt": "2026-12-25T17:06:34.000Z",
+      "coverage": 1,
+      "image": "https://apollo-magazine.com/wp-content/uploads/2026/12/lead-SOTHEBYS2026_1118_183228-9902_ALIVE.jpg?fit=1000%2C667",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "ed6dc34292ce",
+      "rank": 3,
+      "score": 74,
+      "category": "market",
+      "articleType": "news",
+      "titleOriginal": "Abu Dhabi hosts its first international fine art auction as Collectors' Week realises $58m",
+      "titleKo": "Abu Dhabi hosts its first international fine art auction as Collectors' Week realises $58m",
+      "summaryKo": "The auction held by Sotheby's set a new record for Emirati pioneer Mohamed Ahmed Ibrahim, alongside sales of work by Pablo Picasso and Andy Warhol",
+      "url": "https://www.theartnewspaper.com/2026/12/11/abu-dhabi-hosts-its-first-international-fine-art-auction-as-collectors-week-realises-58m",
+      "source": "The Art Newspaper",
+      "sourceDomain": "theartnewspaper.com",
+      "discoveredVia": "direct",
+      "resolved": true,
+      "publishedAt": "2026-12-11T14:39:27.000Z",
+      "coverage": 1,
+      "image": "https://cdn.sanity.io/images/cxgd3urn/production/96d4561fbed2516ccb38334f8f5b84de5abf0092-2000x2639.jpg?w=460",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "c055e0ecdc48",
+      "rank": 4,
+      "score": 70,
+      "category": "fair",
+      "articleType": "news",
+      "titleOriginal": "Printed Matter Cancels 2027 LA Art Book Fair",
+      "titleKo": "Printed Matter Cancels 2027 LA Art Book Fair",
+      "summaryKo": "New York–based nonprofit arts publisher and bookstore Printed Matter has announced that it is canceling the 2027 edition of its Los Angeles Art Book Fair as it searches for new digs in its home city. The organization has occupied many locations since its 1976, most recently landing at 213 Eleventh A",
+      "url": "https://www.artforum.com/news/printed-matter-cancels-2027-los-angeles-art-book-fair-1234766501",
+      "source": "Artforum",
+      "sourceDomain": "artforum.com",
+      "discoveredVia": "direct",
+      "resolved": true,
+      "publishedAt": "2026-12-22T22:53:17.000Z",
+      "coverage": 2,
+      "image": "https://www.artforum.com/wp-content/uploads/2026/12/Printed_Matter_Incs_storefront.jpg?w=650",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "bfa94339e199",
+      "rank": 5,
+      "score": 63,
+      "category": "museum",
+      "articleType": "news",
+      "titleOriginal": "Michael Oseghale appointed director of Yemisi Shyllon Museum of Art",
+      "titleKo": "Michael Oseghale appointed director of Yemisi Shyllon Museum of Art",
+      "summaryKo": "Pan-Atlantic University has named Michael Oseghale director of the Yemisi Shyllon Museum of Art (YSMA) in Lagos, effective January 1, 2027.",
+      "url": "https://thelagosreview.ng/michael-oseghale-appointed-director-of-yemisi-shyllon-museum-of-art",
+      "source": "The Lagos Review",
+      "sourceDomain": "thelagosreview.ng",
+      "discoveredVia": "google",
+      "resolved": true,
+      "publishedAt": "2026-12-25T16:56:41.000Z",
+      "coverage": 2,
+      "image": "https://thelagosreview.ng/wp-content/uploads/2026/12/Michael-Oseghale-Newly-Appointed-Director-of-YSMA.jpeg",
+      "imageWidth": null,
+      "imageHeight": null
+    }
+  ],
+  "karina": null
+}
