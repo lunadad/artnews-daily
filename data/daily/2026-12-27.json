@@ -1,0 +1,218 @@
+{
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-27T07:41:57.288+09:00",
+  "briefing": {
+    "headline": "오늘은 시장 신호가 가장 두드러집니다.",
+    "distribution": {
+      "market": 3,
+      "museum": 1,
+      "fair": 1,
+      "artist": 0,
+      "general": 0
+    },
+    "focus": [
+      {
+        "title": "Istanbul archaeological museum showcases 100 repatriated antiquities …",
+        "why": "시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
+      },
+      {
+        "title": "Bonhams Tops $1 B. in Sales, as Midsize Auction Houses All See Sales …",
+        "why": "시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
+      },
+      {
+        "title": "Deals or no deals? Art market predictions for 2027",
+        "why": "시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
+      }
+    ]
+  },
+  "domestic": {
+    "headline": "오늘 국내 미술계는 작가 신호가 두드러집니다.",
+    "distribution": {
+      "market": 1,
+      "museum": 1,
+      "fair": 0,
+      "artist": 2,
+      "general": 1
+    },
+    "items": [
+      {
+        "rank": 1,
+        "score": 77,
+        "category": "market",
+        "articleType": "news",
+        "title": "[해외특집] 만화가 미술관으로 들어왔다…애니메이션·망가, 세계 미술시장의 ‘다음 세대’가 되다",
+        "summary": "한때 서브컬처로 불리던 만화와 애니메이션이 세계 미술관과 경매시장의 중심으로 이동하고 있다.미술관은 대규모 만화 전시를 열고, 국제 경매사는 애니메이션 셀과 원화, 제작 배경화를 미술품으로 다루기 시작했다. 무엇보다 이 전시와 경매에 젊은 관객과 새로운 컬렉터들이 몰리고 있다는 점이",
+        "url": "https://www.artkoreatv.com/news/articleView.html?idxno=106218",
+        "source": "아트코리아방송",
+        "publishedAt": "2026-12-25T16:10:00.000Z",
+        "coverage": 1,
+        "qualityCoverage": 1,
+        "resolved": true,
+        "image": "https://cdn.artkoreatv.com/news/thumbnail/202612/106218_341748_178_v150.jpg"
+      },
+      {
+        "rank": 2,
+        "score": 68,
+        "category": "museum",
+        "articleType": "news",
+        "title": "내년 바다미술제 전시감독, 이나연 전 제주도미술관장",
+        "summary": "[부산=뉴시스]진민현 기자 = 2027바다미술제 전시감독에 이나연 전 제주도립미술관장이 선정됐다.부산비엔날레조직위원회(조직위)는 지난 9월부터 진행한 전시감독 국제공모에 국내외 제안서 59건이 접수됐으며 선정위원회 심사와 지난 22일 임원회 승인을 거쳐 이나연 큐레이터를 전시감독으로 최종 선정했다고 24일 밝혔다.선정위원회는 지역의 역사와 사회적 맥락을 동..",
+        "url": "https://www.newsis.com/view/NISX20261224_0003922684",
+        "source": "뉴시스",
+        "publishedAt": "2026-12-24T01:45:02.000Z",
+        "coverage": 5,
+        "qualityCoverage": 2,
+        "resolved": true,
+        "image": "https://img1.newsis.com/2026/12/24/NISI20261224_0002329705_web.jpg"
+      },
+      {
+        "rank": 3,
+        "score": 63,
+        "category": "artist",
+        "articleType": "news",
+        "title": "연말 ‘의리의 화가들’…갤러리서림 제40회 '시가 있는 그림전'",
+        "summary": "[서울=뉴시스] 박현주 미술전문 기자 = '의리의 화가들'이 연말 작품으로 한자리에 모인다.1987년부터 시와 그림의 만남을 이어온 서울 청담동 갤러리서림이 오는 28일부터 제40회 '시가 있는 그림전'을 개최한다.올해 주제는 '화가들의 애송시-시를 품은 그림'이다. 갤러리서림과 인연을 맺어온 작고 작가 4명의 생전 출품작과 작가 10명이 평소 애송하던 시..",
+        "url": "https://www.newsis.com/view/NISX20261225_0003924139",
+        "source": "뉴시스",
+        "publishedAt": "2026-12-26T21:00:00.000Z",
+        "coverage": 1,
+        "qualityCoverage": 1,
+        "resolved": true,
+        "image": "https://img1.newsis.com/2026/12/25/NISI20261225_0002331229_web.jpg"
+      },
+      {
+        "rank": 4,
+        "score": 58,
+        "category": "general",
+        "articleType": "news",
+        "title": "[김한정 칼럼] 2026 서울아트쇼에서 만난 한국미술의 현실과 희망…시장은 차가웠지만 예술은 뜨거웠다",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBaN2ZhWElqbTRLUm1OeDl0Ymd1d0ZocW9GMFY1eVhXZlZEeE1MVmwzN29MemRaSm9WY3JtQXFWSkh0SUVDeWZkUVJUVTF5SkNMbG5wMjVKdmtSVDZJYnpNeHlvaV9Wc2FKUFZ4ckxR?oc=5",
+        "source": "아트코리아방송",
+        "publishedAt": "2026-12-26T15:05:53.000Z",
+        "coverage": 8,
+        "qualityCoverage": 2,
+        "resolved": false,
+        "image": null
+      },
+      {
+        "rank": 5,
+        "score": 57,
+        "category": "artist",
+        "articleType": "news",
+        "title": "27개국 작가 72명이 마주한 ‘나’…포도뮤지엄 ‘다정한 응시’展",
+        "summary": "포도뮤지엄이 25일 새로운 기획전 ‘다정한 응시’(Tender Gaze)의 문을 연다. 내년 3월 29일까지 이어지는 이번 전시는 전 세계 27개국 작가 72명이 참여해 총 144점을 선보이는 자리다. 참여 작가 수와 출품작 수 모두 미술관 개관 이래 최대다.그동안 …",
+        "url": "https://www.donga.com/news/Culture/article/all/20261225/135266814/1",
+        "source": "동아일보",
+        "publishedAt": "2026-12-25T07:13:06.000Z",
+        "coverage": 2,
+        "qualityCoverage": 1,
+        "resolved": true,
+        "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/25/135266815.1.jpg"
+      }
+    ]
+  },
+  "top5": [
+    {
+      "id": "433ce419f062",
+      "rank": 1,
+      "score": 81,
+      "category": "market",
+      "articleType": "news",
+      "titleOriginal": "Istanbul archaeological museum showcases 100 repatriated antiquities in new exhibition",
+      "titleKo": "Istanbul archaeological museum showcases 100 repatriated antiquities in new exhibition",
+      "summaryKo": "The artefacts were recovered from museums, collectors and auction houses in the US following years of investigation",
+      "url": "https://www.theartnewspaper.com/2026/12/16/istanbul-archaeological-museum-shows-off-100-repatriated-antiquities-in-new-exhibition",
+      "source": "The Art Newspaper",
+      "sourceDomain": "theartnewspaper.com",
+      "discoveredVia": "direct",
+      "resolved": true,
+      "publishedAt": "2026-12-16T17:32:05.000Z",
+      "coverage": 1,
+      "image": "https://cdn.sanity.io/images/cxgd3urn/production/1a8615046fd7f58da78cac35110bd00618a66699-1509x1004.jpg?w=460",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "95a5e17ed063",
+      "rank": 2,
+      "score": 67,
+      "category": "market",
+      "articleType": "news",
+      "titleOriginal": "Bonhams Tops $1 B. in Sales, as Midsize Auction Houses All See Sales Increases",
+      "titleKo": "Bonhams Tops $1 B. in Sales, as Midsize Auction Houses All See Sales Increases",
+      "summaryKo": "Luxury was a common dominator at Bonhams and Freeman's.",
+      "url": "https://www.artnews.com/art-news/market/bonhams-freemans-rago-wright-record-increased-sales-2026-1234811634",
+      "source": "ARTnews",
+      "sourceDomain": "artnews.com",
+      "discoveredVia": "direct",
+      "resolved": true,
+      "publishedAt": "2026-12-23T18:53:16.000Z",
+      "coverage": 1,
+      "image": "https://www.artnews.com/wp-content/uploads/2026/12/GettyImages-2305344966.jpg?w=1024",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "79908562c920",
+      "rank": 3,
+      "score": 65,
+      "category": "market",
+      "articleType": "news",
+      "titleOriginal": "Deals or no deals? Art market predictions for 2027",
+      "titleKo": "Deals or no deals? Art market predictions for 2027",
+      "summaryKo": "From the global economy to the rise of Athens as ‘the new Milan’, Jane Morris looks at six issues likely to shape the market in 2027",
+      "url": "https://apollo-magazine.com/art-market-predictions-2027",
+      "source": "Apollo – The International Art Magazine",
+      "sourceDomain": "apollo-magazine.com",
+      "discoveredVia": "google",
+      "resolved": true,
+      "publishedAt": "2026-12-25T18:24:26.000Z",
+      "coverage": 1,
+      "image": "https://apollo-magazine.com/wp-content/uploads/2026/12/lead-SOTHEBYS2026_1118_183228-9902_ALIVE.jpg?fit=1000%2C667",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "c055e0ecdc48",
+      "rank": 4,
+      "score": 60,
+      "category": "fair",
+      "articleType": "news",
+      "titleOriginal": "Printed Matter Cancels 2027 LA Art Book Fair",
+      "titleKo": "Printed Matter Cancels 2027 LA Art Book Fair",
+      "summaryKo": "New York–based nonprofit arts publisher and bookstore Printed Matter has announced that it is canceling the 2027 edition of its Los Angeles Art Book Fair as it searches for new digs in its home city. The organization has occupied many locations since its 1976, most recently landing at 213 Eleventh A",
+      "url": "https://www.artforum.com/news/printed-matter-cancels-2027-los-angeles-art-book-fair-1234766501",
+      "source": "Artforum",
+      "sourceDomain": "artforum.com",
+      "discoveredVia": "direct",
+      "resolved": true,
+      "publishedAt": "2026-12-22T22:53:17.000Z",
+      "coverage": 2,
+      "image": "https://www.artforum.com/wp-content/uploads/2026/12/Printed_Matter_Incs_storefront.jpg?w=650",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "d43560a3fb69",
+      "rank": 5,
+      "score": 51,
+      "category": "museum",
+      "articleType": "news",
+      "titleOriginal": "Manhattan District Attorney Returns Looted Artifacts to Six Countries",
+      "titleKo": "Manhattan District Attorney Returns Looted Artifacts to Six Countries",
+      "summaryKo": "Manhattan District Attorney Alvin L. Bragg, Jr., announced the return of twenty-four antiquities totaling more than $8.5 million to Egypt, Greece, Guatemala, India, Italy, and Turkey. Many of the looted pieces were seized from the Metropolitan Museum of Art after investigations by the D.A’s Antiquit",
+      "url": "https://www.artforum.com/news/manhattan-district-attorney-looted-artifacts-six-countries-1234766642",
+      "source": "Artforum",
+      "sourceDomain": "artforum.com",
+      "discoveredVia": "direct",
+      "resolved": true,
+      "publishedAt": "2026-12-23T18:23:35.000Z",
+      "coverage": 1,
+      "image": null,
+      "imageWidth": null,
+      "imageHeight": null
+    }
+  ],
+  "karina": null
+}
