@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-27T09:01:23+09:00",
+  "items": [
+    {
+      "rank": 1,
+      "titleKo": "2026년 가장 많이 읽힌 기사",
+      "titleOriginal": "Our Most-Read Stories of 2026",
+      "summaryKo": "독자들은 인프라, 비평, 흑역사 등에 관심을 보였습니다. 독자들은 시스템 아트, 캐럴 던햄, 팻 올레슈코, 흑역사, 미술품 절도 등 다양한 주제에 관심을 보였습니다. 독자들의 거대한 아이디어에 대한 갈망이 알고리즘의 조작을 극복하는 것을 볼 때면 언제나 제 마음이 따뜻해집니다.",
+      "url": "https://www.artnews.com/list/art-in-america/features/our-most-read-stories-of-1234811188/",
+      "source": "ARTnews",
+      "category": "general",
+      "image": "https://www.artnews.com/wp-content/uploads/2026/12/End-of-Year_2026_AiA-Most-Read-Stories_v2.png?w=1024"
+    },
+    {
+      "rank": 2,
+      "titleKo": "글로벌 3대 미술관 파트너십부터 경매 베팅 플랫폼까지, 예술계 협업의 한 해",
+      "titleOriginal": "The Year in Art-World Collaborations, From a Global Tri-Museum Partnership to an Auction Wagering Platform",
+      "summaryKo": "MoMA와 퐁피두 센터와 같은 기관과 Artnet 및 Kalshi를 포함한 기업들이 2026년에 협력 관계를 맺었습니다. 이러한 협력 관계가 지속될 수 있을까요? 올해는 미술관, 비영리 단체, 갤러리가 새로운 이니셔티브를 위해 협력하면서 미술계의 협력과 협업이 두드러진 한 해였습니다.",
+      "url": "https://www.artnews.com/art-news/market/the-year-in-art-world-collaborations-museums-galleries-1234806959/",
+      "source": "ARTnews",
+      "category": "museum",
+      "image": "https://www.artnews.com/wp-content/uploads/2026/12/moma-eoy.png?w=1024"
+    },
+    {
+      "rank": 3,
+      "titleKo": "니스에서 마막(MAMAC) 미술관이 리노베이션 지연 속 재개관",
+      "titleOriginal": "In Nice, Mamac Reopens Amid Renovation Delays",
+      "summaryKo": "니스에 위치한 현대미술관(Mamac)이 리노베이션을 위한 휴관 후 거의 3년 만에 어제 부분적으로 대중에게 다시 문을 열었습니다. 그러나 계획된 공사는 아직 시작되지 않았습니다. The Art Newspaper는 Mamac이 약 215만 평방피트 규모의 공간을 조성하기 위한 계획의 두 번째 단계를 위해 2024년 1월에 처음으로 문을 닫았다고 보도했습니다.",
+      "url": "https://www.artforum.com/news/nice-mamac-reopens-amid-renovation-delays-1234766609/",
+      "source": "Artforum",
+      "category": "general",
+      "image": "https://www.artforum.com/wp-content/uploads/2026/12/nice.jpg?w=650"
+    },
+    {
+      "rank": 4,
+      "titleKo": "역사적인 호텔 재개발로 인해 80명의 밴쿠버 예술가들이 스튜디오에서 쫓겨남",
+      "titleOriginal": "80 Vancouver Artists Forced from Studios Amid Redevelopment of Historic Hotel",
+      "summaryKo": "캐나다 뉴스 플랫폼 CBC에 따르면, 밴쿠버의 예술가 약 80명이 재개발이 예정된 상징적인 호텔 내부에 있는 스튜디오를 잃게 될 예정입니다. 밴쿠버 마운트 플레전트(Mount Pleasant) 지역에 위치한 시티 센터 모터 호텔(City Centre Motor Hotel)은 내년에 철거되어 두 개의 주거용 타워가 들어설 예정입니다. 예술가들은 2027년 2월 1일까지 […] 밴쿠버의 예술가 약 80명이 철거 예정인 상징적인 호텔 내부에 있는 스튜디오를 잃게 될 예정입니다.",
+      "url": "https://www.artforum.com/news/80-vancouver-artists-forced-from-studios-at-hotel-1234766579/",
+      "source": "Artforum",
+      "category": "artist",
+      "image": "https://www.artforum.com/wp-content/uploads/2026/12/GettyImages-543687955.jpg?w=650"
+    }
+  ]
+}
