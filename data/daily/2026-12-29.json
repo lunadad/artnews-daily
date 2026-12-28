@@ -1,0 +1,218 @@
+{
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T07:42:06.051+09:00",
+  "briefing": {
+    "headline": "오늘은 시장 신호가 가장 두드러집니다.",
+    "distribution": {
+      "market": 3,
+      "museum": 2,
+      "fair": 0,
+      "artist": 0,
+      "general": 0
+    },
+    "focus": [
+      {
+        "title": "Sotheby’s Hong Kong Maison Drew 1.6 Million Visitors in 2026, Asia Ch…",
+        "why": "시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
+      },
+      {
+        "title": "Istanbul archaeological museum showcases 100 repatriated antiquities …",
+        "why": "시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
+      },
+      {
+        "title": "London Mayor Sadiq Khan Named British Museum Trustee, Calls For ‘Shar…",
+        "why": "2개 매체가 함께 보도했습니다. 주요 기관의 운영과 전시 지형에 영향을 줄 소식입니다."
+      }
+    ]
+  },
+  "domestic": {
+    "headline": "오늘 국내 미술계는 시장·경매 신호가 두드러집니다.",
+    "distribution": {
+      "market": 3,
+      "museum": 2,
+      "fair": 0,
+      "artist": 0,
+      "general": 0
+    },
+    "items": [
+      {
+        "rank": 1,
+        "score": 113,
+        "category": "museum",
+        "articleType": "news",
+        "title": "국립현대미술관 새 학예실장에 류지연 소장품자료과장 임명",
+        "summary": "류지연 국립현대미술관 소장품자료과장(사진)이 학예연구실장에 임명됐다고 국립현대미술관이 28일 밝혔다.류 신임 실장은 대구가톨릭대 예술학과를...",
+        "url": "https://www.khan.co.kr/article/202612282028025",
+        "source": "경향신문",
+        "publishedAt": "2026-12-28T11:28:00.000Z",
+        "coverage": 13,
+        "qualityCoverage": 7,
+        "resolved": true,
+        "image": "https://img.khan.co.kr/news/2026/12/28/l_2026122901000878000082191.jpg"
+      },
+      {
+        "rank": 2,
+        "score": 108,
+        "category": "market",
+        "articleType": "news",
+        "title": "올해 미술품 경매사 7곳 낙찰총액 1천741억…불황 탈출은 '아직'",
+        "summary": "(서울=연합뉴스) 김예나 기자 = 올해 국내 미술품 경매시장의 낙찰총액이 1천700억원을 넘어선 것으로 집계됐다.",
+        "url": "https://www.yna.co.kr/view/AKR20261228121900005",
+        "source": "연합뉴스",
+        "publishedAt": "2026-12-28T07:07:39.000Z",
+        "coverage": 6,
+        "qualityCoverage": 3,
+        "resolved": true,
+        "image": "https://img7.yna.co.kr/etc/inner/KR/2026/12/28/AKR20261228121900005_02_i_P4.jpg"
+      },
+      {
+        "rank": 3,
+        "score": 89,
+        "category": "market",
+        "articleType": "news",
+        "title": "故 야요이 쿠사마, 올 낙찰총액 216억…국내 미술시장 경매서 4년만에 재차 1위",
+        "summary": "국내 경매 시장 약 1741억 원…서울옥션·K옥션, 거래 90% 이상 차지 단일 최고가는 요시토모 나라 작품…150억 원 지난 8월 타계한 일본 현대미술 거장 야요이 쿠사마가 올해 국내 미술품 경매에서 낙찰총액 약 216억 원을 기록하며 4년 만에 정상을 탈환했다.28일 사단법",
+        "url": "https://www.news1.kr/life-culture/performance-exhibition/6399949",
+        "source": "뉴스1",
+        "publishedAt": "2026-12-28T01:00:15.000Z",
+        "coverage": 2,
+        "qualityCoverage": 1,
+        "resolved": true,
+        "image": "https://i3n.news1.kr/system/photos/2026/12/28/8283267/high.jpg"
+      },
+      {
+        "rank": 4,
+        "score": 83,
+        "category": "market",
+        "articleType": "news",
+        "title": "억대 그림은 팔리는데…미술시장 양극화",
+        "summary": "[앵커]침체기를 겪었던 국내 미술품 경매시장이 올해 들어 회복세를 보이고 있습니다.다만 고가의 유명 작가 작품에 수요가 집중되면서 시장 내 양극...",
+        "url": "https://www.yna.co.kr/view/MYH20261227003100038",
+        "source": "연합뉴스",
+        "publishedAt": "2026-12-27T01:55:47.000Z",
+        "coverage": 2,
+        "qualityCoverage": 1,
+        "resolved": true,
+        "image": "https://img2.yna.co.kr/mpic/YH/2026/12/27/MYH20261227003100038_P1.jpg"
+      },
+      {
+        "rank": 5,
+        "score": 48,
+        "category": "museum",
+        "articleType": "news",
+        "title": "올해 주목받은 전시는 호암미술관 김윤신 개인전",
+        "summary": "[서울=뉴시스] 박현주 미술전문 기자 = 호암미술관에서 열린 김윤신 개인전 '합이합일 분이분일'이 미술 전문가 6인 전원의 추천을 받으며 올해 가장 주목받은 개인전으로 선정됐다.서울아트가이드는 미술평론가 김성호, 윤진섭, 이선영, 조은정, 하계훈과 김달진 서울아트가이드 편집인 등 6명을 대상으로 실시한 '2026년 미술계 이슈와 전시' 설문 결과를 발표했다..",
+        "url": "https://www.newsis.com/view/NISX20261228_0003926286",
+        "source": "뉴시스",
+        "publishedAt": "2026-12-28T07:18:25.000Z",
+        "coverage": 1,
+        "qualityCoverage": 1,
+        "resolved": true,
+        "image": "https://img1.newsis.com/2026/03/11/NISI20260311_0021204401_web.jpg"
+      }
+    ]
+  },
+  "top5": [
+    {
+      "id": "b1b6e7b81340",
+      "rank": 1,
+      "score": 94,
+      "category": "market",
+      "articleType": "news",
+      "titleOriginal": "Sotheby’s Hong Kong Maison Drew 1.6 Million Visitors in 2026, Asia Chairman Says",
+      "titleKo": "Sotheby’s Hong Kong Maison Drew 1.6 Million Visitors in 2026, Asia Chairman Says",
+      "summaryKo": "Chow says the MVRDV-designed space in Landmark Chater is central to the auction house's push into exhibitions, experiences and new categories.",
+      "url": "https://www.artnews.com/art-news/market/sothebys-hong-kong-maison-visitors-nicolas-chow-1234811864",
+      "source": "ARTnews.com",
+      "sourceDomain": "artnews.com",
+      "discoveredVia": "google",
+      "resolved": true,
+      "publishedAt": "2026-12-28T22:32:00.000Z",
+      "coverage": 1,
+      "image": "https://www.artnews.com/wp-content/uploads/2025/03/hongkongsothebys_a3d889.jpg?w=1024",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "433ce419f062",
+      "rank": 2,
+      "score": 81,
+      "category": "market",
+      "articleType": "news",
+      "titleOriginal": "Istanbul archaeological museum showcases 100 repatriated antiquities in new exhibition",
+      "titleKo": "Istanbul archaeological museum showcases 100 repatriated antiquities in new exhibition",
+      "summaryKo": "The artefacts were recovered from museums, collectors and auction houses in the US following years of investigation",
+      "url": "https://www.theartnewspaper.com/2026/12/16/istanbul-archaeological-museum-shows-off-100-repatriated-antiquities-in-new-exhibition",
+      "source": "The Art Newspaper",
+      "sourceDomain": "theartnewspaper.com",
+      "discoveredVia": "direct",
+      "resolved": true,
+      "publishedAt": "2026-12-16T17:32:05.000Z",
+      "coverage": 1,
+      "image": "https://cdn.sanity.io/images/cxgd3urn/production/1a8615046fd7f58da78cac35110bd00618a66699-1509x1004.jpg?w=460",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "5a25ab47bf76",
+      "rank": 3,
+      "score": 74,
+      "category": "museum",
+      "articleType": "news",
+      "titleOriginal": "London Mayor Sadiq Khan Named British Museum Trustee, Calls For ‘Sharing’ Parthenon Marbles",
+      "titleKo": "London Mayor Sadiq Khan Named British Museum Trustee, Calls For ‘Sharing’ Parthenon Marbles",
+      "summaryKo": "In the past, the Labour Party mayor has called for the UK and Greece to find a \"win-win solution\" on the ancient marbles, but some question his appointment as a possible conflict of interest.",
+      "url": "https://www.artnews.com/art-news/news/london-mayor-sadiq-khan-british-museum-trustee-parthenon-marbles-1234811826",
+      "source": "ARTnews",
+      "sourceDomain": "artnews.com",
+      "discoveredVia": "direct",
+      "resolved": true,
+      "publishedAt": "2026-12-28T19:41:38.000Z",
+      "coverage": 2,
+      "image": "https://www.artnews.com/wp-content/uploads/2026/08/2280456460-e1785860672944.jpg?w=1024",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "d4f3ff0d3e6e",
+      "rank": 4,
+      "score": 59,
+      "category": "market",
+      "articleType": "news",
+      "titleOriginal": "Anadarko artist wins Best of Show at Hushtola Art Market",
+      "titleKo": "Anadarko artist wins Best of Show at Hushtola Art Market",
+      "summaryKo": "",
+      "url": "https://journalrecord.com/2026/12/28/oklahoma-hushtola-art-market-2026-winners",
+      "source": "The Journal Record",
+      "sourceDomain": "journalrecord.com",
+      "discoveredVia": "google",
+      "resolved": true,
+      "publishedAt": "2026-12-28T17:57:37.000Z",
+      "coverage": 1,
+      "image": null,
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "d0544180cd37",
+      "rank": 5,
+      "score": 57,
+      "category": "museum",
+      "articleType": "news",
+      "titleOriginal": "Gianfranco Benedetti, Champion of Arte Povera, Dead at 77",
+      "titleKo": "Gianfranco Benedetti, Champion of Arte Povera, Dead at 77",
+      "summaryKo": "Gallerist Gianfranco Benedetti, who played a crucial role in introducing US and European audiences to Italian postwar art, particularly Arte Povera, died on Christmas Eve. He was seventy-seven. His death was announced by Nancy Olnick and George Spanu, founders of the Cold Spring, New York, museum Ma",
+      "url": "https://www.artforum.com/news/gianfranco-benedetti-champion-of-arte-povera-dies-at-77-1234766750",
+      "source": "Artforum",
+      "sourceDomain": "artforum.com",
+      "discoveredVia": "direct",
+      "resolved": true,
+      "publishedAt": "2026-12-28T22:07:03.000Z",
+      "coverage": 1,
+      "image": null,
+      "imageWidth": null,
+      "imageHeight": null
+    }
+  ],
+  "karina": null
+}
