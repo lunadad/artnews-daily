@@ -1,0 +1,218 @@
+{
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T07:41:25.139+09:00",
+  "briefing": {
+    "headline": "오늘은 시장 신호가 가장 두드러집니다.",
+    "distribution": {
+      "market": 3,
+      "museum": 2,
+      "fair": 0,
+      "artist": 0,
+      "general": 0
+    },
+    "focus": [
+      {
+        "title": "Nazi-Looted Masterpiece Seized from Florida Museum Bound for Auction",
+        "why": "시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
+      },
+      {
+        "title": "Sotheby’s Takes Out a $90 M. Loan on Its Breuer Building Headquarters",
+        "why": "시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
+      },
+      {
+        "title": "Istanbul archaeological museum showcases 100 repatriated antiquities …",
+        "why": "시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
+      }
+    ]
+  },
+  "domestic": {
+    "headline": "오늘 국내 미술계는 시장·경매 신호가 두드러집니다.",
+    "distribution": {
+      "market": 3,
+      "museum": 2,
+      "fair": 0,
+      "artist": 0,
+      "general": 0
+    },
+    "items": [
+      {
+        "rank": 1,
+        "score": 105,
+        "category": "museum",
+        "articleType": "news",
+        "title": "국립현대미술관 새 학예실장에 류지연 소장품자료과장 임명",
+        "summary": "류지연 국립현대미술관 소장품자료과장(사진)이 학예연구실장에 임명됐다고 국립현대미술관이 28일 밝혔다.류 신임 실장은 대구가톨릭대 예술학과를...",
+        "url": "https://www.khan.co.kr/article/202612282028025",
+        "source": "경향신문",
+        "publishedAt": "2026-12-28T11:28:00.000Z",
+        "coverage": 17,
+        "qualityCoverage": 7,
+        "resolved": true,
+        "image": "https://img.khan.co.kr/news/2026/12/28/l_2026122901000878000082191.jpg"
+      },
+      {
+        "rank": 2,
+        "score": 104,
+        "category": "market",
+        "articleType": "news",
+        "title": "올해 미술품 경매사 7곳 낙찰총액 1천741억…불황 탈출은 '아직'",
+        "summary": "(서울=연합뉴스) 김예나 기자 = 올해 국내 미술품 경매시장의 낙찰총액이 1천700억원을 넘어선 것으로 집계됐다.",
+        "url": "https://www.yna.co.kr/view/AKR20261228121900005",
+        "source": "연합뉴스",
+        "publishedAt": "2026-12-28T07:07:39.000Z",
+        "coverage": 8,
+        "qualityCoverage": 3,
+        "resolved": true,
+        "image": "https://img7.yna.co.kr/etc/inner/KR/2026/12/28/AKR20261228121900005_02_i_P4.jpg"
+      },
+      {
+        "rank": 3,
+        "score": 83,
+        "category": "market",
+        "articleType": "news",
+        "title": "故 야요이 쿠사마, 올 낙찰총액 216억…국내 미술시장 경매서 4년만에 재차 1위",
+        "summary": "국내 경매 시장 약 1741억 원…서울옥션·K옥션, 거래 90% 이상 차지 단일 최고가는 요시토모 나라 작품…150억 원 지난 8월 타계한 일본 현대미술 거장 야요이 쿠사마가 올해 국내 미술품 경매에서 낙찰총액 약 216억 원을 기록하며 4년 만에 정상을 탈환했다.28일 사단법",
+        "url": "https://www.news1.kr/life-culture/performance-exhibition/6399949",
+        "source": "뉴스1",
+        "publishedAt": "2026-12-28T01:00:15.000Z",
+        "coverage": 2,
+        "qualityCoverage": 1,
+        "resolved": true,
+        "image": "https://i3n.news1.kr/system/photos/2026/12/28/8283267/high.jpg"
+      },
+      {
+        "rank": 4,
+        "score": 80,
+        "category": "market",
+        "articleType": "news",
+        "title": "거래 사례로 본 2026년 미술품 경매시장 [홍기훈·류지예의 아트파이낸스 인사이트]",
+        "summary": "올 한 해 미술품 경매시장에서는 유독 눈길을 끄는 거래 소식이 많았다. 국내 미술품 경매 최고가를 경신한 작품부터 예상을 훨씬 웃도는 금액에 낙찰된 작품까지, 몇",
+        "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004232",
+        "source": "IT조선",
+        "publishedAt": "2026-12-29T21:00:00.000Z",
+        "coverage": 1,
+        "qualityCoverage": 1,
+        "resolved": true,
+        "image": "https://cdn.it.chosun.com/news/photo/202612/3000000004232_504857_1653.jpg"
+      },
+      {
+        "rank": 5,
+        "score": 76,
+        "category": "museum",
+        "articleType": "news",
+        "title": "[2027 미술계] 칸딘스키부터 곰리 초대형 설치작까지…전시열기 잇는다",
+        "summary": "(서울=연합뉴스) 박의래 기자 = 올해 국내외 거장들의 전시와 주요 비엔날레에 관람객이 몰리며 활기를 띤 미술계가 내년에도 대규모 전시를 이어간...",
+        "url": "https://www.yna.co.kr/amp/view/AKR20261224108900005",
+        "source": "연합뉴스",
+        "publishedAt": "2026-12-27T22:00:10.000Z",
+        "coverage": 4,
+        "qualityCoverage": 1,
+        "resolved": true,
+        "image": "https://img6.yna.co.kr/photo/yna/YH/2026/09/01/PYH2026090110060001300_P4.jpg"
+      }
+    ]
+  },
+  "top5": [
+    {
+      "id": "799074f30a32",
+      "rank": 1,
+      "score": 100,
+      "category": "market",
+      "articleType": "news",
+      "titleOriginal": "Nazi-Looted Masterpiece Seized from Florida Museum Bound for Auction",
+      "titleKo": "Nazi-Looted Masterpiece Seized from Florida Museum Bound for Auction",
+      "summaryKo": "A Renaissance painting that hung in a Florida museum before being confiscated by federal officials on the grounds that it had been illegally taken from its rightful owner will hit the auction block this February carrying an estimate of up to $3.5 million, ARTnews reports. Titled Christ Carrying the",
+      "url": "https://www.artforum.com/news/nazi-looted-masterpiece-seized-from-museum-goes-to-auction-1234766925",
+      "source": "Artforum",
+      "sourceDomain": "artforum.com",
+      "discoveredVia": "direct",
+      "resolved": true,
+      "publishedAt": "2026-12-29T20:14:17.000Z",
+      "coverage": 1,
+      "image": "https://www.artforum.com/wp-content/uploads/2026/12/2012_NYR_02564_0099_000girolamo_romanino_christ_carrying_the_cross124038.jpg?w=650",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "547d190aa24f",
+      "rank": 2,
+      "score": 87,
+      "category": "market",
+      "articleType": "news",
+      "titleOriginal": "Sotheby’s Takes Out a $90 M. Loan on Its Breuer Building Headquarters",
+      "titleKo": "Sotheby’s Takes Out a $90 M. Loan on Its Breuer Building Headquarters",
+      "summaryKo": "The refinancing of the former Whitney Museum building comes as the auction house works through debt left from its 2019 leveraged buyout.",
+      "url": "https://www.artnews.com/art-news/news/sothebys-breuer-building-90-million-loan-1234811895",
+      "source": "ARTnews",
+      "sourceDomain": "artnews.com",
+      "discoveredVia": "direct",
+      "resolved": true,
+      "publishedAt": "2026-12-29T19:33:59.000Z",
+      "coverage": 1,
+      "image": "https://www.artnews.com/wp-content/uploads/2026/10/Sothebys_The-Breuer_2025_04.jpg?w=1024",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "433ce419f062",
+      "rank": 3,
+      "score": 81,
+      "category": "market",
+      "articleType": "news",
+      "titleOriginal": "Istanbul archaeological museum showcases 100 repatriated antiquities in new exhibition",
+      "titleKo": "Istanbul archaeological museum showcases 100 repatriated antiquities in new exhibition",
+      "summaryKo": "The artefacts were recovered from museums, collectors and auction houses in the US following years of investigation",
+      "url": "https://www.theartnewspaper.com/2026/12/16/istanbul-archaeological-museum-shows-off-100-repatriated-antiquities-in-new-exhibition",
+      "source": "The Art Newspaper",
+      "sourceDomain": "theartnewspaper.com",
+      "discoveredVia": "direct",
+      "resolved": true,
+      "publishedAt": "2026-12-16T17:32:05.000Z",
+      "coverage": 1,
+      "image": "https://cdn.sanity.io/images/cxgd3urn/production/1a8615046fd7f58da78cac35110bd00618a66699-1509x1004.jpg?w=460",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "f627e9836819",
+      "rank": 4,
+      "score": 69,
+      "category": "museum",
+      "articleType": "news",
+      "titleOriginal": "Russian Culture Campaign Features Art Looted from Kherson, Museum Says",
+      "titleKo": "Russian Culture Campaign Features Art Looted from Kherson, Museum Says",
+      "summaryKo": "At an event for the campaign, titled \"Boundless Russia,\" organizers allegedly gave foreign nationals booklets illustrated with two looted paintings.",
+      "url": "https://www.artnews.com/art-news/news/russian-culture-campaign-art-looted-kherson-museum-1234811905",
+      "source": "ARTnews",
+      "sourceDomain": "artnews.com",
+      "discoveredVia": "direct",
+      "resolved": true,
+      "publishedAt": "2026-12-29T20:56:49.000Z",
+      "coverage": 1,
+      "image": "https://www.artnews.com/wp-content/uploads/2026/12/booklets.jpeg?w=1024",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "ac734eb34c1e",
+      "rank": 5,
+      "score": 66,
+      "category": "museum",
+      "articleType": "news",
+      "titleOriginal": "The most exciting museum openings in 2027",
+      "titleKo": "The most exciting museum openings in 2027",
+      "summaryKo": "A new outpost of the Centre Pompidou, the long-awaited reopening of the Pergamon Museum and a new home for the world's biggest museum of the American West",
+      "url": "https://www.theartnewspaper.com/2026/12/28/the-most-exciting-museum-openings-in-2027",
+      "source": "The Art Newspaper",
+      "sourceDomain": "theartnewspaper.com",
+      "discoveredVia": "google",
+      "resolved": true,
+      "publishedAt": "2026-12-28T09:58:13.000Z",
+      "coverage": 2,
+      "image": "https://cdn.sanity.io/images/cxgd3urn/production/a3776d2db9d180f7907c490cb9f997bc83d0a4e3-3307x2269.jpg?rect=0,143,3307,1984&w=1200&h=720&q=85&fit=crop&auto=format",
+      "imageWidth": null,
+      "imageHeight": null
+    }
+  ],
+  "karina": null
+}
