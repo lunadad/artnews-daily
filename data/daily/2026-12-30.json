@@ -12,15 +12,15 @@
     },
     "focus": [
       {
-        "title": "Nazi-Looted Masterpiece Seized from Florida Museum Bound for Auction",
+        "title": "나치가 약탈한 걸작 플로리다 박물관에서 압수, 경매 예정",
         "why": "시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
       },
       {
-        "title": "Sotheby’s Takes Out a $90 M. Loan on Its Breuer Building Headquarters",
+        "title": "소더비(Sotheby's)는 브로이어 빌딩 본사에서 9천만 달러 대출을 받았습니다.",
         "why": "시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
       },
       {
-        "title": "Istanbul archaeological museum showcases 100 repatriated antiquities …",
+        "title": "이스탄불 고고학 박물관, 새로운 전시회에서 송환된 유물 100점 선보여",
         "why": "시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
       }
     ]
@@ -120,8 +120,8 @@
       "category": "market",
       "articleType": "news",
       "titleOriginal": "Nazi-Looted Masterpiece Seized from Florida Museum Bound for Auction",
-      "titleKo": "Nazi-Looted Masterpiece Seized from Florida Museum Bound for Auction",
-      "summaryKo": "A Renaissance painting that hung in a Florida museum before being confiscated by federal officials on the grounds that it had been illegally taken from its rightful owner will hit the auction block this February carrying an estimate of up to $3.5 million, ARTnews reports. Titled Christ Carrying the",
+      "titleKo": "나치가 약탈한 걸작 플로리다 박물관에서 압수, 경매 예정",
+      "summaryKo": "플로리다 박물관에 걸려 있던 르네상스 그림이 정당한 소유자로부터 불법적으로 빼앗겼다는 이유로 연방 관리들에 의해 압수됐고, 올해 2월 최대 350만 달러의 추정 가격으로 경매에 나올 것이라고 ARTnews가 보도했습니다. 제목은 그리스도를 운반하는 그리스도",
       "url": "https://www.artforum.com/news/nazi-looted-masterpiece-seized-from-museum-goes-to-auction-1234766925",
       "source": "Artforum",
       "sourceDomain": "artforum.com",
@@ -140,8 +140,8 @@
       "category": "market",
       "articleType": "news",
       "titleOriginal": "Sotheby’s Takes Out a $90 M. Loan on Its Breuer Building Headquarters",
-      "titleKo": "Sotheby’s Takes Out a $90 M. Loan on Its Breuer Building Headquarters",
-      "summaryKo": "The refinancing of the former Whitney Museum building comes as the auction house works through debt left from its 2019 leveraged buyout.",
+      "titleKo": "소더비(Sotheby's)는 브로이어 빌딩 본사에서 9천만 달러 대출을 받았습니다.",
+      "summaryKo": "이전 휘트니 미술관 건물의 재융자는 경매사가 2019년 차입매수에서 남은 부채를 처리하면서 이루어졌습니다.",
       "url": "https://www.artnews.com/art-news/news/sothebys-breuer-building-90-million-loan-1234811895",
       "source": "ARTnews",
       "sourceDomain": "artnews.com",
@@ -160,8 +160,8 @@
       "category": "market",
       "articleType": "news",
       "titleOriginal": "Istanbul archaeological museum showcases 100 repatriated antiquities in new exhibition",
-      "titleKo": "Istanbul archaeological museum showcases 100 repatriated antiquities in new exhibition",
-      "summaryKo": "The artefacts were recovered from museums, collectors and auction houses in the US following years of investigation",
+      "titleKo": "이스탄불 고고학 박물관, 새로운 전시회에서 송환된 유물 100점 선보여",
+      "summaryKo": "해당 유물은 수년간의 조사 끝에 미국의 박물관, 수집가, 경매장에서 회수되었습니다.",
       "url": "https://www.theartnewspaper.com/2026/12/16/istanbul-archaeological-museum-shows-off-100-repatriated-antiquities-in-new-exhibition",
       "source": "The Art Newspaper",
       "sourceDomain": "theartnewspaper.com",
@@ -180,8 +180,8 @@
       "category": "museum",
       "articleType": "news",
       "titleOriginal": "Russian Culture Campaign Features Art Looted from Kherson, Museum Says",
-      "titleKo": "Russian Culture Campaign Features Art Looted from Kherson, Museum Says",
-      "summaryKo": "At an event for the campaign, titled \"Boundless Russia,\" organizers allegedly gave foreign nationals booklets illustrated with two looted paintings.",
+      "titleKo": "러시아 문화 캠페인에는 헤르손에서 약탈된 예술품이 전시되어 있다고 박물관이 밝혔습니다.",
+      "summaryKo": "'무한한 러시아(Boundless Russia)'라는 제목의 캠페인 행사에서 주최측은 외국인들에게 약탈한 두 장의 그림이 그려진 소책자를 준 것으로 알려졌습니다.",
       "url": "https://www.artnews.com/art-news/news/russian-culture-campaign-art-looted-kherson-museum-1234811905",
       "source": "ARTnews",
       "sourceDomain": "artnews.com",
@@ -200,8 +200,8 @@
       "category": "museum",
       "articleType": "news",
       "titleOriginal": "The most exciting museum openings in 2027",
-      "titleKo": "The most exciting museum openings in 2027",
-      "summaryKo": "A new outpost of the Centre Pompidou, the long-awaited reopening of the Pergamon Museum and a new home for the world's biggest museum of the American West",
+      "titleKo": "2027년 가장 흥미로운 박물관 개관",
+      "summaryKo": "퐁피두 센터의 새로운 전초기지, 오랫동안 기다려온 페르가몬 박물관의 재개관, 세계 최대 규모의 미국 서부 박물관을 위한 새로운 본거지",
       "url": "https://www.theartnewspaper.com/2026/12/28/the-most-exciting-museum-openings-in-2027",
       "source": "The Art Newspaper",
       "sourceDomain": "theartnewspaper.com",
