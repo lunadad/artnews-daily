@@ -12,15 +12,15 @@
     },
     "focus": [
       {
-        "title": "Sotheby’s Borrows $90 Million Against Breuer Building",
+        "title": "소더비, 브로이어 빌딩으로부터 9천만 달러 대출",
         "why": "시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
       },
       {
-        "title": "Love, but Verify: What the Art Market Recovery Really Looked Like in …",
+        "title": "사랑하지만 검증하라: 2026년 미술시장 회복의 실제 모습",
         "why": "시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
       },
       {
-        "title": "Istanbul archaeological museum showcases 100 repatriated antiquities …",
+        "title": "이스탄불 고고학 박물관, 새로운 전시회에서 송환된 유물 100점 선보여",
         "why": "시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
       }
     ]
@@ -120,8 +120,8 @@
       "category": "market",
       "articleType": "news",
       "titleOriginal": "Sotheby’s Borrows $90 Million Against Breuer Building",
-      "titleKo": "Sotheby’s Borrows $90 Million Against Breuer Building",
-      "summaryKo": "Sotheby’s on December 21 completed a $90 million refinancing of the Breuer Building, which serves as its New York headquarters, the Commercial Observer reports. The auction house purchased the iconic Brutalist structure in 2023 and moved in last year, following a redesign by Pritzker Prize–winning S",
+      "titleKo": "소더비, 브로이어 빌딩으로부터 9천만 달러 대출",
+      "summaryKo": "커머셜 옵저버(Commercial Observer)에 따르면 소더비는 12월 21일 뉴욕 본사로 사용되는 브로이어 빌딩에 9천만 달러의 재융자를 완료했습니다. 경매사는 2023년에 상징적인 브루탈리스트(Brutalist) 구조물을 구입했으며 프리츠커 상을 수상한 S의 재설계에 따라 작년에 입주했습니다.",
       "url": "https://www.artforum.com/news/sothebys-borrows-90-mil-against-breuer-building-1234767051",
       "source": "Artforum",
       "sourceDomain": "artforum.com",
@@ -140,8 +140,8 @@
       "category": "market",
       "articleType": "news",
       "titleOriginal": "Love, but Verify: What the Art Market Recovery Really Looked Like in 2026",
-      "titleKo": "Love, but Verify: What the Art Market Recovery Really Looked Like in 2026",
-      "summaryKo": "After several years of hand-wringing, there are legitimate reasons to feel good about the art business again.",
+      "titleKo": "사랑하지만 검증하라: 2026년 미술시장 회복의 실제 모습",
+      "summaryKo": "몇 년간의 노력 끝에 다시 예술 사업에 대해 좋은 느낌을 갖게 된 정당한 이유가 있습니다.",
       "url": "https://www.artnews.com/art-news/market/2026-what-the-art-market-recovery-really-looked-like-1234812145",
       "source": "ARTnews.com",
       "sourceDomain": "artnews.com",
@@ -160,8 +160,8 @@
       "category": "market",
       "articleType": "news",
       "titleOriginal": "Istanbul archaeological museum showcases 100 repatriated antiquities in new exhibition",
-      "titleKo": "Istanbul archaeological museum showcases 100 repatriated antiquities in new exhibition",
-      "summaryKo": "The artefacts were recovered from museums, collectors and auction houses in the US following years of investigation",
+      "titleKo": "이스탄불 고고학 박물관, 새로운 전시회에서 송환된 유물 100점 선보여",
+      "summaryKo": "해당 유물은 수년간의 조사 끝에 미국의 박물관, 수집가, 경매장에서 회수되었습니다.",
       "url": "https://www.theartnewspaper.com/2026/12/16/istanbul-archaeological-museum-shows-off-100-repatriated-antiquities-in-new-exhibition",
       "source": "The Art Newspaper",
       "sourceDomain": "theartnewspaper.com",
@@ -180,8 +180,8 @@
       "category": "fair",
       "articleType": "news",
       "titleOriginal": "Gwangju Biennale Foundation Dismisses President over Taiwan Pavilion Controversy",
-      "titleKo": "Gwangju Biennale Foundation Dismisses President over Taiwan Pavilion Controversy",
-      "summaryKo": "The Gwangju Biennale Foundation's board dismissed its president, Yoon Beom-mo, in a closed-door meeting.",
+      "titleKo": "광주비엔날레재단, 대만관 논란 이사장 해임",
+      "summaryKo": "광주비엔날레재단 이사회가 윤범모 이사장을 비공개 회의에서 해임했다.",
       "url": "https://www.artnews.com/art-news/news/gwangju-biennale-dismisses-president-taiwan-pavilion-1234812182",
       "source": "ARTnews.com",
       "sourceDomain": "artnews.com",
@@ -200,8 +200,8 @@
       "category": "museum",
       "articleType": "news",
       "titleOriginal": "South Korea’s National Museum of Modern and Contemporary Art Breaks Attendance Record",
-      "titleKo": "South Korea’s National Museum of Modern and Contemporary Art Breaks Attendance Record",
-      "summaryKo": "The National Museum of Modern and Contemporary Art, Korea (MMCA) saw its highest-ever annual attendance in 2026, surpassing 4 million visitors.",
+      "titleKo": "한국 국립현대미술관, 관람객 기록 경신",
+      "summaryKo": "국립현대미술관(MMCA)이 2026년 연간 관람객 400만명을 돌파하며 역대 최대 관람객을 기록했다.",
       "url": "https://www.artforum.com/news/south-koreas-mmca-breaks-attendance-record-1234767121",
       "source": "Artforum",
       "sourceDomain": "artforum.com",
