@@ -1,0 +1,218 @@
+{
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T07:41:12.967+09:00",
+  "briefing": {
+    "headline": "오늘은 시장 신호가 가장 두드러집니다.",
+    "distribution": {
+      "market": 3,
+      "museum": 0,
+      "fair": 1,
+      "artist": 0,
+      "general": 1
+    },
+    "focus": [
+      {
+        "title": "Gwangju Biennale Foundation Dismisses President over Taiwan Pavilion …",
+        "why": "3개 매체가 함께 보도했습니다. 국제 미술계의 의제와 교류 흐름을 보여주는 소식입니다."
+      },
+      {
+        "title": "Construction of Dog Park in Japan May Have Harmed Paleolithic Archaeo…",
+        "why": "시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
+      },
+      {
+        "title": "Istanbul archaeological museum showcases 100 repatriated antiquities …",
+        "why": "시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
+      }
+    ]
+  },
+  "domestic": {
+    "headline": "오늘 국내 미술계는 시장·경매 신호가 두드러집니다.",
+    "distribution": {
+      "market": 2,
+      "museum": 2,
+      "fair": 0,
+      "artist": 0,
+      "general": 1
+    },
+    "items": [
+      {
+        "rank": 1,
+        "score": 91,
+        "category": "market",
+        "articleType": "event",
+        "title": "미술시장 한파 … 화랑가에 부는 '다운사이징' 바람",
+        "summary": "오후 개관·사전 예약제 이어고비용 해외 페어 참가 축소양대 경매사는 채용 최소화대형 화랑은 핵심 전시 집중",
+        "url": "https://www.mk.co.kr/news/culture/12247037",
+        "source": "매일경제",
+        "publishedAt": "2026-12-31T07:13:33.000Z",
+        "coverage": 1,
+        "qualityCoverage": 1,
+        "resolved": true,
+        "image": "https://pimg.mk.co.kr/news/cms/202701/01/20270101_01110122000002_L00.jpg"
+      },
+      {
+        "rank": 2,
+        "score": 60,
+        "category": "museum",
+        "articleType": "news",
+        "title": "수원시립미술관, 개별 전시 맞춤형 관람권 발행",
+        "summary": "앞면에 미술관 로고…전시 홍보물과 디자인 통일 예매번호·관람 일시는 뒷면이나 하단에 표기 경기 수원시 수원시립미술관이 내년부터 전시마다 관람권 디자인을 달리한다. 관람객이 일상에서도 전시를 떠올릴 수 있도록 관람권에 전시명과 해당 전시의 포스터 이미지 …",
+        "url": "https://www.news1.kr/life-culture/performance-exhibition/6403211",
+        "source": "뉴스1",
+        "publishedAt": "2026-12-31T00:58:54.000Z",
+        "coverage": 4,
+        "qualityCoverage": 2,
+        "resolved": true,
+        "image": "https://i3n.news1.kr/system/photos/2026/12/30/8288100/high.jpg"
+      },
+      {
+        "rank": 3,
+        "score": 60,
+        "category": "market",
+        "articleType": "news",
+        "title": "거래 사례로 본 2026년 미술품 경매시장 [홍기훈·류지예의 아트파이낸스 인사이트]",
+        "summary": "올 한 해 미술품 경매시장에서는 유독 눈길을 끄는 거래 소식이 많았다. 국내 미술품 경매 최고가를 경신한 작품부터 예상을 훨씬 웃도는 금액에 낙찰된 작품까지, 몇",
+        "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004232",
+        "source": "IT조선",
+        "publishedAt": "2026-12-29T21:00:00.000Z",
+        "coverage": 1,
+        "qualityCoverage": 1,
+        "resolved": true,
+        "image": "https://cdn.it.chosun.com/news/photo/202612/3000000004232_504857_1653.jpg"
+      },
+      {
+        "rank": 4,
+        "score": 54,
+        "category": "museum",
+        "articleType": "news",
+        "title": "청년예술인 서초선 ‘안심’…전시부터 작품 판매까지",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBkWDlXcW92VUVVd1drNWpHQm9IcWt3VkY3ZURQQkZBd1hIWm81RjdnaGxLV0xNVkR1OHhsMmtPeWxuZTlLXzhTQW9TVlczLU4zOVVOM2c3UDNiX1haN0N4Skx5RFdjZUpIOWc?oc=5",
+        "source": "서울Pn",
+        "publishedAt": "2026-12-30T05:11:53.000Z",
+        "coverage": 9,
+        "qualityCoverage": 1,
+        "resolved": false,
+        "image": null
+      },
+      {
+        "rank": 5,
+        "score": 50,
+        "category": "general",
+        "articleType": "news",
+        "title": "이중섭 작품 140여 점 울산에…특별전 폐막 임박",
+        "summary": "화가 이중섭이 연애 시절 아내 마사코에게 보낸 엽서화 ‘두 사람’. 울산시립미술관을 찾은 관람객은 이 작품에 담긴 이야기를 배우 김희선의 목소리로 들을 수 있다. 울산시립미술관은 특별전 ‘끝내지 못한 이야기–국민화가 이중섭’을 내년 1월 17일까지 지하 2층 제2전시실에서 연다고 31일 밝혔다. 전시작은 140여 점이다. 국립현대미술관 이건희 컬렉션이 중심",
+        "url": "https://m.sedaily.com/amparticle/20132965",
+        "source": "서울경제",
+        "publishedAt": "2026-12-31T00:24:13.000Z",
+        "coverage": 5,
+        "qualityCoverage": 1,
+        "resolved": true,
+        "image": "https://wimg.sedaily.com/news/cms/2026/12/31/news-p.v1.20261231.b24892d9165343afb068e286cc37532b_R.jpg"
+      }
+    ]
+  },
+  "top5": [
+    {
+      "id": "1fcec709d952",
+      "rank": 1,
+      "score": 92,
+      "category": "fair",
+      "articleType": "news",
+      "titleOriginal": "Gwangju Biennale Foundation Dismisses President over Taiwan Pavilion Controversy",
+      "titleKo": "Gwangju Biennale Foundation Dismisses President over Taiwan Pavilion Controversy",
+      "summaryKo": "The Gwangju Biennale Foundation's board dismissed its president, Yoon Beom-mo, in a closed-door meeting.",
+      "url": "https://www.artnews.com/art-news/news/gwangju-biennale-dismisses-president-taiwan-pavilion-1234812182",
+      "source": "ARTnews.com",
+      "sourceDomain": "artnews.com",
+      "discoveredVia": "google",
+      "resolved": true,
+      "publishedAt": "2026-12-30T21:26:00.000Z",
+      "coverage": 3,
+      "image": "https://www.artnews.com/wp-content/uploads/2026/06/2t13122owac4p1i.jpg?w=1024",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "3780c3239fd4",
+      "rank": 2,
+      "score": 86,
+      "category": "market",
+      "articleType": "news",
+      "titleOriginal": "Construction of Dog Park in Japan May Have Harmed Paleolithic Archaeological Site",
+      "titleKo": "Construction of Dog Park in Japan May Have Harmed Paleolithic Archaeological Site",
+      "summaryKo": "Tools excavated there have been estimated to be about 42,300 years old.",
+      "url": "https://www.artnews.com/art-news/news/dog-park-archaeological-site-japan-1234812412",
+      "source": "ARTnews",
+      "sourceDomain": "artnews.com",
+      "discoveredVia": "direct",
+      "resolved": true,
+      "publishedAt": "2026-12-31T18:54:33.000Z",
+      "coverage": 1,
+      "image": "https://www.artnews.com/wp-content/uploads/2026/12/GettyImages-1490952541.jpg?w=1024",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "433ce419f062",
+      "rank": 3,
+      "score": 81,
+      "category": "market",
+      "articleType": "news",
+      "titleOriginal": "Istanbul archaeological museum showcases 100 repatriated antiquities in new exhibition",
+      "titleKo": "Istanbul archaeological museum showcases 100 repatriated antiquities in new exhibition",
+      "summaryKo": "The artefacts were recovered from museums, collectors and auction houses in the US following years of investigation",
+      "url": "https://www.theartnewspaper.com/2026/12/16/istanbul-archaeological-museum-shows-off-100-repatriated-antiquities-in-new-exhibition",
+      "source": "The Art Newspaper",
+      "sourceDomain": "theartnewspaper.com",
+      "discoveredVia": "direct",
+      "resolved": true,
+      "publishedAt": "2026-12-16T17:32:05.000Z",
+      "coverage": 1,
+      "image": "https://cdn.sanity.io/images/cxgd3urn/production/1a8615046fd7f58da78cac35110bd00618a66699-1509x1004.jpg?w=460",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "4a68285d9d54",
+      "rank": 4,
+      "score": 80,
+      "category": "market",
+      "articleType": "news",
+      "titleOriginal": "Sotheby’s Borrows $90 Million Against Breuer Building",
+      "titleKo": "Sotheby’s Borrows $90 Million Against Breuer Building",
+      "summaryKo": "Sotheby’s on December 21 completed a $90 million refinancing of the Breuer Building, which serves as its New York headquarters, the Commercial Observer reports. The auction house purchased the iconic Brutalist structure in 2023 and moved in last year, following a redesign by Pritzker Prize–winning S",
+      "url": "https://www.artforum.com/news/sothebys-borrows-90-mil-against-breuer-building-1234767051",
+      "source": "Artforum",
+      "sourceDomain": "artforum.com",
+      "discoveredVia": "direct",
+      "resolved": true,
+      "publishedAt": "2026-12-30T16:37:38.000Z",
+      "coverage": 1,
+      "image": "https://www.artforum.com/wp-content/uploads/2026/06/GettyImages-2245543763.jpg?w=650",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "86921f67de1d",
+      "rank": 5,
+      "score": 60,
+      "category": "general",
+      "articleType": "news",
+      "titleOriginal": "Life and death on the Via Veneto. The Capuchin friary and its remarkable art of bones",
+      "titleKo": "Life and death on the Via Veneto. The Capuchin friary and its remarkable art of bones",
+      "summaryKo": "",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOd0pXT0c5OG04b1JycHY5UTI1dW10c0x3ekhDcXc4dFZYNGdWb0trQ0h2aFhJZ2p2V1dpUmk5TkhzUGVhQVpERUJDM2hEa1VGR1dPSjRnazJBdnFhQWdGRGNtZUNaQl9TVm5FdWNGTUpYYnhoRU9yU0RLSjl1TkRfV1JIa3hQbWYxenUzejZVR3c5U3pRNGExNjBtNjVaWHhQWEYydG5HcDZSTDFCN3BuNzlpSDRIcl9VNU9TX184bmN2LUlN?oc=5",
+      "source": "CTV News",
+      "sourceDomain": "ctvnews.ca",
+      "discoveredVia": "google",
+      "resolved": false,
+      "publishedAt": "2026-12-31T16:36:11.000Z",
+      "coverage": 3,
+      "image": null,
+      "imageWidth": null,
+      "imageHeight": null
+    }
+  ],
+  "karina": null
+}
