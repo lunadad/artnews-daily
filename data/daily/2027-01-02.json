@@ -1,0 +1,218 @@
+{
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T07:41:33.564+09:00",
+  "briefing": {
+    "headline": "오늘은 시장 신호가 가장 두드러집니다.",
+    "distribution": {
+      "market": 3,
+      "museum": 1,
+      "fair": 1,
+      "artist": 0,
+      "general": 0
+    },
+    "focus": [
+      {
+        "title": "Istanbul archaeological museum showcases 100 repatriated antiquities …",
+        "why": "시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
+      },
+      {
+        "title": "Nazi-Looted Masterpiece Seized from Florida Museum Bound for Auction",
+        "why": "시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
+      },
+      {
+        "title": "Bugatti Veyron Wimille Smashes Auction Record At $5.44 Million",
+        "why": "시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
+      }
+    ]
+  },
+  "domestic": {
+    "headline": "오늘 국내 미술계는 미술관·기관 신호가 두드러집니다.",
+    "distribution": {
+      "market": 1,
+      "museum": 2,
+      "fair": 0,
+      "artist": 1,
+      "general": 1
+    },
+    "items": [
+      {
+        "rank": 1,
+        "score": 85,
+        "category": "market",
+        "articleType": "event",
+        "title": "미술시장 한파 … 화랑가에 부는 '다운사이징' 바람",
+        "summary": "오후 개관·사전 예약제 이어고비용 해외 페어 참가 축소양대 경매사는 채용 최소화대형 화랑은 핵심 전시 집중",
+        "url": "https://www.mk.co.kr/news/culture/12247037",
+        "source": "매일경제",
+        "publishedAt": "2026-12-31T07:13:33.000Z",
+        "coverage": 1,
+        "qualityCoverage": 1,
+        "resolved": true,
+        "image": "https://pimg.mk.co.kr/news/cms/202701/01/20270101_01110122000002_L00.jpg"
+      },
+      {
+        "rank": 2,
+        "score": 59,
+        "category": "artist",
+        "articleType": "news",
+        "title": "그림 되팔면 작가도 돈 받는다…재판매보상청구권 시행[새해 달라지는 것]",
+        "summary": "[서울=뉴시스] 박현주 미술전문 기자 = 작가가 100만원에 판매한 그림이 10년 뒤 경매에서 1억원에 팔렸다고 가정해 보자",
+        "url": "https://mobile.newsis.com/view_amp.html?ar_id=NISX20270101_0003932378",
+        "source": "뉴시스",
+        "publishedAt": "2027-01-01T15:01:00.000Z",
+        "coverage": 1,
+        "qualityCoverage": 1,
+        "resolved": true,
+        "image": "https://img1.newsis.com/2026/11/24/NISI20261124_0021544218_web.jpg"
+      },
+      {
+        "rank": 3,
+        "score": 56,
+        "category": "museum",
+        "articleType": "news",
+        "title": "사진·레고·테이트 모던 협력까지...문턱 낮추고 영역 넓히는 미술관 [신년특집]",
+        "summary": "'일상 속 경험'과 '국제적 교류'가 이뤄지는 플랫폼으로 부상 국제 협력·전통 유산으로 외연 확장 2027년 국내 미술계는 새로운 전환점을 맞이할 전망이다. 단순히 소수 애호가를 위한 고답적인 전시를 선보이는 단계를 넘어 대중과의 접점을 대폭 넓히고 공간과 매 …",
+        "url": "https://www.news1.kr/life-culture/performance-exhibition/6404913",
+        "source": "뉴스1",
+        "publishedAt": "2027-01-01T22:00:00.000Z",
+        "coverage": 1,
+        "qualityCoverage": 1,
+        "resolved": true,
+        "image": "https://i3n.news1.kr/system/photos/2026/8/27/8075373/high.jpg"
+      },
+      {
+        "rank": 4,
+        "score": 54,
+        "category": "general",
+        "articleType": "news",
+        "title": "이중섭 작품 140여 점 울산에…특별전 폐막 임박",
+        "summary": "화가 이중섭이 연애 시절 아내 마사코에게 보낸 엽서화 ‘두 사람’. 울산시립미술관을 찾은 관람객은 이 작품에 담긴 이야기를 배우 김희선의 목소리로 들을 수 있다. 울산시립미술관은 특별전 ‘끝내지 못한 이야기–국민화가 이중섭’을 내년 1월 17일까지 지하 2층 제2전시실",
+        "url": "https://www.sedaily.com/article/20132965",
+        "source": "서울경제",
+        "publishedAt": "2026-12-31T00:24:13.000Z",
+        "coverage": 4,
+        "qualityCoverage": 1,
+        "resolved": true,
+        "image": "https://wimg.sedaily.com/news/cms/2026/12/31/news-p.v1.20261231.b24892d9165343afb068e286cc37532b_P1.jpg"
+      },
+      {
+        "rank": 5,
+        "score": 54,
+        "category": "museum",
+        "articleType": "news",
+        "title": "수원시립미술관, 개별 전시 맞춤형 관람권 발행",
+        "summary": "앞면에 미술관 로고…전시 홍보물과 디자인 통일 예매번호·관람 일시는 뒷면이나 하단에 표기 경기 수원시 수원시립미술관이 내년부터 전시마다 관람권 디자인을 달리한다. 관람객이 일상에서도 전시를 떠올릴 수 있도록 관람권에 전시명과 해당 전시의 포스터 이미지 …",
+        "url": "https://www.news1.kr/life-culture/performance-exhibition/6403211",
+        "source": "뉴스1",
+        "publishedAt": "2026-12-31T00:58:54.000Z",
+        "coverage": 4,
+        "qualityCoverage": 2,
+        "resolved": true,
+        "image": "https://i3n.news1.kr/system/photos/2026/12/30/8288100/high.jpg"
+      }
+    ]
+  },
+  "top5": [
+    {
+      "id": "433ce419f062",
+      "rank": 1,
+      "score": 81,
+      "category": "market",
+      "articleType": "news",
+      "titleOriginal": "Istanbul archaeological museum showcases 100 repatriated antiquities in new exhibition",
+      "titleKo": "Istanbul archaeological museum showcases 100 repatriated antiquities in new exhibition",
+      "summaryKo": "The artefacts were recovered from museums, collectors and auction houses in the US following years of investigation",
+      "url": "https://www.theartnewspaper.com/2026/12/16/istanbul-archaeological-museum-shows-off-100-repatriated-antiquities-in-new-exhibition",
+      "source": "The Art Newspaper",
+      "sourceDomain": "theartnewspaper.com",
+      "discoveredVia": "direct",
+      "resolved": true,
+      "publishedAt": "2026-12-16T17:32:05.000Z",
+      "coverage": 1,
+      "image": "https://cdn.sanity.io/images/cxgd3urn/production/1a8615046fd7f58da78cac35110bd00618a66699-1509x1004.jpg?w=460",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "799074f30a32",
+      "rank": 2,
+      "score": 80,
+      "category": "market",
+      "articleType": "news",
+      "titleOriginal": "Nazi-Looted Masterpiece Seized from Florida Museum Bound for Auction",
+      "titleKo": "Nazi-Looted Masterpiece Seized from Florida Museum Bound for Auction",
+      "summaryKo": "A Renaissance painting that hung in a Florida museum before being confiscated by federal officials on the grounds that it had been illegally taken from its rightful owner will hit the auction block this February carrying an estimate of up to $3.5 million, ARTnews reports. Titled Christ Carrying the",
+      "url": "https://www.artforum.com/news/nazi-looted-masterpiece-seized-from-museum-goes-to-auction-1234766925",
+      "source": "Artforum",
+      "sourceDomain": "artforum.com",
+      "discoveredVia": "direct",
+      "resolved": true,
+      "publishedAt": "2026-12-29T20:14:17.000Z",
+      "coverage": 1,
+      "image": "https://www.artforum.com/wp-content/uploads/2026/12/2012_NYR_02564_0099_000girolamo_romanino_christ_carrying_the_cross124038.jpg?w=650",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "2d2ee33b12a5",
+      "rank": 3,
+      "score": 76,
+      "category": "market",
+      "articleType": "news",
+      "titleOriginal": "Bugatti Veyron Wimille Smashes Auction Record At $5.44 Million",
+      "titleKo": "Bugatti Veyron Wimille Smashes Auction Record At $5.44 Million",
+      "summaryKo": "A rare Bugatti Veyron Wimille sold for CHF 4.505 million in Zurich, beating its estimate and setting a new $5.44 million auction record.",
+      "url": "https://www.motor1.com/news/809979/bugatti-veyron-wimille-sets-auction-record",
+      "source": "Motor1.com",
+      "sourceDomain": "motor1.com",
+      "discoveredVia": "google",
+      "resolved": true,
+      "publishedAt": "2027-01-01T16:53:34.000Z",
+      "coverage": 1,
+      "image": "https://cdn.motor1.com/images/mgl/7Z1oeq/s1/2014-bugatti-veyron-16.4-grand-sport-vitesse-jean-pierre-wimille.jpg",
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "b821437aefb4",
+      "rank": 4,
+      "score": 62,
+      "category": "fair",
+      "articleType": "news",
+      "titleOriginal": "Eight Curators to Watch in 2027",
+      "titleKo": "Eight Curators to Watch in 2027",
+      "summaryKo": "",
+      "url": "https://www.frieze.com/article/eight-curators-watch-2027",
+      "source": "Frieze",
+      "sourceDomain": "frieze.com",
+      "discoveredVia": "google",
+      "resolved": true,
+      "publishedAt": "2027-01-01T12:43:35.000Z",
+      "coverage": 2,
+      "image": null,
+      "imageWidth": null,
+      "imageHeight": null
+    },
+    {
+      "id": "6f3df6168a09",
+      "rank": 5,
+      "score": 58,
+      "category": "museum",
+      "articleType": "news",
+      "titleOriginal": "Our pick of the shows to see in the world's great art cities in 2027",
+      "titleKo": "Our pick of the shows to see in the world's great art cities in 2027",
+      "summaryKo": "The exhibitions to visit in Paris, London, New York, Bogotá and Toronto",
+      "url": "https://www.theartnewspaper.com/2027/01/01/our-pick-of-the-shows-to-see-in-the-worlds-great-art-cities-in-2027",
+      "source": "The Art Newspaper",
+      "sourceDomain": "theartnewspaper.com",
+      "discoveredVia": "direct",
+      "resolved": true,
+      "publishedAt": "2027-01-01T11:12:20.000Z",
+      "coverage": 1,
+      "image": "https://cdn.sanity.io/images/cxgd3urn/production/2219b810f69fd68e7a218956099ff5f647726890-1124x842.jpg?w=460",
+      "imageWidth": null,
+      "imageHeight": null
+    }
+  ],
+  "karina": null
+}
