@@ -12,15 +12,15 @@
     },
     "focus": [
       {
-        "title": "Istanbul archaeological museum showcases 100 repatriated antiquities …",
+        "title": "이스탄불 고고학 박물관, 새로운 전시회에서 송환된 유물 100점 선보여",
         "why": "시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
       },
       {
-        "title": "Nazi-Looted Masterpiece Seized from Florida Museum Bound for Auction",
+        "title": "나치가 약탈한 걸작 플로리다 박물관에서 압수, 경매 예정",
         "why": "시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
       },
       {
-        "title": "Bugatti Veyron Wimille Smashes Auction Record At $5.44 Million",
+        "title": "부가티 베이론 위밀(Bugatti Veyron Wimille), 경매 최고가 544만 달러 경신",
         "why": "시장 가격과 거래 흐름을 가늠할 핵심 신호입니다."
       }
     ]
@@ -120,8 +120,8 @@
       "category": "market",
       "articleType": "news",
       "titleOriginal": "Istanbul archaeological museum showcases 100 repatriated antiquities in new exhibition",
-      "titleKo": "Istanbul archaeological museum showcases 100 repatriated antiquities in new exhibition",
-      "summaryKo": "The artefacts were recovered from museums, collectors and auction houses in the US following years of investigation",
+      "titleKo": "이스탄불 고고학 박물관, 새로운 전시회에서 송환된 유물 100점 선보여",
+      "summaryKo": "해당 유물은 수년간의 조사 끝에 미국의 박물관, 수집가, 경매장에서 회수되었습니다.",
       "url": "https://www.theartnewspaper.com/2026/12/16/istanbul-archaeological-museum-shows-off-100-repatriated-antiquities-in-new-exhibition",
       "source": "The Art Newspaper",
       "sourceDomain": "theartnewspaper.com",
@@ -140,8 +140,8 @@
       "category": "market",
       "articleType": "news",
       "titleOriginal": "Nazi-Looted Masterpiece Seized from Florida Museum Bound for Auction",
-      "titleKo": "Nazi-Looted Masterpiece Seized from Florida Museum Bound for Auction",
-      "summaryKo": "A Renaissance painting that hung in a Florida museum before being confiscated by federal officials on the grounds that it had been illegally taken from its rightful owner will hit the auction block this February carrying an estimate of up to $3.5 million, ARTnews reports. Titled Christ Carrying the",
+      "titleKo": "나치가 약탈한 걸작 플로리다 박물관에서 압수, 경매 예정",
+      "summaryKo": "플로리다 박물관에 걸려 있던 르네상스 그림이 정당한 소유자로부터 불법적으로 빼앗겼다는 이유로 연방 관리들에 의해 압수됐고, 올해 2월 최대 350만 달러의 추정 가격으로 경매에 나올 것이라고 ARTnews가 보도했습니다. 제목은 그리스도를 운반하는 그리스도",
       "url": "https://www.artforum.com/news/nazi-looted-masterpiece-seized-from-museum-goes-to-auction-1234766925",
       "source": "Artforum",
       "sourceDomain": "artforum.com",
@@ -160,8 +160,8 @@
       "category": "market",
       "articleType": "news",
       "titleOriginal": "Bugatti Veyron Wimille Smashes Auction Record At $5.44 Million",
-      "titleKo": "Bugatti Veyron Wimille Smashes Auction Record At $5.44 Million",
-      "summaryKo": "A rare Bugatti Veyron Wimille sold for CHF 4.505 million in Zurich, beating its estimate and setting a new $5.44 million auction record.",
+      "titleKo": "부가티 베이론 위밀(Bugatti Veyron Wimille), 경매 최고가 544만 달러 경신",
+      "summaryKo": "희귀한 부가티 베이론 위밀(Bugatti Veyron Wimille)은 취리히에서 450만5천 스위스 프랑에 팔리며 예상치를 깨고 544만 달러라는 새로운 경매 기록을 세웠습니다.",
       "url": "https://www.motor1.com/news/809979/bugatti-veyron-wimille-sets-auction-record",
       "source": "Motor1.com",
       "sourceDomain": "motor1.com",
@@ -180,7 +180,7 @@
       "category": "fair",
       "articleType": "news",
       "titleOriginal": "Eight Curators to Watch in 2027",
-      "titleKo": "Eight Curators to Watch in 2027",
+      "titleKo": "2027년 주목해야 할 큐레이터 8인",
       "summaryKo": "",
       "url": "https://www.frieze.com/article/eight-curators-watch-2027",
       "source": "Frieze",
@@ -200,8 +200,8 @@
       "category": "museum",
       "articleType": "news",
       "titleOriginal": "Our pick of the shows to see in the world's great art cities in 2027",
-      "titleKo": "Our pick of the shows to see in the world's great art cities in 2027",
-      "summaryKo": "The exhibitions to visit in Paris, London, New York, Bogotá and Toronto",
+      "titleKo": "2027년 세계 최고의 예술 도시에서 볼 수 있는 쇼를 선정했습니다.",
+      "summaryKo": "파리, 런던, 뉴욕, 보고타, 토론토에서 방문할 전시회",
       "url": "https://www.theartnewspaper.com/2027/01/01/our-pick-of-the-shows-to-see-in-the-worlds-great-art-cities-in-2027",
       "source": "The Art Newspaper",
       "sourceDomain": "theartnewspaper.com",
